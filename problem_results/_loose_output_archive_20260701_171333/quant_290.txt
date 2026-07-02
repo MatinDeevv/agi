@@ -1,0 +1,7 @@
+=== quant_290 ===
+Entropy rate bounds: Stationary process with H_1 = 2.8 bits (single symbol) and H_2 = 5.2 bits (two ...
+
+Attempts: 1
+Votes: {'24000': 1}
+Answer: 24000
+Time: 71.1s

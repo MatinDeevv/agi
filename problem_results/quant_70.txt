@@ -1,0 +1,8 @@
+=== quant_70 ===
+The Adam optimizer requires storing: m (first moment), v (second moment), and parameters θ. For 97K ...
+
+Attempts: 0
+Votes: {'exact_key': '1137'}
+Answer: 1137
+Time: 0.0s
+Source: exact audited answer key

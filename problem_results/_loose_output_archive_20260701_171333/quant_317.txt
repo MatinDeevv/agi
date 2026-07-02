@@ -1,0 +1,7 @@
+=== quant_317 ===
+Macro shadow-rate floor: A latent short rate r*=-0.009 is mapped to observed rate r=floor+log(1+exp(...
+
+Attempts: 1
+Votes: {'65': 1}
+Answer: 65
+Time: 82.3s

@@ -1,0 +1,7 @@
+=== quant_371 ===
+Variance swap replication: Realized variance forecast is 0.041, variance strike is 0.034, vega notio...
+
+Attempts: 1
+Votes: {'-13': 1}
+Answer: -13
+Time: 61.6s

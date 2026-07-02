@@ -1,0 +1,7 @@
+=== quant_38 ===
+The validation set uses 1M samples. If each sample takes 0.5 microseconds to run inference, what is ...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 74.6s

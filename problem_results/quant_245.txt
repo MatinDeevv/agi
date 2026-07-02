@@ -1,0 +1,7 @@
+=== quant_245 ===
+Kolmogorov complexity proxy: tick data sequence compressed from 1.2 GB to 185 MB. Compute compressio...
+
+Attempts: 2
+Votes: {'664': 1}
+Answer: 664
+Time: 108.1s

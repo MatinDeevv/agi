@@ -1,0 +1,7 @@
+=== quant_408 ===
+Dealer optimal spread: Arrival rate for client trades is Lambda(s)=90*exp(-0.45*s) per day where s i...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 84.8s

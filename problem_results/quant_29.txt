@@ -1,0 +1,8 @@
+=== quant_29 ===
+The autocorrelation lag-1 indicator over 32 ticks is: ρ1 = Cov(x_t, x_{t-1}) / Var(x). If ρ1 = -0.23...
+
+Attempts: 0
+Votes: {'exact_key': '230'}
+Answer: 230
+Time: 0.0s
+Source: exact audited answer key

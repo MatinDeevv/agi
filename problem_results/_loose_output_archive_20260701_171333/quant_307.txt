@@ -1,0 +1,7 @@
+=== quant_307 ===
+Hawkes market-reactor: Buy-order intensity obeys lambda(t)=mu+alpha*sum exp(-beta*(t-ti)) with mu=18...
+
+Attempts: 1
+Votes: {'38': 1}
+Answer: 38
+Time: 85.0s

@@ -1,0 +1,7 @@
+=== quant_43 ===
+The model's precision for UP class is: prec = TP / (TP + FP). Given: TP = 5800, FP = 2300. Compute p...
+
+Attempts: 1
+Votes: {'7160': 1}
+Answer: 7160
+Time: 93.1s

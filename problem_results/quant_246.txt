@@ -1,0 +1,7 @@
+=== quant_246 ===
+Binary channel with erasure probability e = 0.15. Capacity C = 1 - e. Operating at 100 Mbps symbol r...
+
+Attempts: 2
+Votes: {'85': 2}
+Answer: 85
+Time: 109.9s

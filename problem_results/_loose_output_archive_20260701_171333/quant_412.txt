@@ -1,0 +1,7 @@
+=== quant_412 ===
+Quantum option delta: A digital state pays 1 if measurement exceeds barrier. Latent Gaussian mean is...
+
+Attempts: 1
+Votes: {'000': 1}
+Answer: 000
+Time: 84.9s

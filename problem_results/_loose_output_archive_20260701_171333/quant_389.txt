@@ -1,0 +1,7 @@
+=== quant_389 ===
+Information rent in RFQ: A client knows fair value with signal precision tau_c=4.5 and dealer precis...
+
+Attempts: 1
+Votes: {'681': 1}
+Answer: 681
+Time: 84.7s

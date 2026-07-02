@@ -1,0 +1,7 @@
+=== quant_447 ===
+Quantum annealed feature selection: Feature subset energy is validation_loss+lambda*k-coherence_bonu...
+
+Attempts: 1
+Votes: {'906': 1}
+Answer: 906
+Time: 84.8s

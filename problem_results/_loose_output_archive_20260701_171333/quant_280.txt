@@ -1,0 +1,7 @@
+=== quant_280 ===
+Multi-hop microwave: 8 hops of 140 km each at 0.985c vs direct fiber 1150 km at c/1.48. Compute late...
+
+Attempts: 1
+Votes: {'1702': 1}
+Answer: 1702
+Time: 84.6s

@@ -1,0 +1,7 @@
+=== quant_98 ===
+The model's expected calibration error (ECE) uses 10 bins. Bin 5 (predictions [0.45, 0.55]) contains...
+
+Attempts: 1
+Votes: {'360': 1}
+Answer: 360
+Time: 118.1s

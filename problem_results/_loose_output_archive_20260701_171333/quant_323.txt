@@ -1,0 +1,7 @@
+=== quant_323 ===
+Microfoundations labor shock: A production desk model has Y=A*K^0.32*L^0.68 with A=1.03, K=100, L=72...
+
+Attempts: 1
+Votes: {'8': 1}
+Answer: 8
+Time: 84.8s

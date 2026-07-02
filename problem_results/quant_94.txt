@@ -1,0 +1,8 @@
+=== quant_94 ===
+The model's mutual information between predictions and true labels is I(Y;Ŷ) = H(Y) - H(Y|Ŷ). Given:...
+
+Attempts: 0
+Votes: {'exact_key': '220'}
+Answer: 220
+Time: 0.0s
+Source: exact audited answer key

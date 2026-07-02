@@ -1,0 +1,7 @@
+=== quant_445 ===
+Term-structure butterfly: Long 2 units of 5y, short 1 unit each of 2y and 10y. DV01s are [410,690,11...
+
+Attempts: 1
+Votes: {'130': 1}
+Answer: 130
+Time: 84.8s

@@ -1,0 +1,7 @@
+=== quant_428 ===
+Stochastic dominance with liquidity: A trade has payoff distribution [12,4,-3,-18] bps with probabil...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 84.9s

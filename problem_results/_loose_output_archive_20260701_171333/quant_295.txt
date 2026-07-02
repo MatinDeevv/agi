@@ -1,0 +1,7 @@
+=== quant_295 ===
+Cascaded channels: Channel 1 capacity C1 = 4.5 bits/use, Channel 2 capacity C2 = 3.8 bits/use. Casca...
+
+Attempts: 1
+Votes: {'57': 1}
+Answer: 57
+Time: 79.8s

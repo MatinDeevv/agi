@@ -1,0 +1,1999 @@
+### PROBLEM_ID: quant_301
+Fund kernel: A hidden two-state liquidity Hamiltonian has generator Q=[[-0.42,0.42],[0.18,-0.18]] per hour and the desk begins in state vector [0.72,0.28]. After 90 minutes, compute the probability of being in the toxic-liquidity state using matrix exponential dynamics. Multiply by 10000 and round to the nearest integer.
+### END
+
+### PROBLEM_ID: quant_302
+Quantum filter gate: A midprice signal is measured through two noncommuting observables A=[[1,0],[0,-1]] and B=[[0,1],[1,0]]. The pre-measurement state has Bloch vector (0.36,-0.12,0.81). A weak B-measurement with strength k=0.17 shifts the x-component by k*(1-x^2) and leaves z unchanged before an A readout. Compute the final probability of A=+1. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_303
+Path-integral slippage: Execution cost density is L(v,x)=0.5*eta*v^2+0.5*kappa*x^2 with eta=0.018 and kappa=0.00042. For deterministic liquidation x(t)=X0*(1-t/T) with X0=2.4 million and T=390 minutes, compute the action integral in dollars after scaling share units by 1e6. Divide by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_304
+Rough-volatility lab: A rough Bergomi variance process has H=0.11, eta=1.9, xi0=0.032, and log-moneyness k=0.04 at maturity T=0.0833. Use the short-maturity skew proxy skew=-0.5*eta*rho*T^(H-0.5) with rho=-0.74. Compute absolute skew multiplied by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_305
+Macro quantum prior: A Bayesian DSGE regime state is encoded as amplitudes proportional to sqrt([0.55,0.30,0.15]). A policy surprise rotates the first two amplitudes by angle theta=0.21 radians. Compute the posterior probability of the inflation-shock regime, the second component. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_306
+Dealer inventory Schrodinger bridge: Inventory begins normally distributed with mean 0 and variance 16. It must end with mean -3 and variance 9 after one day while minimizing quadratic transport effort. Use 1D Gaussian W2 cost (m0-m1)^2+(s0-s1)^2 where s is standard deviation. Compute cost multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_307
+Hawkes market-reactor: Buy-order intensity obeys lambda(t)=mu+alpha*sum exp(-beta*(t-ti)) with mu=18/sec, alpha=7.5/sec, beta=4.2/sec, and event ages [0.03,0.11,0.28,0.91] seconds. Compute lambda now. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_308
+Central-bank jump diffusion: Gold log-return has daily sigma=0.012, scheduled-jump probability 0.08, jump mean 0.006, jump sigma 0.025. Compute total one-day variance including jump mixture variance p*(jump_sigma^2+jump_mean^2)-p^2*jump_mean^2. Multiply by 10000000 and round.
+### END
+
+### PROBLEM_ID: quant_309
+Micro auction adverse selection: In a call auction, informed flow probability is 0.22. Conditional on informed flow, fair value moves +18 bps with probability 0.61 and -14 bps otherwise. Liquidity flow has zero mean and 9 bps standard deviation. Compute unconditional expected fair-value move in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_310
+Quantum finance no-arbitrage: A two-date market has state-price vector q=[0.41,0.33,0.26], risk-free payoff 1, and risky payoff [0.82,1.05,1.47]. Compute the arbitrage-free risky asset price. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_311
+Nelson-Siegel macro book: Yield curve parameters are beta0=0.042, beta1=-0.018, beta2=0.031, tau=1.7. Compute the 7-year yield using y=beta0+beta1*((1-exp(-m/tau))/(m/tau))+beta2*(((1-exp(-m/tau))/(m/tau))-exp(-m/tau)). Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_312
+Funding convexity edge: A repo-funded gold basis trade earns spot-carry spread 38 bps, pays haircut financing drag h*r_f with h=0.14 and r_f=5.2 percent, and has balance-sheet capital charge 21 bps. Compute net annual edge in bps and round.
+### END
+
+### PROBLEM_ID: quant_313
+Rare-event stress: Tail loss L follows generalized Pareto above threshold u=4.5 million with xi=0.31 and beta=1.2 million. Compute expected shortfall above u as u+beta/(1-xi). Divide by 100000 and round.
+### END
+
+### PROBLEM_ID: quant_314
+Auction-theory spread: A dealer quotes to N=7 clients with private values uniform on [0,1]. The expected winning surplus in a first-price procurement proxy is 1/(N+1). If notional is 25 million and tick value is 0.0001 of notional, compute expected surplus in ticks. Round.
+### END
+
+### PROBLEM_ID: quant_315
+Quantum amplitude hedging: A two-factor signal state has amplitudes a=sqrt(0.63) and b=sqrt(0.37). A hedge operator maps amplitudes to [0.8a+0.1b, -0.2a+0.9b] before renormalization. Compute the final probability of the second factor. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_316
+Open-system alpha decay: Strategy edge decays by Lindblad-like law dE/dt=-gamma*E+source with gamma=0.37/month, source=0.004/month, E0=0.021. Compute E after 6 months. Multiply by 100000 and round.
+### END
+
+### PROBLEM_ID: quant_317
+Macro shadow-rate floor: A latent short rate r*=-0.009 is mapped to observed rate r=floor+log(1+exp(r*-floor))/a with floor=-0.005 and a=60. Compute observed annualized rate in bps and round.
+### END
+
+### PROBLEM_ID: quant_318
+Optimal stopping drawdown: A fund stops a strategy when posterior mean alpha falls below zero. Prior alpha mean is 4.8 bps/day, prior variance 36, daily observation noise variance 144, and 20 observed days average -1.2 bps. Compute posterior mean in bps multiplied by 100 and round.
+### END
+
+### PROBLEM_ID: quant_319
+Entropy budget: A research platform stores 14 independent binary feature gates with probabilities [0.51,0.62,0.48,0.71,0.37,0.59,0.44,0.68,0.53,0.57,0.49,0.76,0.33,0.64]. Compute total Shannon entropy in bits. Multiply by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_320
+Quantum Black-Litterman: Prior return vector is [0.06,0.04,-0.01]. A view operator projects onto vector [1,-1,0] with view return 0.025 and confidence omega=0.0025. With tau*Sigma diagonal [0.004,0.006,0.009], compute posterior mean for asset 1 using scalar BL update. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_321
+HJM drift audit: Forward-rate volatility is sigma(t,T)=0.012*exp(-0.35*(T-t)). Under HJM, drift at maturity T=5 from time t=0 equals sigma(0,T)*integral_0^T sigma(0,u) du. Compute drift multiplied by 1000000 and round.
+### END
+
+### PROBLEM_ID: quant_322
+Gamma scalping thermodynamics: An options book has gamma=820000 per dollar squared, realized variance over the hedge interval is 0.000018, implied variance charged is 0.000014, and spot is 2045. Compute expected gamma PnL 0.5*gamma*S^2*(rv-iv). Divide by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_323
+Microfoundations labor shock: A production desk model has Y=A*K^0.32*L^0.68 with A=1.03, K=100, L=72. A macro labor shock reduces L by 4.5 percent. Compute lost output. Multiply by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_324
+Liquidity Casimir effect: Two venues separated by latency d have cross-impact energy E=-pi*c_eff/(24*d). With c_eff=0.83 and d=320 microseconds, compute absolute E multiplied by 100000 and round.
+### END
+
+### PROBLEM_ID: quant_325
+Portfolio Ising model: Four strategies have spins s=[1,-1,1,1], fields h=[0.12,-0.04,0.07,0.03], and symmetric coupling sum over i<j J_ij s_i s_j with J12=-0.03,J13=0.05,J14=-0.01,J23=-0.04,J24=0.02,J34=0.06. Compute energy -h.s - sum J_ij s_i s_j. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_326
+SDF calibration: A stochastic discount factor m=a-b*R has E[R]=0.008, Var(R)=0.0009, risk-free gross return 1.004, and risky price condition E[m*(1+R)]=1. Solve for b when E[m]=1/1.004. Multiply b by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_327
+Sovereign CDS jump hedge: Default intensity lambda=0.018, recovery=0.37, and gold jump beta to default event is +4.2 percent. For 12 million gold exposure, compute expected annual jump hedge value lambda*beta*exposure. Divide by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_328
+Quantum walk execution: A child-order placement follows a biased quantum walk with left amplitude sqrt(0.46), right amplitude i*sqrt(0.54). After two Hadamard coin steps from origin, compute probability of being two ticks inside the bid. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_329
+Keynesian limit order multiplier: Autonomous liquidity injection is 35 million, marginal propensity to repost is 0.62, and leakage to dark pools is 0.18 of each round. Effective multiplier is 1/(1-0.62*(1-0.18)). Compute total displayed liquidity created in millions. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_330
+Cross-asset cointegration: Gold, real yield, and dollar index have cointegrating vector [1, 52, 0.73]. Current normalized values are gold=0.84, real_yield=-0.011, dollar=-0.42. Compute residual. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_331
+Quantum tunneling barrier: A signal must cross liquidity barrier V0=7.5 bps with energy E=3.1 bps over width a=4 ticks. Use tunneling proxy T=exp(-2*a*sqrt(V0-E)). Compute T multiplied by 100000 and round.
+### END
+
+### PROBLEM_ID: quant_332
+Rational-inattention macro signal: A portfolio manager has prior variance 0.09 on inflation beta and buys information reducing variance to 0.025. Information cost is k*0.5*log(prior/posterior) with k=180000 dollars per nat. Compute cost in dollars divided by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_333
+Volcker-rule balance constraint: A relative-value book has gross notionals [45,38,21,17] million and permitted market-making inventory limit 85 million gross. Compute forced reduction percentage of gross exposure if all legs scale equally. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_334
+Latent Dirichlet regime: Four macro narratives have Dirichlet counts alpha=[8.5,3.2,5.1,1.7]. A new FOMC text adds soft counts [0.6,2.4,0.2,0.8]. Compute posterior probability of narrative 2. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_335
+Quantum annealing allocation: Objective energy for weights w is w'Qw-c'w with Q=[[0.08,0.02],[0.02,0.05]], c=[0.011,0.009], and constraint w1+w2=1. Compute optimal w1 clipped to [0,1]. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_336
+Merton jump option: A one-day digital crash hedge pays 1 million if log-return below -3 percent. Diffusion sigma=1.1 percent, jump probability=0.04, jump mean=-4.5 percent, jump sigma=1.6 percent. Approximate crash probability as mixture normal. Multiply expected payoff dollars by 0.001 and round.
+### END
+
+### PROBLEM_ID: quant_337
+Treasury microstructure fail: Settlement fail probability is p=0.013, expected specialness pickup is 46 bps annual on 18 million for 3 days, and fail penalty is 300 bps annual when fail occurs. Compute expected net carry in dollars and round.
+### END
+
+### PROBLEM_ID: quant_338
+Quantum covariance shrinkage: Sample covariance eigenvalues are [4.8,1.9,0.72,0.31]. A quantum entropy prior shrinks each eigenvalue toward geometric mean by factor 0.27. Compute condition number after shrinkage. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_339
+DSGE Taylor shock: Policy rate rule i=r_star+pi+phi_pi*(pi-target)+phi_y*gap with r_star=0.008, pi=0.034, target=0.02, phi_pi=1.6, phi_y=0.45, gap=-0.012. Compute policy rate in bps and round.
+### END
+
+### PROBLEM_ID: quant_340
+Adverse selection PIN: Trades are buys=1240, sells=980, no-trade intervals=210. Easley-O'Hara proxy PIN=alpha*mu/(alpha*mu+2*epsilon) with alpha=0.19, mu=abs(buys-sells), epsilon=(buys+sells-abs(buys-sells))/2. Compute PIN multiplied by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_341
+Feynman-Kac funding value: Funding spread process has expected path s(t)=0.004+0.0015*t over T=2 years and exposure E(t)=12*exp(-0.4*t) million. Discount at flat r=0.035. Compute FVA integral of s(t)*E(t)*exp(-r*t) dt in dollars. Divide by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_342
+Agent-based flash crash: A market has 140 liquidity takers, each sells with probability 0.08 when volatility alarm fires. Each sell removes 230 ounces from top book. Top-book depth is 1900 ounces. Compute probability top book is exhausted using normal approximation to binomial. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_343
+Macro carry convexity: FX carry expected return is interest differential 2.7 percent minus crash intensity lambda=0.06 times crash loss 18 percent plus convexity gain 0.5*sigma_rate^2*duration^2 with sigma_rate=0.012 and duration=4. Compute annual expected return in bps and round.
+### END
+
+### PROBLEM_ID: quant_344
+Quantum measurement VaR: A two-asset state has density matrix [[0.7,0.18],[0.18,0.3]]. Loss operator has eigenvalues [2.1,9.4] million in the measurement basis equal to the density basis after rotation angle 0.32. Compute expected loss in millions. Multiply by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_345
+Auction reserve optimization: Client RFQ value V is exponential with mean 5.2 bps. Quote spread reserve r earns r if V>r and zero otherwise. Maximize r*exp(-r/5.2). Compute optimal r in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_346
+Stochastic-clock alpha: A signal has edge 3.5 bps per trade-time unit. Trade-time clock runs at Gamma(shape=2.6,scale=1.4) units per hour during macro releases. Compute expected hourly edge in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_347
+Geometric arbitrage curvature: Connection coefficients around a triangular currency loop imply log holonomies [0.00012,-0.00004,0.00009]. Transaction cost per edge is 0.00003. Compute net loop arbitrage in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_348
+Term-premium Kalman update: Prior term premium mean is 82 bps with variance 225. Observation from affine model is 61 bps with noise variance 100. Compute posterior mean in bps multiplied by 10 and round.
+### END
+
+### PROBLEM_ID: quant_349
+Nonlinear Phillips hedge: Inflation surprise equals a*gap+b*gap^3+shock with a=0.42,b=1.8,gap=0.035,shock=0.006. Gold beta to surprise is 3.2. Compute expected gold return in bps and round.
+### END
+
+### PROBLEM_ID: quant_350
+Quantum commutator risk: Two strategy operators A=[[0.04,0.01],[0.01,-0.02]] and B=[[0.03,-0.015],[-0.015,0.01]] are applied in alternating order. Compute Frobenius norm of commutator AB-BA. Multiply by 1000000 and round.
+### END
+
+### PROBLEM_ID: quant_351
+Rough path signature: A three-step path has increments in (price,volume) [(0.02,5),(-0.01,8),(0.03,-2)]. Compute the level-2 signed area 0.5*sum_{i<j}(dx_i*dy_j-dy_i*dx_j). Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_352
+Interbank network contagion: Three banks have exposure matrix E where E_ij is loss to i if j defaults: [[0,12,4],[7,0,9],[3,8,0]] million. Capital buffers are [10,11,6]. If bank 2 defaults first and losses cascade once, compute total defaulted capital buffer in millions.
+### END
+
+### PROBLEM_ID: quant_353
+Exotic autocallable hedge: A note has delta=-1.8 million, vega=240000, and barrier vanna=-52000 per vol-point per percent spot. A stress move has spot -6 percent and vol +9 points. Compute first-order plus vanna hedge PnL in dollars. Divide by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_354
+Quantum PCA: A normalized covariance density matrix has eigenvalues [0.52,0.21,0.14,0.08,0.05]. Compute von Neumann entropy -sum lambda log2(lambda). Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_355
+Optimal execution with transient impact: A 5-slice schedule trades q=[22,18,15,25,20] thousand ounces. Transient kernel G(k)=0.7^k and impact coefficient 0.004 dollars per ounce per thousand. Compute total impact cost sum_i sum_j<=i q_i*q_j*G(i-j)*coef. Round dollars.
+### END
+
+### PROBLEM_ID: quant_356
+Macro surprise extraction: A yield move vector across tenors [2,5,10] years is [7,-3,-9] bps. Level-slope-curvature loadings are L=[1,1,1], S=[-1,0,1], C=[-1,2,-1]. Project the move onto normalized curvature C. Compute curvature score multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_357
+Rare-metal collateral haircut: Collateral value is 32 million, daily vol is 1.9 percent, liquidation horizon 7 days, confidence z=2.33, wrong-way add-on 4.5 percent. Compute haircut percentage z*sigma*sqrt(horizon)+addon. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_358
+Quantum barrier option: A down-and-out signal survives if Brownian bridge from x0=0.07 to xT=0.04 over variance v=0.012 never crosses zero. Survival probability is 1-exp(-2*x0*xT/v). Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_359
+Schelling liquidity game: 11 dealers choose lit or dark. Payoff to lit is 3+0.4*n_lit, payoff to dark is 6-0.2*n_lit. Find the smallest n_lit for which lit weakly dominates dark. Return n_lit.
+### END
+
+### PROBLEM_ID: quant_360
+XVA wrong-way intensity: Exposure E=18 million, default intensity lambda0=0.012, wrong-way multiplier exp(beta*z) with beta=0.7 and macro stress z=1.4, LGD=0.62, maturity 1 year. Approximate CVA=E*LGD*(1-exp(-lambda*T)). Divide by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_361
+Quantum-inspired kernel: Two order-book states x=[0.2,-0.5,0.7,0.1] and y=[-0.1,-0.4,0.6,0.3] use fidelity kernel K=(x.y)^2/(||x||^2||y||^2). Compute K multiplied by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_362
+Inflation swap convexity: Zero-coupon inflation swap fair rate has expected CPI growth 2.6 percent, CPI volatility 1.4 percent, maturity 5 years, and convexity correction 0.5*sigma^2*T. Compute convexity-adjusted rate in bps and round.
+### END
+
+### PROBLEM_ID: quant_363
+Dealer skew inventory: A gold options dealer has inventory delta 1400 oz, gamma -75 oz per dollar, and vega 2100 dollars per vol point. A hedge rebalance is triggered by spot move dS that changes delta by 30 percent of current delta. Compute absolute dS. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_364
+Stochastic dominance screen: Strategy A terminal returns [-8,-2,4,11,19] percent with probabilities [0.08,0.17,0.35,0.25,0.15]. Strategy B returns [-5,0,3,9,15] with same probabilities. Compute expected utility difference A-B for U=1-exp(-3R) using decimal returns. Multiply by 100000 and round.
+### END
+
+### PROBLEM_ID: quant_365
+Causal Hawkes macro path: A CPI shock raises rates intensity by 0.9, rates events raise gold sell intensity by 0.55, and direct CPI-to-gold impact is -0.18. With decay-integrated kernel gains, compute total signed gold impulse -0.18 + 0.9*(-0.55). Multiply by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_366
+Quantum martingale test: Discounted price amplitudes produce expected next price 101.37 from current 101.05 under candidate pricing measure. If risk-free per-step growth is 1.0008, compute martingale violation in bps relative to current price. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_367
+Microeconomic price discrimination: A data vendor offers latency tiers with demand q(p)=120-0.08p for fast clients and q(p)=260-0.2p for slow clients. Marginal cost is 110 dollars. Compute monopoly price for fast tier under linear demand. Round dollars.
+### END
+
+### PROBLEM_ID: quant_368
+Commodity storage optionality: Gold lease optionality value is max(0,c-y)*inventory*T where convenience yield y follows mean 1.1 percent, funding c=3.8 percent, inventory 42000 oz, price 2040, T=0.25. Compute value in dollars divided by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_369
+Quantum Zeno stop-loss: Repeated risk checks every dt reduce transition probability to ruin by p_N=sin^2(theta/N)*N with theta=0.9 and N=36. Compute p_N multiplied by 100000 and round.
+### END
+
+### PROBLEM_ID: quant_370
+Macro balance-sheet channel: Bank lending supply elasticity to reserves is 0.38, reserves fall 640 billion, and credit multiplier into industrial metals demand is 0.006 percent per billion of lending. Compute demand shock percent assuming lending falls elasticity times reserves. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_371
+Variance swap replication: Realized variance forecast is 0.041, variance strike is 0.034, vega notional is 750000 dollars per variance point, and convexity drag is 18000 dollars. Compute expected PnL in dollars divided by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_372
+Entangled factor drawdown: Two strategies have marginal drawdown probabilities p1=0.08 and p2=0.11 with tail dependence coefficient 0.42. Approximate joint drawdown as lambda*min(p1,p2). Compute portfolio drawdown probability p1+p2-joint. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_373
+RBC productivity hedge: A technology shock z has AR(1) rho=0.91, innovation -0.018, and current z=0.024. Equity factor beta to z is 1.7, gold beta is -0.4. Compute next expected relative equity-minus-gold return contribution in bps. Round.
+### END
+
+### PROBLEM_ID: quant_374
+Optimal collateral allocation: Two margin accounts require liquidity with haircuts h=[0.06,0.18], expected returns r=[0.032,0.055], and liquidity scores l=[0.9,0.55]. Utility per dollar is r-0.4*h+0.02*l. Allocate all collateral to max utility. Return 1 for account 1, 2 for account 2.
+### END
+
+### PROBLEM_ID: quant_375
+Quantum Fourier seasonality: Intraday alpha over 8 bins is [2,1,-1,-3,-2,0,1,2] bps. Compute the magnitude of the discrete Fourier coefficient k=1. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_376
+Repo spiral fixed point: Haircut h satisfies h=h0+a*sigma*sqrt(1/(1-h)) with h0=0.04,a=1.8,sigma=0.11. Iterate from h=0.1 for 5 fixed-point iterations. Compute h multiplied by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_377
+Market-design batch auction: Continuous trading adverse selection cost is 1.8 bps per trade. Frequent batch auction every 100 ms lowers sniping cost by factor exp(-lambda*batch) with lambda=9/sec but adds delay cost 0.35 bps. Compute net cost in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_378
+Kinetic wealth model: Strategy capital share evolves by replicator equation dw/dt=w*(alpha-bar_alpha). With w0=0.18, alpha_strategy=0.14, bar_alpha=0.08, T=2 years, solve logistic share w(T)=w0*e^(dT)/(1-w0+w0*e^(dT)). Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_379
+Swaption smile SABR: SABR implied vol proxy is alpha/(F*K)^((1-beta)/2) times [1 + ((1-beta)^2/24)*(log(F/K))^2]. With alpha=0.021,beta=0.55,F=0.038,K=0.045, compute vol. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_380
+Quantum Kelly: A signal has two amplitudes whose squared probabilities imply p_win=0.537. Payoff ratio b=1.22, but decoherence reduces edge by factor exp(-0.31). Compute Kelly fraction ((p*b-(1-p))/b)*decoherence. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_381
+New Keynesian eigenvalue: Linearized system matrix for inflation-output dynamics is [[0.72,0.18],[-0.11,0.84]]. Compute spectral radius. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_382
+Limit-order option value: Posting a bid earns spread 0.9 ticks if filled, loses adverse selection A=1.6 ticks with probability p=0.28, and has queue fill probability q=0.43. Compute expected value per posted order in ticks multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_383
+Quantum control liquidation: Control u(t) reduces inventory and costs u^2 plus risk x^2. For scalar LQR with dx/dt=-u, horizon infinite, risk coefficient q=0.07 and control cost r=0.012, Riccati gain K=sqrt(q/r). For inventory 3.2 million, compute initial liquidation rate K*x in million units. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_384
+Macro news cross-gamma: Portfolio PnL approximation is delta_y*dy+delta_fx*dfx+0.5*gamma_yy*dy^2+gamma_yf*dy*dfx. Use delta_y=-220000 per bp, delta_fx=95000 per percent, gamma_yy=18000 per bp^2, gamma_yf=-31000 per bp-percent, dy=6 bps, dfx=-0.7 percent. Divide PnL by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_385
+Counterparty initial margin: SIMM-like margin is sqrt(sum_i m_i^2 + 2*rho*m1*m2) for rates margin 4.2 million, FX margin 2.7 million, and correlation 0.31. Compute margin in millions multiplied by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_386
+Quantum random feature budget: A kernel approximation error scales as 1/sqrt(M). Current error is 0.031 at M=4096 features. How many features are required for error 0.012? Round to nearest integer.
+### END
+
+### PROBLEM_ID: quant_387
+Macro fiscal impulse: Government spending shock is 280 billion with multiplier 0.74, import leakage 0.21, and inflation pass-through 0.16 percent per trillion output gap. Compute inflation impulse in bps. Round.
+### END
+
+### PROBLEM_ID: quant_388
+Stochastic volatility leverage: Heston instantaneous covariance between return and variance is rho*sigma_v*v with rho=-0.68, sigma_v=0.92, v=0.036. Compute covariance multiplied by 100000 and round.
+### END
+
+### PROBLEM_ID: quant_389
+Information rent in RFQ: A client knows fair value with signal precision tau_c=4.5 and dealer precision tau_d=2.1. Gaussian information rent share is tau_c/(tau_c+tau_d). On a 7.8 bps gross edge, compute client information rent in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_390
+Quantum error correction for signals: Three redundant classifiers have independent error probabilities [0.18,0.23,0.27]. Majority vote fails if at least two fail. Compute failure probability multiplied by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_391
+Cross-impact propagator: Trading asset A by q=9 million causes asset B move G_AB*q where G_AB(t)=0.000003*exp(-t/35min). At t=12 minutes, compute B move in bps. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_392
+Bayesian model averaging: Three alpha models have posterior probabilities [0.22,0.51,0.27] and expected daily alphas [3.1,1.8,-0.4] bps. Model uncertainty penalty is posterior variance of alphas times 0.15. Compute penalized alpha in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_393
+Quantum harmonic oscillator carry: A mean-reverting carry factor has potential k*x^2/2 with k=0.48 and mass m=1.7. Natural frequency omega=sqrt(k/m). Compute half-quantum energy 0.5*omega multiplied by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_394
+Industrial organization exchange fee: Exchange demand is Q=90000-220000*f contracts/day, marginal cost 0.03 dollars, and maker rebate is 0.11 dollars. Net fee f maximizes (f-cost-rebate)*Q. Compute optimal f in cents multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_395
+Climate macro hedge: Carbon price shock of 35 dollars/ton changes inflation by 0.9 bps per dollar and real yields by -0.35 bps per dollar. Gold return beta is 1.6 to inflation bps and -2.1 to real-yield bps. Compute gold return in bps and round.
+### END
+
+### PROBLEM_ID: quant_396
+Quantum Bayesian risk parity: Asset risk contributions before measurement are [0.31,0.27,0.22,0.20]. A drawdown observation applies likelihood weights [1.8,0.9,0.7,1.1]. Normalize and compute updated contribution of asset 1. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_397
+High-frequency thermodynamic limit: A strategy makes n=54000 micro bets with mean 0.000012 and variance 0.00000081 each. Compute annualized Sharpe using 252 days and daily aggregation. Multiply by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_398
+Macro liquidity preference: Money demand is M/P=Y*(i+phi)^-eta with Y=22.4 trillion, i=0.047, phi=0.006, eta=0.42. A rate shock lowers i by 75 bps. Compute percentage change in real money demand. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_399
+Quantum channel capacity for signals: A binary symmetric signal channel has bit-flip probability p=0.17. Capacity is 1-H2(p). Compute capacity in bits per signal. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_400
+Mini-fund first gate: Combine expected annual alpha 11.2 percent, volatility 8.6 percent, max drawdown penalty 0.35*14 percent, and operating drag 1.7 percent into fund score alpha/vol - penalty - drag. Compute score multiplied by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_401
+Quantum liquidity tomography: A two-venue order book density matrix has diagonal probabilities [0.58,0.42] and off-diagonal coherence 0.16. After dephasing with rate gamma=0.73 over 2.5 seconds, coherence becomes c*exp(-gamma*t). Compute remaining coherence multiplied by 100000 and round.
+### END
+
+### PROBLEM_ID: quant_402
+Monetary-policy reaction hedge: A reaction function has coefficients on inflation gap, unemployment gap, and financial stress [1.45,-0.62,-0.18]. Current shocks are [0.007,0.011,1.8]. Compute implied policy-rate shock in bps and round.
+### END
+
+### PROBLEM_ID: quant_403
+Rough Heston leverage edge: Expected skew PnL is notional*vega*skew_error*sqrt(T). Use notional multiplier 1, vega=430000, model skew=-0.41, market skew=-0.56, T=0.25. Compute PnL dollars divided by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_404
+Insurance balance-sheet arbitrage: A catastrophe bond spread is 940 bps, expected loss 310 bps, capital charge 260 bps, and liquidity premium required 180 bps. Compute excess spread in bps.
+### END
+
+### PROBLEM_ID: quant_405
+Quantum phase alpha: Two cyclical macro signals have phases 1.2 and 4.6 radians. Interference edge is A*cos(phase_diff) with A=8.4 bps/day. Compute edge in bps multiplied by 100 and round.
+### END
+
+### PROBLEM_ID: quant_406
+Limit-order queue hazard: A posted order has fill hazard lambda_f=0.38/sec and adverse move hazard lambda_a=0.22/sec. If fill occurs before adverse move the value is +0.7 ticks; otherwise -1.4 ticks. Compute expected value in ticks multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_407
+Affine credit intensity: Default intensity is lambda=a+b*x with a=0.006,b=0.021, and macro factor x follows current value 1.7. For LGD=0.58 and exposure 24 million over half a year, approximate CVA=E*LGD*(1-exp(-lambda*T)). Divide by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_408
+Dealer optimal spread: Arrival rate for client trades is Lambda(s)=90*exp(-0.45*s) per day where s is spread in bps. Expected daily revenue is s*Lambda(s)*tick_value with tick_value 320 dollars per bp. Find optimal s and compute revenue dollars at optimum. Round.
+### END
+
+### PROBLEM_ID: quant_409
+Quantum volatility clock: Trading time increment is proportional to measured energy E of a two-level system. Probabilities are [0.64,0.36], energies [1,5], and base clock is 240 events/min. Compute expected events per minute.
+### END
+
+### PROBLEM_ID: quant_410
+Macro term-premium carry: A 10-year future has DV01 820 dollars per contract, expected roll-down -7 bps, expected term-premium compression 11 bps, and financing drag 2 bps. For 430 contracts, compute expected PnL in dollars divided by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_411
+Stochastic control leverage: Fund utility is U=f*mu-0.5*gamma*f^2*sigma^2-k*f^4 with mu=0.13,sigma=0.18,gamma=3.2,k=0.015. Test leverage grid f=[0,0.5,1,1.5,2,2.5,3]. Return the f multiplied by 100 that maximizes U.
+### END
+
+### PROBLEM_ID: quant_412
+Quantum option delta: A digital state pays 1 if measurement exceeds barrier. Latent Gaussian mean is 0.18, vol is 0.42, barrier is 0.05, and spot sensitivity of mean is 0.003 per dollar. Compute digital delta phi(z)/vol*sensitivity for z=(mean-barrier)/vol. Multiply by 1000000 and round.
+### END
+
+### PROBLEM_ID: quant_413
+Commodity convenience-yield Kalman: Prior convenience yield is 1.8 percent with variance 0.64. Futures basis observation implies 2.6 percent with noise variance 0.25. Compute posterior yield in bps and round.
+### END
+
+### PROBLEM_ID: quant_414
+Industrial-organization dark pool: Fill probability in a dark pool is q=1-exp(-D*x) with D=0.000018 and hidden size x=75000 oz. Adverse selection cost conditional on fill is 0.42 dollars/oz, price improvement is 0.31 dollars/oz. Compute expected net value in dollars and round.
+### END
+
+### PROBLEM_ID: quant_415
+Quantum relative entropy alarm: Regime density eigenvalues yesterday were [0.62,0.25,0.13] and today are [0.48,0.31,0.21]. Compute KL(today||yesterday) in nats. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_416
+Cross-border macro capital flow: A rate differential shock of +85 bps, risk premium shock -40 bps, and expected depreciation +55 bps enter uncovered interest parity residual as i_dom-i_for-expected_dep-risk_premium. Compute residual in bps.
+### END
+
+### PROBLEM_ID: quant_417
+Volatility surface arbitrage: Total variance w(k)=a+b*k+c*k^2 with a=0.031,b=-0.14,c=0.62. Butterfly density proxy is second derivative 2c. Calendar slope over maturities is 0.004 per month. Compute product of density proxy and 6-month calendar slope. Multiply by 100000 and round.
+### END
+
+### PROBLEM_ID: quant_418
+Quantum transition market maker: A two-state Markov chain has transition matrix [[0.86,0.14],[0.33,0.67]]. Starting in calm state, compute probability of stress after 5 steps. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_419
+Micro principal-agent contract: A researcher chooses effort e with alpha production 2.4*sqrt(e) bps and cost 0.5*e^2. Fund pays share s=0.37 of produced alpha. Find effort maximizing s*2.4*sqrt(e)-0.5*e^2. Compute e multiplied by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_420
+Funding liquidity eigenstress: Funding network matrix is [[0.2,0.7,0.1],[0.4,0.1,0.5],[0.3,0.2,0.5]]. Compute the second-largest eigenvalue magnitude. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_421
+Quantum amplitude drawdown hedge: A hedge reduces crash amplitude by multiplying it by 0.74 and rebound amplitude by 0.93. Original crash probability is 0.16. After amplitude scaling and renormalization, compute crash probability. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_422
+Macro inventory cycle: Inventory accumulation follows I_next=0.81*I+0.34*demand_shock-0.22*rate_shock. With I=1.6, demand_shock=-0.9, and rate_shock=0.75, compute next inventory gap. Multiply by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_423
+Convex transaction tax: A Tobin tax has rate 0.8 bps plus quadratic congestion term 0.03 bps per million traded squared. For trade size 17 million and expected alpha 14 bps, compute net alpha after tax in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_424
+Quantum swap curve basis: A curve state is a superposition of level, slope, curvature with probabilities [0.46,0.29,0.25]. Payoffs in bps for a butterfly trade are [-3,12,27]. Compute expected payoff in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_425
+Liquidity-adjusted CAPM: Asset beta is 0.82, market excess return 6.4 percent, liquidity beta is 1.35, liquidity premium is 1.1 percent, and idiosyncratic alpha is 2.3 percent. Compute expected return in bps and round.
+### END
+
+### PROBLEM_ID: quant_426
+Open quantum walk fill model: Queue position can move forward, stay, or backward with probabilities [0.41,0.37,0.22]. Starting 6 units from top, approximate expected queue position after 20 events. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_427
+Macro stress VaR scaling: Base 99 percent VaR is 7.8 million. Stress multiplier equals exp(0.4*z_credit+0.25*z_rates+0.2*z_fx) with z values [1.1,-0.6,1.8]. Compute stressed VaR in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_428
+Stochastic dominance with liquidity: A trade has payoff distribution [12,4,-3,-18] bps with probabilities [0.22,0.41,0.29,0.08]. Liquidation cost is lognormal with mean 2.1 bps and variance 1.4. Compute expected net payoff in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_429
+Quantum phase estimation of cycle: A macro cycle frequency estimate uses phase phi=2*pi*0.37 with register size n=8. The closest phase integer is round(2^n*0.37). Return that integer.
+### END
+
+### PROBLEM_ID: quant_430
+XAU central-bank flow: Monthly central-bank gold purchase surprise is 42 tonnes. Price impact is 0.9 dollars/oz per tonne divided by sqrt(global liquidity index 1.6). Compute expected price impact in dollars multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_431
+Auction winner curse: Common value estimate has prior variance 25 and bidder signal variance 16. Winning among 9 bidders adds expected maximum signal bias sigma_signal*PhiInv((N-0.375)/(N+0.25)). Use PhiInv proxy 1.49. Compute posterior-adjusted winner curse discount. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_432
+Quantum Fisher information: A phase-encoded trading signal with pure state derivative norm squared 0.84 and overlap term 0.19 has quantum Fisher information 4*(norm2-overlap). Compute QFI multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_433
+Macro nowcast shrinkage: GDP nowcast from hard data is 1.7 percent, text model nowcast is 2.8 percent. Their variances are 0.36 and 1.21. Compute inverse-variance combined nowcast in percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_434
+Hidden Markov carry crash: Carry strategy has state returns calm=0.09/year and crash=-0.31/year. Stationary crash probability from transitions calm-to-crash 0.04, crash-to-calm 0.22. Compute stationary expected return in bps.
+### END
+
+### PROBLEM_ID: quant_435
+Quantum lattice gas liquidity: Density evolves rho_next=rho-D*(rho-left)-(rho-right)*D with rho=0.63,left=0.71,right=0.44,D=0.18. Compute rho_next multiplied by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_436
+Volcker inventory economics: Expected client facilitation revenue is 2.6 million, inventory VaR capital cost is 0.14*11 million, and compliance fixed cost is 0.38 million. Compute net desk contribution in dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_437
+Cross-entropy model allocation: Four sleeve probabilities from a regime model are [0.48,0.22,0.18,0.12]. Target robust allocation is [0.35,0.25,0.25,0.15]. Compute cross entropy -sum target_i log(model_i). Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_438
+Quantum tunneling liquidity rescue: Crisis liquidity arrival probability is exp(-barrier/liquidity_energy). Barrier is 8.5, energy from central-bank facility is 3.2, and private balance sheet adds 1.1. Compute arrival probability multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_439
+New Keynesian determinacy: Linear policy system has eigenvalues 1.21 and 0.74. With one forward-looking variable, determinacy requires exactly one eigenvalue outside unit circle. Return 1 if determinate, 0 otherwise.
+### END
+
+### PROBLEM_ID: quant_440
+Collateral transformation carry: Borrow HQLA at 42 bps, lend lower-grade collateral at 118 bps, haircut consumes 9 percent funded at 5.1 percent, and operational capital cost is 17 bps. Compute net carry in bps.
+### END
+
+### PROBLEM_ID: quant_441
+Quantum signal decoherence: A signal's Sharpe contribution is 1.45 before latency. Coherence decays as exp(-(latency/tau)^2) with latency=38 ms and tau=55 ms. Compute effective Sharpe multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_442
+Microstructure invariance: Bet size under market microstructure invariance scales with (volume*volatility)^(-2/3). If volume doubles and volatility rises 35 percent, compute new size as fraction of old. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_443
+Jump-to-default quanto: A foreign bond has spread 420 bps, FX devaluation on default 24 percent, default intensity 0.035, LGD bond 0.61, and FX hedge notional 8 million. Compute expected annual quanto default loss in dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_444
+Quantum eigensolver allocation: Candidate binary portfolios have energies E=[-0.14,-0.09,-0.21,-0.04,-0.18]. Soft quantum sampler temperature is 0.07 with probabilities proportional to exp(-E/T). Compute probability of selecting the minimum-energy portfolio. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_445
+Term-structure butterfly: Long 2 units of 5y, short 1 unit each of 2y and 10y. DV01s are [410,690,1110] dollars/bp. Yield shocks are [4,-7,-13] bps. Compute PnL in dollars and round.
+### END
+
+### PROBLEM_ID: quant_446
+Endogenous margin spiral: Price impact per forced-sale dollar is 0.00000004. Initial deleveraging is 180 million, margin feedback multiplier is 1/(1-rho) with rho=0.37. Compute total price drop in percent. Multiply by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_447
+Quantum annealed feature selection: Feature subset energy is validation_loss+lambda*k-coherence_bonus. Use loss=0.742, lambda=0.006, k=37, bonus=0.058. Compute energy multiplied by 100000.
+### END
+
+### PROBLEM_ID: quant_448
+Macro reserve currency premium: Dollar safe-asset demand shock lowers Treasury yield by 23 bps, raises dollar by 1.8 percent, and gold has beta -0.7 to dollar percent plus -1.9 to real-yield bps. Compute gold return in bps.
+### END
+
+### PROBLEM_ID: quant_449
+Variance-gamma tail: Variance-gamma process has theta=-0.03, sigma=0.12, nu=0.18 over T=0.25. Mean is theta*T and variance is (sigma^2+theta^2*nu)*T. Compute variance multiplied by 1000000 and round.
+### END
+
+### PROBLEM_ID: quant_450
+Quantum Bayesian committee: Three models vote long with amplitudes sqrt([0.52,0.61,0.47]) and credibility weights [0.4,0.35,0.25]. Use weighted probability average. Compute long probability multiplied by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_451
+Dealer balance-sheet shadow price: A trade consumes balance sheet 14 million for 9 days. Internal shadow balance-sheet rate is 7.8 percent annual. Client spread revenue is 9200 dollars. Compute net economic value in dollars and round.
+### END
+
+### PROBLEM_ID: quant_452
+Quantum no-cloning data edge: A proprietary signal loses exclusivity with copy probability p=0.13 per month. Edge is 19 bps/month while exclusive and 4 bps/month after copied. Compute expected cumulative edge over 12 months. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_453
+Macro debt sustainability: Debt/GDP evolves d_next=((1+r)/(1+g))*d-primary_surplus. With d=1.18,r=0.047,g=0.021,primary_surplus=-0.028, compute next debt/GDP. Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_454
+Order-flow propagator calibration: Impact response R(t)=A*(1-exp(-t/tau)) with R(30s)=1.9 bps, tau=22 seconds. Solve A and compute asymptotic impact in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_455
+Quantum adiabatic turnover: Minimum spectral gap is 0.08 and adiabatic runtime scales as gap^-2. If one runtime unit costs 17 seconds, compute required runtime in minutes. Round.
+### END
+
+### PROBLEM_ID: quant_456
+Skewed-t expected shortfall: A strategy has t tail scale 2.4 million, df=5, and skew multiplier 1.35 on left tail. Use ES_99 proxy scale*skew*(df+z^2)/(df-1) with z=2.326. Divide by 100000 and round.
+### END
+
+### PROBLEM_ID: quant_457
+Macro commodity pass-through: Oil shock 12 percent, gold correlation shock -0.23, inflation beta 0.18, real-yield offset -0.09, and risk-aversion add-on 0.31. Compute net gold return percent using sum of components times oil shock. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_458
+Quantum residualization: Signal vector s=[0.8,-0.1,0.5] is residualized against macro vector m=[0.4,0.6,0.2]. Compute squared norm of residual s - proj_m(s). Multiply by 10000 and round.
+### END
+
+### PROBLEM_ID: quant_459
+Dark-pool toxicity score: Toxicity is VPIN*sqrt(cancel_rate)*spread_z. Use VPIN=0.37, cancel_rate=0.64, spread_z=2.8. Compute toxicity score multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_460
+XVA capital valuation adjustment: Economic capital is 38 million, hurdle rate 11 percent, allocation period 0.75 years, and survival probability average 0.985. Compute KVA in dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_461
+Quantum regime mutual information: Regime R has entropy 1.74 bits. After observing signal S, conditional entropy H(R|S)=0.93 bits. If the signal fires 320 times per day, compute information flow in bits/day. Round.
+### END
+
+### PROBLEM_ID: quant_462
+Behavioral macro reflexivity: Price impact coefficient is 0.42, extrapolative demand coefficient is 0.58, and fundamental anchor is 0.31. Reflexive multiplier is 1/(1-impact*demand*(1-anchor)). Compute multiplier multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_463
+Exotic barrier Greeks: Barrier option has delta 0.41, gamma -0.018, vega 0.72, and spot-vol correlation shock dS=-35 dollars, dvol=4.5 points. Compute PnL proxy delta*dS+0.5*gamma*dS^2+vega*dvol*100. Round.
+### END
+
+### PROBLEM_ID: quant_464
+Quantum portfolio purity: A mixed allocation density matrix has trace(rho^2)=0.68. Diversification entropy proxy is 1-purity. Compute proxy multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_465
+Macro liquidity trap option: Policy put payoff is max(0,threshold-growth) with threshold=1.2 percent. Growth forecast is normal mean 0.6 percent and sigma 0.9 percent. Use Bachelier put formula with z=(K-mu)/sigma. Compute expected payoff percent multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_466
+Smart-order-routing economics: Venue A fee -0.12 bps, fill probability 0.44, adverse selection 0.31 bps. Venue B fee 0.05 bps, fill probability 0.71, adverse selection 0.52 bps. Compute EV_A-EV_B in bps where EV=fill*(spread_capture-fee-adverse) with spread_capture=0.8. Multiply by 1000.
+### END
+
+### PROBLEM_ID: quant_467
+Quantum stochastic discount: State amplitudes imply probabilities [0.25,0.50,0.25]. Marginal utilities are [1.4,0.92,0.61]. Normalize SDF to mean 0.99 and compute SDF in worst state. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_468
+Macro factor half-life: A real-rate shock decays AR(1) with rho=0.965 daily. Compute half-life in trading days using log(0.5)/log(rho). Round.
+### END
+
+### PROBLEM_ID: quant_469
+Coherent risk allocation: Portfolio ES is 12 million. Marginal ES contributions are [0.31,0.27,0.18,0.24]. If sleeve 2 is cut by 40 percent and ES scales linearly before renormalization, compute new ES in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_470
+Quantum entanglement drawdown: Two alpha sleeves have correlation rho=-0.48. Entanglement diversification score is sqrt(1-rho^2). Compute score multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_471
+Treasury futures cheapest-to-deliver: Three bonds have conversion-adjusted invoice prices [101.8,99.4,103.2] and accrued carry benefits [0.9,0.2,1.7]. Compute net basis price invoice-carry minimum. Multiply by 100 and round.
+### END
+
+### PROBLEM_ID: quant_472
+Quantum Monte Carlo Greeks: Estimator variance without amplitude estimation is 0.044. Quantum amplitude estimation reduces RMSE by factor M for M=32 oracle calls versus classical sqrt(M). Compute variance reduction ratio classical_variance/quantum_variance. Round.
+### END
+
+### PROBLEM_ID: quant_473
+Inflation-linked bond breakeven: Nominal yield 4.18 percent, real yield 1.73 percent, inflation risk premium 0.42 percent, liquidity premium -0.18 percent. Compute expected inflation component in bps.
+### END
+
+### PROBLEM_ID: quant_474
+Latency-option delta: A latency arbitrage option pays max(0,edge-c*latency). Edge=3.2 bps, c=0.045 bps/ms, latency is normal mean 41 ms and sigma 8 ms. Approximate expected payoff by Bachelier call. Multiply bps by 100.
+### END
+
+### PROBLEM_ID: quant_475
+Quantum control kill switch: Risk state evolves x_next=0.74*x+0.31*u+shock. Current x=2.1, shock=0.8, and kill switch requires x_next<1.0. Compute minimum negative control u. Multiply absolute value by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_476
+Macro trade balance elasticity: Currency depreciation 6 percent, export elasticity 0.72, import elasticity -0.48, export share 0.13 of GDP, import share 0.16. Compute trade-balance change as percent of GDP. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_477
+LOB spectral gap: A queue transition matrix has eigenvalues [1,0.83,0.51,-0.22]. Mixing speed proxy is 1-abs(lambda2). Compute proxy multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_478
+Quantum covariance arbitrage: Density matrices rho and sigma have diagonal eigenvalues [0.7,0.2,0.1] and [0.5,0.3,0.2]. Compute trace distance 0.5*sum abs(diff). Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_479
+Long-memory macro factor: Fractional differencing parameter d=0.37. Autocorrelation asymptotic exponent is 2d-1. Compute absolute exponent multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_480
+Variance risk premium harvest: Implied variance is 0.052, expected realized variance 0.037, crash-loss adjustment 0.006, transaction cost 0.002. Compute net variance premium. Multiply by 100000.
+### END
+
+### PROBLEM_ID: quant_481
+Quantum-inspired transformer budget: Attention cost scales n^2*d. A market-event transformer uses n=768 tokens and d=256. A low-rank quantum kernel reduces cost by rank/n with rank=96. Compute reduced multiply count divided by 1000000 and round.
+### END
+
+### PROBLEM_ID: quant_482
+Micro monopoly exchange data: Demand for ultra-low-latency feed is p=18000-35q, marginal cost is 1200. Compute profit-maximizing q and monthly revenue p*q divided by 1000.
+### END
+
+### PROBLEM_ID: quant_483
+Macro bank-run threshold: Depositors run if perceived solvency s below threshold 0.62. Beliefs are normal mean 0.68, sigma 0.07. Compute run probability. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_484
+Quantum martingale residual entropy: Residual signs have probabilities [up,flat,down]=[0.37,0.18,0.45]. Compute Shannon entropy in bits. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_485
+Credit curve roll-down: A 5y CDS spread is 138 bps, 4y spread is 121 bps, risky PV01 is 4.2 years, and carry spread income over one year is 138 bps. Compute total carry plus roll-down PnL in bps-PV01 terms: spread_income + (spread_5y-spread_4y)*PV01. Round.
+### END
+
+### PROBLEM_ID: quant_486
+Quantum amplitude risk limit: Allocation amplitudes are [0.5,0.4,0.3,sqrt(0.5)]. Risk limit caps any squared amplitude at 0.40 after normalization. Compute the largest normalized squared amplitude. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_487
+Taylor-rule gold hedge: Inflation gap is 1.4 percent, output gap -0.8 percent, and central bank coefficient surprise relative to expected is +0.35 on inflation and -0.2 on output. Gold return beta to policy surprise is -2.6 per percent rate. Compute gold return bps.
+### END
+
+### PROBLEM_ID: quant_488
+Optimal execution participation: Market volume curve over 6 buckets is [8,12,15,19,14,10] percent of day. Need execute 9.5 percent POV but cap per bucket at 1.6 million oz and ADV is 18 million oz. Compute total executed ounces divided by 1000.
+### END
+
+### PROBLEM_ID: quant_489
+Quantum signal arbitration: Two alpha signals have expected returns 5.2 and 3.8 bps, covariance 6.1, variances 16 and 9. Minimum-variance combination with weights summing to 1 has w1=(var2-cov)/(var1+var2-2cov). Compute combined expected return in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_490
+Macro sovereign risk premium: Fiscal deficit shock 2.1 percent GDP, debt ratio 112 percent, external funding share 0.38, and reserve coverage 0.72. Spread impact bps=45*deficit*funding_share/(reserve_coverage). Compute spread impact.
+### END
+
+### PROBLEM_ID: quant_491
+Quantum Wasserstein stress: Two Gaussian portfolio loss models have means 3.2 and 5.7 million, standard deviations 2.1 and 3.4 million. Compute squared W2 distance (dm)^2+(ds)^2 in million-squared units. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_492
+ETF creation basket arbitrage: ETF trades 42 bps rich to NAV. Creation cost is 9 bps, borrow cost 6 bps, execution impact 11 bps, and fail risk expected cost 4 bps. Compute net arbitrage in bps.
+### END
+
+### PROBLEM_ID: quant_493
+Long-run risk pricing: Consumption growth volatility is 1.8 percent, risk aversion 9, intertemporal elasticity parameter psi=1.4, and persistence loading 0.72. Risk premium proxy is gamma*psi*persistence*sigma^2. Compute in bps.
+### END
+
+### PROBLEM_ID: quant_494
+Quantum circuit latency: A signal circuit has gate depths [14,22,9,31], each gate takes 37 ns, and measurement overhead is 420 ns. Compute total latency in microseconds multiplied by 1000 and round.
+### END
+
+### PROBLEM_ID: quant_495
+Macro liquidity-adjusted Sharpe: Strategy expected return 9.8 percent, volatility 6.3 percent, liquidation horizon 5 days, daily liquidation cost 0.18 percent, and tail funding add-on 1.1 percent annually. Compute adjusted Sharpe multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_496
+Bayesian execution alpha: Prior fill alpha mean 0.42 ticks variance 0.09. Ten child orders have sample mean 0.18 ticks and observation variance 0.16. Compute posterior mean ticks multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_497
+Quantum credit migration: Rating migration probabilities from A to [AAA,AA,A,BBB,BB,D] are [0.02,0.09,0.78,0.08,0.025,0.005]. Losses in bps are [-5,2,0,35,180,6200]. Compute expected loss in bps multiplied by 10.
+### END
+
+### PROBLEM_ID: quant_498
+Regulatory leverage constraint: Gross assets 2.4 billion, tier-one capital 180 million, supplementary leverage ratio minimum 5 percent. Compute unused balance-sheet capacity in millions before breaching SLR.
+### END
+
+### PROBLEM_ID: quant_499
+Quantum chaos market diagnostic: Largest Lyapunov exponent estimate is 0.037 per minute. Predictability horizon is log(error_tolerance/error_initial)/lambda with error_initial=0.0001 and tolerance=0.01. Compute horizon in minutes and round.
+### END
+
+### PROBLEM_ID: quant_500
+Mini-fund second gate: Combine module scores from quantum signal 0.74, macro timing 0.61, micro execution 0.83, and risk governance 0.58 with weights [0.30,0.25,0.25,0.20]. Compute weighted readiness score multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_501
+Quantum stochastic-vol calibration: A volatility qubit has excited-state probability equal to variance regime probability. Prior p=0.28, likelihood of observing a 3-sigma move is 0.19 in high-vol and 0.025 in low-vol. Compute posterior high-vol probability. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_502
+Micro tick-size pilot: Reducing tick size from 1 cent to 0.5 cents lowers spread by 38 percent but queue priority value falls from 0.42 to 0.19 cents. If fill probability rises from 0.31 to 0.44, compute net expected improvement in cents per order. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_503
+Macro reserve reaction: A sovereign wealth fund rebalances 0.8 percent of 910 billion reserves from dollars to gold. Gold market depth absorbs 1 billion dollars with 0.42 percent price impact. Compute expected gold price impact percent. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_504
+Quantum jump unraveling: A Poisson quantum jump process has base intensity 0.014/sec and state-dependent multiplier 1+2*p_excited where p_excited=0.37. Compute probability of at least one jump in 90 seconds. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_505
+Cross-gamma macro book: Portfolio has rate delta -1.8 million per 1 percent, FX delta 0.9 million per 1 percent, and cross-gamma -0.42 million per percent squared. Rate shock is +0.35 percent and FX shock is -1.2 percent. Compute PnL in dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_506
+Adversarial order-flow game: Informed trader chooses size q to maximize alpha*q - lambda*q^2 - fee*q with alpha=0.74 ticks, lambda=0.018 ticks per unit squared, fee=0.06 ticks. Compute optimal q multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_507
+Quantum Grover screening: A research database has 4096 candidate anomalies and 7 true anomalies. Classical search checks half the database on average. Grover iterations are about pi/4*sqrt(N/M). Compute classical checks divided by Grover iterations and round.
+### END
+
+### PROBLEM_ID: quant_508
+Macro housing transmission: Mortgage-rate shock +110 bps reduces housing starts by elasticity -0.85, housing starts weight in GDP is 3.7 percent, and wealth-effect multiplier is 1.6. Compute GDP growth hit in bps.
+### END
+
+### PROBLEM_ID: quant_509
+Volga-vanna stress: Option book has vega 540000, volga 83000 per vol-point squared, vanna -27000 per percent spot-vol point. Stress is spot -4.2 percent and vol +6.5 points. Compute PnL dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_510
+Quantum transport cost: Moving probability mass from old regime distribution [0.6,0.3,0.1] to new [0.2,0.5,0.3] across ordered states has earth-mover distance on line. Compute distance multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_511
+Micro batch clearing price: Demand curve P=2050-0.004Q and supply curve P=2042+0.006Q where Q is ounces in thousands. Compute auction clearing quantity in ounces and round.
+### END
+
+### PROBLEM_ID: quant_512
+Liquidity coverage ratio tradeoff: HQLA is 420 million, 30-day stressed outflows 510 million, and proposed strategy consumes 35 million HQLA but earns 2.4 million annually. Compute post-trade LCR percentage multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_513
+Quantum heat-bath rebalancing: Portfolio temperature T=0.18 sets weights proportional to exp(signal_i/T) for signals [0.06,0.03,-0.01,0.08]. Compute largest weight multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_514
+Macro real-rate decomposition: Nominal 10y yield rises 31 bps, breakeven inflation rises 19 bps, term premium rises 7 bps. Compute change in expected real short-rate component in bps.
+### END
+
+### PROBLEM_ID: quant_515
+CVaR optimizer: Three scenario losses for a sleeve are [1.2,3.8,9.6,14.2,22.0] million with equal probabilities. Compute empirical 80 percent expected shortfall using losses at or above the 80th percentile. Multiply millions by 100.
+### END
+
+### PROBLEM_ID: quant_516
+Quantum arbitrage witness: Payoff matrix columns are states and rows are assets: [[1,1,1],[0.8,1.1,1.5],[1.3,0.9,0.7]]. Prices are [0.97,1.08,0.96]. Test state-price q=[0.22,0.51,0.30]. Compute maximum absolute pricing error. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_517
+Monopsony data-labor market: Quant researcher supply is w=120+0.8L thousand dollars, marginal revenue product is 360-0.4L. A monopsonist sets MCL=120+1.6L equal to MRP. Compute hired researchers L multiplied by 10.
+### END
+
+### PROBLEM_ID: quant_518
+Sovereign balance-of-payments stress: FX reserves 290 billion, monthly current-account deficit 8.2 billion, short-term external debt rollover need 46 billion, and usable reserve haircut 0.74. Compute reserve adequacy months after debt rollover. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_519
+Quantum amplitude calibration: Predicted probability p=0.64 is recalibrated through amplitude angle theta=arcsin(sqrt(p)); calibration subtracts 0.08 radians. Compute calibrated probability. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_520
+Execution alpha decay: Pre-trade alpha is 5.6 bps and decays with half-life 14 minutes. Implementation delay is 9 minutes and impact cost is 1.8 bps. Compute remaining net alpha in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_521
+Macro inventory option: Strategic petroleum reserve release probability is 0.18. If release occurs, inflation falls 22 bps and real rates rise 8 bps. Gold beta to inflation is 1.4 and to real rates is -2.2. Compute expected gold move in bps.
+### END
+
+### PROBLEM_ID: quant_522
+Quantum phase-space VaR: Wigner-like loss density has mean vector [1.2,-0.4] million and covariance [[4.0,1.1],[1.1,2.3]]. Compute portfolio variance for weight vector [0.7,0.3]. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_523
+Dealer inventory indifference: Utility is spread*q - 0.5*risk_aversion*sigma^2*(inventory+q)^2. With spread=0.8 ticks, risk_aversion=0.03, sigma=1.6 ticks, inventory=12 units, find q maximizing utility. Multiply q by 100 and round.
+### END
+
+### PROBLEM_ID: quant_524
+Macro inflation-fix convexity: CPI fixing payoff is linear in CPI plus convexity 0.5*gamma*variance. Notional is 40 million, gamma=1.8, CPI variance over horizon 0.00036. Compute convexity value dollars.
+### END
+
+### PROBLEM_ID: quant_525
+Quantum tensor factor model: Three factor amplitudes are stored in rank-2 tensor with singular values [3.7,1.4]. Fraction of squared energy captured by rank 1 is s1^2/(s1^2+s2^2). Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_526
+Micro maker-taker inversion: Maker rebate is 0.22 bps, taker fee 0.31 bps, adverse selection to makers 0.47 bps, and spread capture half-spread 0.38 bps. Compute maker expected edge in bps multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_527
+Systemic risk CoVaR: Institution VaR is 4.6 percent. Market VaR conditional on institution distress is 8.9 percent and conditional on median state is 3.1 percent. Compute Delta CoVaR in bps.
+### END
+
+### PROBLEM_ID: quant_528
+Quantum diffusion map: Similarities from a current market state to three regimes are [0.91,0.37,0.22]. Diffusion time t=3 uses weights proportional to similarity^t. Compute probability of regime 1. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_529
+Macro corporate-profit margin: Unit labor cost rises 3.8 percent, pricing power passes through 2.1 percent, import cost relief is 0.7 percent, and initial margin is 14.5 percent of sales. Compute new margin percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_530
+Rough volatility memory kernel: Kernel weight for lag t is t^(H-0.5) with H=0.08. Compute ratio of weight at 5 minutes to weight at 80 minutes. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_531
+Quantum signal-to-noise: A measurement has signal amplitude 0.18, shot noise variance p*(1-p)/N with p=0.53,N=1200, and technical noise variance 0.0009. Compute SNR=amplitude/sqrt(total_variance). Multiply by 1000.
+### END
+
+### PROBLEM_ID: quant_532
+FX reserve sterilization: Central bank buys 12 billion dollars, sterilizes 65 percent with bills costing 4.7 percent while reserves earn 3.9 percent. Compute annual carry cost in million dollars.
+### END
+
+### PROBLEM_ID: quant_533
+Limit-order survival: Queue cancellation ahead of the order is Poisson with rate 11/sec and market orders consuming ahead have rate 4/sec. Need 80 units removed from ahead. Approximate expected time to fill in seconds. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_534
+Quantum covariance cleaning: Marchenko-Pastur upper edge is sigma^2*(1+sqrt(q))^2 with sigma^2=1 and q=N/T=80/320. Count eigenvalues [2.4,2.0,1.7,1.2,0.8,0.5] above the edge.
+### END
+
+### PROBLEM_ID: quant_535
+Macro sanctions shock: Sanctions reduce commodity supply 7 percent. Price elasticity of demand is -0.28 and pass-through to CPI basket weight is 4.3 percent. Compute CPI impulse in bps.
+### END
+
+### PROBLEM_ID: quant_536
+Callable bond negative convexity: Duration is 6.8, convexity is -42, yield shock is -55 bps. Approximate price change percent = -D*dy+0.5*C*dy^2 where dy decimal. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_537
+Quantum portfolio teleportation: A signal transferred from research to execution has fidelity 0.88. Expected alpha is 7.5 bps before transfer and execution slippage is 1.1 bps. Compute delivered alpha in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_538
+Micro matching-engine priority: Pro-rata allocation gives fill share q_i/sum q. Queue has our size 180, others [220,340,160,100], incoming market order 310. Compute our expected fill units.
+### END
+
+### PROBLEM_ID: quant_539
+Macro exchange-rate overshooting: Dornbusch overshoot is interest shock divided by adjustment speed. Interest shock is 1.25 percent, long-run depreciation is 3.4 percent, speed parameter 0.42. Compute initial depreciation percent. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_540
+Entropy-regularized allocation: Maximize sum w_i*r_i - tau*sum w_i*log(w_i) gives softmax weights with r=[0.04,0.07,0.01], tau=0.025. Compute weight on asset 2. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_541
+Quantum stop-loss reflection: A Brownian alpha process starts at x=1.4 with upper target 3.2 and lower stop 0. Probability of target before stop is x/upper. A quantum reflection overlay adds 0.06 probability. Compute final target probability multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_542
+Commodity calendar spread: Front-month convenience yield 5.1 percent, storage cost 1.8 percent, funding 4.3 percent, maturity gap 0.25 years, spot 2040. Compute fair backwardation dollars S*(y-storage-funding)*T. Round.
+### END
+
+### PROBLEM_ID: quant_543
+Macro labor-market Beveridge: Vacancy-unemployment curve is v=A*u^-eta with A=0.09 and eta=0.72. If unemployment rises from 3.8 to 4.6 percent, compute percentage change in vacancies. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_544
+Quantum adversarial robustness: A classifier margin is 0.27. Gradient norm with respect to spoofing perturbation is 1.8, and allowed perturbation epsilon=0.09. Robust margin is margin-epsilon*norm. Compute robust margin multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_545
+Dealer credit valuation: Client trade expected positive exposure is 6.4 million, unilateral CVA spread is 72 bps over 3 years with flat hazard approximation, and discount factor average 0.94. Compute CVA dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_546
+Macro fiscal dominance probability: Logistic probability of fiscal dominance is 1/(1+exp(-z)) where z=-3.2+1.8*debt_ratio+0.7*deficit_ratio+0.5*inflation_gap. Use debt=1.25, deficit=0.07, inflation_gap=0.018. Multiply probability by 10000.
+### END
+
+### PROBLEM_ID: quant_547
+Quantum state compression: A feature state has 1024 amplitudes. Tensor-network compression keeps bond dimension 32 across 10 bonds. Approximate parameter count 10*32^2. Compute compression ratio original/parameters multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_548
+Micro toxicity break-even: A market maker earns half-spread 0.45 ticks and pays fee 0.05 ticks. Adverse selection loss is L ticks with probability p. If L=2.1, find maximum p for nonnegative expected value. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_549
+Macro energy substitution: Gas price rises 18 percent. Industrial demand elasticity to gas is -0.31, substitution elasticity toward electricity is 0.44, and power producer beta to electricity demand is 1.7. Compute producer return percent. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_550
+Quantum barrier risk parity: Barrier breach amplitudes for four sleeves are [0.22,0.31,0.18,0.27]. Normalize squared amplitudes to breach probabilities and compute Herfindahl concentration. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_551
+Machine-learning deflated Sharpe: Observed Sharpe is 2.05, number of trials 240, average correlation among trials 0.18. Use deflated proxy SR/sqrt(1+(N-1)*rho). Multiply by 1000.
+### END
+
+### PROBLEM_ID: quant_552
+Macro Phillips option: Inflation payoff max(pi-3 percent,0) with pi normal mean 2.4 percent and sigma 1.1 percent. Use Bachelier call formula. Compute payoff percent multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_553
+Quantum-clock arbitrage: Two feeds arrive with latency distributions normal means [280,340] microseconds and sigmas [35,60]. Probability fast feed beats slow feed equals P(L1<L2). Compute probability multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_554
+Cross-impact no-dynamic-arbitrage: Impact matrix [[0.12,0.09],[0.09,0.05]] must be positive semidefinite. Compute determinant multiplied by 100000. If negative, return negative value.
+### END
+
+### PROBLEM_ID: quant_555
+Quantum liquidation eigenmode: Risk matrix [[0.06,0.025],[0.025,0.04]] has most dangerous eigenvalue. Compute largest eigenvalue multiplied by 100000.
+### END
+
+### PROBLEM_ID: quant_556
+Macro sovereign reserve option: Emergency IMF line of 55 billion activates with probability 0.35 and lowers spread by 180 bps. Bond portfolio DV01 is 920000 dollars/bp. Compute expected spread-relief value dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_557
+Micro information leakage: Parent order is sliced into 24 clips. Each clip leaks with probability 0.035 independently; if any leak occurs, impact cost jumps by 7.8 bps on 18 million notional. Compute expected leakage cost dollars.
+### END
+
+### PROBLEM_ID: quant_558
+Quantum statistical arbitrage: Pair-spread state has mean reversion frequency omega=0.42/day and damping gamma=0.11/day. Quality factor Q=omega/(2*gamma). Compute Q multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_559
+Macro import-price pass-through: Currency falls 9 percent, import share in CPI is 18 percent, first-stage pass-through is 0.42, second-round wage amplification is 0.28. Compute total CPI impulse in bps.
+### END
+
+### PROBLEM_ID: quant_560
+Repo fails option: Expected specialness income is 2.1 bps/day, fail probability 0.07, fail loss 18 bps, and optional delivery benefit 0.9 bps/day. Over 5 days compute expected net bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_561
+Quantum Kelly under ambiguity: Win probability interval is [0.51,0.58], payoff ratio 1.4, and ambiguity aversion uses lower probability plus 0.25 times interval width penalty. Compute robust Kelly fraction. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_562
+Macro demographic drag: Labor-force growth falls from 0.9 to 0.2 percent, capital deepening adds 0.6 percent, TFP 1.1 percent, labor share 0.63. Compute potential GDP growth percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_563
+Quantum latent liquidity: Hidden liquidity amplitude decays with displayed imbalance I by a=exp(-0.4*abs(I)). For I=-1.7 and base hidden size 62000 oz, expected revealed size is a^2*base. Round ounces.
+### END
+
+### PROBLEM_ID: quant_564
+Market-maker capital rotation: Desk capital 85 million can support option book ROE 18 percent with vol 22 percent or basis book ROE 11 percent with vol 7 percent. With risk budget vol cap 12 percent and linear allocation, compute max option allocation weight. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_565
+Quantum measurement cost: Each alpha observation increases log-likelihood by 0.014 nats but costs 280 dollars. A deployment requires 8 nats of evidence. Compute total data cost dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_566
+Macro central-bank loss: Central bank bond portfolio duration is 6.2, holdings 4.8 trillion, and yields rise 85 bps. Ignore convexity and compute mark-to-market loss in billions.
+### END
+
+### PROBLEM_ID: quant_567
+Micro queue-jump economics: Paying for priority costs 0.18 ticks and improves fill probability from 0.36 to 0.57. Filled order expected alpha before priority cost is 0.74 ticks. Compute incremental value in ticks multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_568
+Quantum copula tail: Tail dependence proxy for entangled Gaussian signals is 2*Phi(-sqrt((1-rho)/(1+rho))*z) with rho=0.62,z=2.33. Use Phi(-1.13)=0.129 and compute proxy multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_569
+Macro productivity real-rate: Natural real rate proxy r*=0.5*productivity_growth+0.3*labor_growth-0.2*savings_glut. Use productivity=1.4, labor=0.3, savings_glut=2.1 percent. Compute r* in bps.
+### END
+
+### PROBLEM_ID: quant_570
+Futures margin procyclicality: Initial margin is 6.5 percent of notional at vol 18 percent and scales linearly with vol. Vol jumps to 31 percent on 140 million notional. Compute margin call in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_571
+Quantum residual alpha purity: Three alpha streams have covariance matrix diagonal [4,9,16] and pairwise correlations [0.2,-0.1,0.35] for pairs (12,13,23). Compute portfolio variance for equal weights. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_572
+Macro inequality demand: Marginal propensity to consume falls by 0.18 when income shifts 2.6 percent of GDP to top decile. Fiscal multiplier is 1.4. Compute GDP demand hit percent. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_573
+Quantum kernel ridge: Effective degrees of freedom is sum lambda_i/(lambda_i+ridge) for eigenvalues [12,5,2.1,0.9,0.25] and ridge=1.4. Compute EDF multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_574
+Convertible bond arb: Convertible delta is 0.62, bond floor 84, conversion value 97, market price 108, borrow cost 2.8 percent, coupon 3.5 percent, hedge financing 4.1 percent on delta stock value. Compute one-year carry percent of price multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_575
+Quantum signal ensemble diversity: Ensemble disagreement entropy for votes [long,long,flat,short,long,flat,short] is Shannon entropy over classes. Multiply bits by 10000.
+### END
+
+### PROBLEM_ID: quant_576
+Macro liquidity swap: Cross-currency basis is -38 bps, dollar funding spread is 74 bps, collateral yield pickup is 21 bps, and hedge cost is 9 bps. Compute net funding advantage in bps.
+### END
+
+### PROBLEM_ID: quant_577
+Micro spoofing detector: Cancel-to-trade ratio z-score is 3.1, order-book imbalance z-score is 2.4, and price-reversal z-score is 1.7. Detector score is quadratic form z'Wz with diagonal weights [0.4,0.35,0.25]. Compute score multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_578
+Quantum likelihood ratio: Observed event has likelihood 0.031 under alpha regime and 0.008 under noise regime. Prior alpha probability is 0.18. Compute posterior alpha probability. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_579
+Macro fiscal reaction: Primary surplus response to debt gap is phi=0.045. Debt gap is 38 percent of GDP, interest-growth differential is 1.2 percent, and debt ratio is 116 percent. Compute debt-stabilizing surplus shortfall percent GDP. Multiply by 1000.
+### END
+
+### PROBLEM_ID: quant_580
+Barrier reverse convertible: Underlying starts 100, barrier 65, maturity one year, vol 24 percent. Use reflection proxy hit probability 2*Phi((ln(B/S))/(sigma*sqrt(T))) with Phi(-1.795)=0.0364. Compute hit probability multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_581
+Quantum order-book Hamiltonian: Hamiltonian H=[[0.03,0.012],[0.012,-0.01]]. Starting state is [1,0]. For short time dt=4, transition probability to state 2 is approximately (H12*dt)^2. Multiply by 1000000.
+### END
+
+### PROBLEM_ID: quant_582
+Macro output-gap nowcast: Components consumption, investment, trade, inventories contribute [0.9,-0.7,0.2,-0.4] percent annualized with weights [0.68,0.17,0.10,0.05]. Compute weighted output gap percent multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_583
+Exchange queue externality: Each additional colocated trader reduces everyone else's expected latency edge by 0.07 bps but earns private edge 0.9 bps. Socially optimal number N solves private edge - N*externality=0. Compute N rounded.
+### END
+
+### PROBLEM_ID: quant_584
+Quantum drawdown absorbing state: Transition probability from active to impaired per day is 0.006, recovery from impaired to active is 0.04, and ruin from impaired is 0.012. Starting active, approximate one-year ruin probability by stationary impaired probability times ruin rate times 252. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_585
+Macro carry-unwind beta: Carry basket loses 2.8 percent per 100 bps VIX shock equivalent. Current VIX shock is 1.7 units, dollar funding shock adds -0.9 percent, and rates rally offsets +0.6 percent. Compute return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_586
+Variance swap corridor: Corridor realized variance counts only days spot in [1950,2150]. Forecast total variance 0.044, occupancy probability 0.72, conditional variance multiplier 0.81. Compute corridor variance multiplied by 100000.
+### END
+
+### PROBLEM_ID: quant_587
+Quantum natural gradient: Euclidean gradient is [0.06,-0.02], Fisher matrix diagonal [3.0,0.8]. Natural gradient uses inverse Fisher. Compute squared norm of natural gradient multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_588
+Macro commodity supercycle: Capex underinvestment gap is 28 percent, demand surprise 6 percent, inventory cover z-score -1.4. Price impulse model is 0.35*capex_gap+0.8*demand-0.12*inventory_z. Compute impulse percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_589
+Micro hidden Markov toxicity: Toxic state prior 0.12. Observed aggressive sell cluster likelihood is 0.41 in toxic and 0.07 in benign. Compute posterior toxic probability multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_590
+Quantum resource allocation: Research qubits equivalent budget is 100 units. Alpha discovery probability is 1-exp(-0.035*x), risk-model improvement is 1-exp(-0.021*(100-x)). Grid x in [0,20,40,60,80,100] maximizes product of the two improvements. Return x.
+### END
+
+### PROBLEM_ID: quant_591
+Macro debt-deflation loop: Real debt burden rises by deflation rate times leverage. Deflation shock is 2.3 percent, leverage ratio 3.7, and consumption elasticity to debt burden is -0.42. Compute consumption hit percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_592
+Credit index tranche delta: Equity tranche notional 15 million has base expected loss 6.2 percent. Spread widening raises default probability by 1.4 percent and tranche loss multiplier is 3.8. Compute incremental expected loss dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_593
+Quantum tensor hedge: Hedge matrix maps factor exposures [0.8,-0.3,0.5] by H=[[1,-0.2,0.1],[0.05,0.9,-0.1]]. Compute squared norm of resulting two-dimensional exposure. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_594
+Macro central-bank reaction lag: Policy shock impacts real yields with distributed lag weights [0.1,0.25,0.30,0.22,0.13] over months. A 75 bps shock occurs. Compute cumulative impact by month 3 in bps.
+### END
+
+### PROBLEM_ID: quant_595
+HFT microwave economics: Microwave route costs 14 million annually and saves 310 microseconds. Each microsecond saves 0.42 dollars per trade across 210000 trades/day and 252 days. Compute net annual value in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_596
+Quantum model-risk penalty: Posterior model probabilities are [0.5,0.2,0.2,0.1] with predicted alphas [8,3,-2,11] bps. Penalize by 0.7 times posterior standard deviation of alpha. Compute risk-adjusted alpha bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_597
+Macro money-market stress: SOFR-OIS spread widens from 8 to 47 bps. Funding book duration is 0.18 years on 620 million notional. Compute funding mark-to-market loss in dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_598
+Market-impact square-root law: Impact is Y*sigma*sqrt(Q/V) with Y=0.9, daily sigma=1.3 percent, order Q=140 million, daily volume V=2.8 billion. Compute impact in bps.
+### END
+
+### PROBLEM_ID: quant_599
+Quantum alpha Sharpe fusion: Independent alpha streams have Sharpes [0.7,1.1,0.4,0.9] and correlation matrix average off-diagonal 0.18. Equal-weight combined Sharpe is sum(S)/sqrt(n+n*(n-1)*rho). Multiply by 1000.
+### END
+
+### PROBLEM_ID: quant_600
+Mini-fund third gate: A launch committee scores data moat 82, execution moat 77, macro engine 69, quantum research 74, and risk controls 88. Weights are [0.22,0.20,0.18,0.16,0.24]. Compute final committee score multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_601
+Quantum capital allocator: Capital amplitudes before normalization are [1.2,0.8,0.5,0.3]. A risk operator scales them by [0.7,1.1,0.9,1.4]. Compute final capital weight of sleeve 4. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_602
+Macro liquidity regime tree: Expansion probability 0.46 has alpha 8 percent, stagflation probability 0.19 has alpha -6 percent, recession probability 0.22 has alpha 3 percent from crisis hedges, and disinflation probability 0.13 has alpha 11 percent. Compute expected alpha in bps.
+### END
+
+### PROBLEM_ID: quant_603
+Market-impact covariance: Two simultaneous orders have sizes [80,50] million and impact matrix [[0.06,0.025],[0.025,0.04]] bps per million. Compute total impact cost q'Gq in bps-million divided by 100.
+### END
+
+### PROBLEM_ID: quant_604
+Quantum validation leakage: Training and test state overlap fidelity is 0.082. A leakage penalty adds 3.7*sqrt(fidelity) percentage points to reported accuracy. If raw accuracy is 54.6 percent, compute de-leaked accuracy percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_605
+Macro shadow-bank multiplier: Repo collateral velocity is 4.3, haircut rises from 6 to 11 percent, and eligible collateral base is 2.1 trillion. Compute reduction in effective funding capacity in billions.
+### END
+
+### PROBLEM_ID: quant_606
+Portfolio drawdown time: Daily log returns have mean 0.00042 and sigma 0.0068. Approximate expected time to hit -10 percent drawdown by a^2/sigma^2 with a=0.10. Compute trading days and round.
+### END
+
+### PROBLEM_ID: quant_607
+Quantum anomaly posterior: Prior anomaly probability is 0.004. A detector with true-positive rate 0.71 and false-positive rate 0.026 fires. Compute posterior anomaly probability. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_608
+Micro exchange fragmentation: Best bid sizes across venues are [140,80,210,60] lots with latencies [85,120,95,70] microseconds. Latency-adjusted depth weights size/latency. Compute share of venue 3. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_609
+Macro sovereign CDS-bond basis: CDS spread 240 bps, bond z-spread 310 bps, repo specialness benefit 35 bps, cheapest-to-deliver optionality 18 bps. Compute adjusted basis in bps as bond-CDS-specialness-optionality.
+### END
+
+### PROBLEM_ID: quant_610
+Quantum Kalman gain: Prior variance is 0.49, measurement variance is 0.16, and process coherence discount reduces prior by factor 0.82 before update. Compute Kalman gain. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_611
+Commodity refinery spread: Input cost is 1.02 barrels crude per output unit at 83 dollars, output basket sells for 96 dollars, energy cost 4.7 dollars, carbon cost 1.9 dollars, logistics 2.8 dollars. Compute gross margin dollars multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_612
+Macro confidence channel: Consumer confidence shock -14 points reduces consumption growth by 0.035 percent per point, consumption weight in GDP 68 percent, multiplier 1.25. Compute GDP growth hit in bps.
+### END
+
+### PROBLEM_ID: quant_613
+Quantum hedge orthogonality: Alpha vector a=[0.6,0.2,-0.1,0.4] and hedge vector h=[0.1,0.7,0.3,-0.2]. Compute cosine similarity absolute value. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_614
+Options surface SVI: Total variance w(k)=a+b*(rho*(k-m)+sqrt((k-m)^2+sigma^2)) with a=0.02,b=0.31,rho=-0.42,m=0.03,sigma=0.18,k=-0.08. Compute implied vol sqrt(w/T) for T=0.5. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_615
+Micro queue-reactive spread: Optimal spread is base + beta*toxicity - gamma*depth_z. Base=0.7 ticks, beta=1.6, toxicity=0.44, gamma=0.22, depth_z=-1.3. Compute spread ticks multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_616
+Macro exchange-rate pass-through hedge: USD appreciation 4.2 percent lowers commodity price by beta 0.63, but geopolitical risk adds 1.8 percent. Compute net commodity move percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_617
+Quantum ensemble collapse: Five models have weights [0.3,0.25,0.2,0.15,0.1] and signals [1,1,-1,0,1]. Measurement collapses to sign of weighted sum. Return 1 for long, 0 for flat, -1 for short.
+### END
+
+### PROBLEM_ID: quant_618
+Prime-broker margin optimization: Gross exposure 420 million, net exposure 95 million. Margin formula is 0.08*gross+0.18*abs(net)-offset where offset=0.035*min(long,short) and long=(gross+net)/2. Compute margin in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_619
+Quantum Lyapunov risk: Risk system Lyapunov function V=x'Px with P=[[2,0.3],[0.3,1]], x=[0.8,-1.2]. Compute V multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_620
+Macro bank NIM shock: Assets reprice beta 0.62, liabilities beta 0.81, rate shock +150 bps, earning assets 38 billion, interest-bearing liabilities 31 billion. Compute annual NIM income change in millions.
+### END
+
+### PROBLEM_ID: quant_621
+Dark inventory liquidation: Hidden inventory 1.8 million oz is liquidated with Almgren-Chriss temporary impact eta*v and permanent impact gamma*x. eta=0.000002, gamma=0.0000008, uniform rate over 6 hours. Compute temporary cost in dollars and round.
+### END
+
+### PROBLEM_ID: quant_622
+Quantum likelihood hedging: Two scenarios have amplitudes [sqrt(0.7),sqrt(0.3)] and hedge payoffs [-2.1,5.8] million. Compute hedge expected payoff in millions multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_623
+Macro current-account fair value: Currency misvaluation model says fair change = -0.45*current_account_gap +0.3*real_rate_gap -0.2*reserve_gap. Use gaps [-2.1,1.4,0.8] percent. Compute fair currency change percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_624
+Structured note issuer edge: Issuer sells autocall at 100.0, replication cost 96.8, hedging slippage expected 1.1, funding benefit 0.7, and capital charge 0.9. Compute issuer edge percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_625
+Quantum correlation breakdown: Correlation matrix average off-diagonal jumps from 0.18 to 0.62 for 9 sleeves. Diversification factor is sqrt((1+(n-1)*rho)/n). Compute percentage increase in factor. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_626
+Micro adverse-selection regression: Realized markout y in ticks follows y=0.12+0.8*imbalance+0.35*spread_z-0.22*queue_depth_z. Use imbalance=-0.6, spread_z=1.4, queue_depth_z=-0.9. Compute markout ticks multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_627
+Macro inflation basket hedge: Portfolio has weights in rent, energy, food, core goods [0.32,0.18,0.14,0.36]. Expected component shocks are [0.4,2.8,1.1,-0.3] percent. Compute basket inflation shock percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_628
+Quantum portfolio cloning risk: If a strategy is copied by k competitors, alpha becomes alpha0/(1+k)^eta. alpha0=13 percent, eta=0.72, and competitor count is Poisson mean 3.4. Approximate using k=3. Compute alpha bps.
+### END
+
+### PROBLEM_ID: quant_629
+Vol-control deleveraging: Target vol 10 percent, realized vol estimate 24 percent, current exposure 1.35x NAV, and max daily turnover 0.22x. Compute next exposure after one capped rebalance. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_630
+Macro capital-control option: Probability of capital controls is 0.16. If imposed, offshore-onshore basis widens 420 bps; otherwise it mean-reverts -35 bps. Compute expected basis change in bps.
+### END
+
+### PROBLEM_ID: quant_631
+Quantum graph centrality: Liquidity graph adjacency row sums after normalization have stationary distribution [0.41,0.27,0.19,0.13]. Venue fee savings in bps are [0.2,0.4,0.1,0.6]. Compute centrality-weighted fee saving in bps multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_632
+Macro credit impulse: New credit growth falls from 9 percent to 4 percent of GDP. Credit impulse beta to GDP growth is 0.38 with 2-quarter lag. Compute GDP growth impulse in bps.
+### END
+
+### PROBLEM_ID: quant_633
+Quantum option amplitude: A call payoff distribution across states [0,4,12,25] has probabilities from amplitudes [0.5,0.5,0.5,0.5] normalized. Discount factor 0.96. Compute option value multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_634
+Relative-value convergence: Spread starts 42 bps wide, mean-reverts with speed 0.19/month to fair value 12 bps. Expected spread after 5 months is fair+(start-fair)*exp(-speed*T). Compute convergence PnL in bps.
+### END
+
+### PROBLEM_ID: quant_635
+Micro hidden-cost TCA: Implementation shortfall components are delay 3.2 bps, spread 1.1 bps, impact 2.8 bps, opportunity cost 4.5 bps on unfilled 23 percent, and alpha decay -1.6 bps benefit. Compute total shortfall bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_636
+Quantum macro classifier: Confusion matrix rows true regimes and columns predicted are [[42,5,3],[8,31,6],[4,7,24]]. Compute balanced accuracy. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_637
+Central-clearing default fund: Default fund contribution is max(stress_loss-margin,0)*mutualization_factor. Stress loss 72 million, margin 49 million, mutualization factor 0.38. Compute contribution in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_638
+Macro liquidity premium: Bond yield decomposes into expected short rate 2.9 percent, term premium 0.8 percent, credit premium 1.4 percent, liquidity premium 0.35 percent. A liquidity facility halves liquidity premium. Compute yield change in bps.
+### END
+
+### PROBLEM_ID: quant_639
+Quantum stochastic dominance: Payoff operator has eigenvalues [-3,2,9] with probabilities [0.2,0.55,0.25]. Compute certainty equivalent under exponential utility risk aversion 0.18: CE=-(1/a)*ln(E exp(-aX)). Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_640
+Micro rebate arbitrage: Strategy earns maker rebate 0.18 bps on 220 million notional/day, loses adverse selection 0.11 bps and infrastructure cost 62000/day. Compute daily net dollars.
+### END
+
+### PROBLEM_ID: quant_641
+Macro sanctions network: Trade network exposure to sanctioned node is 0.17 direct, second-order multiplier 0.43, third-order 0.21. Shock size is 12 percent. Compute total output hit percent using first three orders. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_642
+Quantum drawdown superposition: Drawdown amplitudes for mild, severe, ruin are [0.7,0.42,0.12]. Normalize and compute ruin probability. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_643
+Commodity inventory convenience: Convenience yield y=a-b*inventory_z with a=0.052,b=0.014,inventory_z=-1.8. Funding plus storage cost is 0.061. Compute net backwardation yield in bps.
+### END
+
+### PROBLEM_ID: quant_644
+Macro central-bank put: Equity downside beta to policy easing is -0.8 percent per 25 bps. Probability of 50 bps easing in crash state is 0.42, crash probability 0.16. Compute unconditional expected support percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_645
+Quantum information ratio: Signal mutual information with return is 0.034 bits per trade. Approximate max directional accuracy by 0.5+sqrt(I*ln(2)/2). Compute accuracy percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_646
+Micro route toxicity covariance: Venue toxicity vector [0.2,0.5,0.8] and route weights [0.45,0.35,0.20]. Toxicity covariance matrix diagonal [0.04,0.09,0.16] with off-diagonal 0.02. Compute route toxicity variance multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_647
+Macro wage-price spiral: Wage growth shock 1.2 percent passes to prices with 0.36, prices pass back to wages with 0.42. Infinite feedback multiplier is 1/(1-0.36*0.42). Compute total price impulse percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_648
+Quantum residual capacity: A quantum-inspired optimizer can test 180 portfolios/sec but decoherence failure probability per test is 0.006. Expected valid tests in 45 minutes. Round.
+### END
+
+### PROBLEM_ID: quant_649
+Risk-budget Euler allocation: Portfolio volatility is 9.5 percent. Marginal contributions to vol are [0.04,0.07,0.02,0.09] and weights [0.25,0.35,0.15,0.25]. Compute percentage risk contribution of sleeve 2. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_650
+Macro carry crash insurance: Put option premium is 1.4 percent annual, expected carry alpha 5.8 percent, crash loss reduced from 22 percent to 7 percent with crash probability 0.09. Compute insured expected return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_651
+Quantum strategy overlap: Two normalized strategy states have inner product 0.73. New strategy capacity is proportional to 1-overlap^2 times 120 million. Compute capacity in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_652
+Micro queue alpha half-life: Queue alpha decays as exp(-events/N0) with N0=43. Initial alpha 0.88 ticks and 31 queue events occur before fill. Compute remaining alpha ticks multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_653
+Macro pension rebalancing: Pension fund target equity weight 0.55, current after rally 0.61, assets 480 billion, and 22 percent of rebalance flows into bonds that the fund trades against. Compute bond-buy flow in billions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_654
+Quantum hidden-factor discovery: Search space has 1.2 million nonlinear factors, true useful fraction 0.00035, and quantum-inspired pruning keeps 4 percent while retaining 72 percent of useful factors. Compute expected useful factors retained.
+### END
+
+### PROBLEM_ID: quant_655
+Options pinning microstructure: Dealer gamma near strike is -2.8 million per dollar, customer flow shock is 410000 delta, and local liquidity is 1.9 million delta per dollar. Equilibrium spot displacement is flow/(liquidity-gamma_feedback) with gamma_feedback absolute 2.8 million. Compute displacement dollars multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_656
+Macro import-cover crisis: Import bill is 31 billion/month, reserves are 118 billion, swap line usable amount 35 billion with 0.6 probability. Compute expected import cover months multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_657
+Quantum slippage interference: Two execution paths have costs 2.1 and 3.4 bps and amplitudes sqrt(0.55), sqrt(0.45) with phase difference pi causing destructive cross term of 0.6 bps. Compute expected cost bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_658
+Micro price-impact decay: Permanent impact is 38 percent of initial impact 5.6 bps. Temporary component decays with tau=18 minutes. Compute remaining impact after 45 minutes in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_659
+Macro term-premium PCA: Yield changes [12,7,3,-2] bps across tenors project onto first PC normalized [0.5,0.5,0.5,0.5] and second PC [-0.67,-0.22,0.22,0.67]. Compute slope PC score multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_660
+Quantum credit superposition: Bond payoff states [100,72,35] have amplitudes [0.86,0.42,0.28]. Normalize probabilities and discount at 4.5 percent for one year. Compute fair price multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_661
+Fund operations break-even: Fixed annual costs 3.8 million, variable cost 0.42 percent of AUM, management fee 1.2 percent, and performance fee expected 0.7 percent of AUM. Compute break-even AUM in millions.
+### END
+
+### PROBLEM_ID: quant_662
+Macro exchange intervention: Central bank sells 9 billion dollars. Impact coefficient is 0.18 percent per billion scaled by inverse market depth z=0.7. Sterilization offsets 35 percent of signaling effect. Compute net currency impact percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_663
+Quantum beta-neutralization: Exposure vector to factors is [0.42,-0.18,0.31]. Hedge instruments have columns h1=[0.8,0.1,-0.2], h2=[0.2,0.7,0.4]. Solve least-squares hedge weights and compute residual norm. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_664
+Micro latency race value: Winning a race earns 0.62 ticks, losing costs 0.14 ticks. Our latency is normal mean 22 us sigma 4, rival mean 25 us sigma 5. Compute win probability P(ours<rival) and expected value ticks multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_665
+Macro inflation expectations anchoring: Expectations update E_next=0.82*E+0.18*pi_actual-credibility*surprise with E=2.4, pi_actual=4.1, surprise=1.7, credibility=0.11. Compute E_next percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_666
+Quantum factor crowding: Crowding potential is sum_i position_i^2/capacity_i for positions [40,25,15] million and capacities [120,60,45] million. Compute potential multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_667
+XAU lease-rate arbitrage: Gold lease rate 1.2 percent, USD funding 4.9 percent, futures basis implied funding 5.6 percent, storage 0.35 percent. Compute net arbitrage bps.
+### END
+
+### PROBLEM_ID: quant_668
+Macro productivity option: AI adoption probability 0.37 raises TFP by 1.6 percent; if not, TFP trend is 0.8 percent. Equity duration to TFP is 5.4. Compute expected equity rerating percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_669
+Quantum Bayesian drawdown limit: Prior probability a strategy breaches 8 percent drawdown is 0.09. Stress-test failure likelihood is 0.68 if breach-prone and 0.21 otherwise. Compute posterior breach probability multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_670
+Micro maker inventory skew: Optimal quote skew is gamma*sigma^2*inventory/horizon. gamma=0.08, sigma=1.4 ticks, inventory=230 units, horizon=900 seconds. Compute skew ticks multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_671
+Macro fiscal-monetary mix: Fiscal impulse +1.4 percent GDP and monetary impulse -90 bps enter growth as 0.65*fiscal -0.018*rate_bps. Compute growth impulse percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_672
+Quantum scenario compression: Original scenario set has 10000 paths. Coreset retains 320 paths with Wasserstein error 0.018 and tail-error penalty 0.007. Compression utility is log(original/retained)-50*(errors sum). Multiply by 1000.
+### END
+
+### PROBLEM_ID: quant_673
+Portfolio capacity decay: Alpha per dollar is alpha0*exp(-AUM/capacity). alpha0=14 percent, capacity=850 million, operating cost=1.8 percent. Find AUM where net alpha falls to 5 percent. Divide AUM by 1000000 and round.
+### END
+
+### PROBLEM_ID: quant_674
+Macro bank capital channel: CET1 ratio target 12 percent, current 10.7 percent, RWA 680 billion, and asset sales reduce RWA one-for-one. Compute RWA reduction needed in billions.
+### END
+
+### PROBLEM_ID: quant_675
+Quantum transaction-cost uncertainty: Cost estimate is normal mean 2.7 bps and sigma 0.8 bps. Risk manager charges mean plus 1.65 sigma. Compute charged cost bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_676
+Micro opening-auction imbalance: Buy imbalance 1.4 million, sell imbalance 0.9 million, imbalance impact 0.003 dollars per thousand oz, and indicative price 2042.5. Compute opening price dollars multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_677
+Macro stagflation sleeve: Inflation hedge returns 15 percent in stagflation and -2 percent otherwise. Probability stagflation 0.24. Growth sleeve returns -8 percent in stagflation and 9 percent otherwise. Equal-weight portfolio expected return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_678
+Quantum VaR backtest: In 500 days, 99 percent VaR exceptions observed are 9. Expected exceptions 5. Use Kupiec statistic approx 2*(x*ln(x/e)+(n-x)*ln((n-x)/(n-e))). Compute statistic multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_679
+Macro commodity beta rotation: Portfolio weights to gold, oil, copper are [0.5,0.2,0.3]. Betas to real rates are [-2.1,-0.4,-0.8], to growth [0.1,1.2,1.7]. Shock is real rates +35 bps and growth -0.9 percent. Compute portfolio return bps.
+### END
+
+### PROBLEM_ID: quant_680
+Quantum optimal stopping boundary: Stop when posterior log-odds of alpha < -1.2. Current log-odds 0.4. Each bad day subtracts 0.37 and each good day adds 0.22. Compute number of consecutive bad days needed to stop.
+### END
+
+### PROBLEM_ID: quant_681
+Risk-parity leverage: Asset vols [8,12,20] percent with zero correlation. Equal risk contribution weights proportional to 1/vol. If target portfolio vol is 10 percent, compute leverage multiplier. Multiply by 1000.
+### END
+
+### PROBLEM_ID: quant_682
+Macro capital-flight hazard: Hazard lambda=0.02*exp(0.6*z_policy+0.4*z_fx+0.3*z_credit). z values are [1.5,0.9,1.2]. Compute one-year flight probability 1-exp(-lambda). Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_683
+Quantum hedged measurement: Measuring signal destroys 12 percent of future alpha but improves current allocation by 4.6 bps. Future alpha PV is 28 bps. Compute net value of measurement in bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_684
+Micro last-look option: Dealer has last-look window 80 ms. Price diffusion sigma is 0.9 bps per sqrt(second). Option value proxy is sigma*sqrt(window/(2*pi)). Compute bps multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_685
+Macro tariff incidence: Tariff 18 percent, import demand elasticity -1.2, export supply elasticity 0.8. Consumer incidence share is supply_elasticity/(supply_elasticity-demand_elasticity). Compute consumer price increase percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_686
+Quantum portfolio entropy cap: Allocation probabilities are [0.44,0.21,0.15,0.12,0.08]. Compute entropy effective number exp(H_nats). Multiply by 1000.
+### END
+
+### PROBLEM_ID: quant_687
+Macro liquidity stress beta: Fund return has beta -0.9 to TED spread changes and +0.4 to gold returns. TED widens 62 bps and gold rises 3.1 percent. Compute fund stress return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_688
+Execution child-order entropy: Child order venue probabilities [0.52,0.18,0.14,0.10,0.06]. Compute Shannon entropy bits. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_689
+Quantum signal capacity: Holevo-like bound is entropy of average state minus weighted entropy of component states. Average entropy 1.37 bits; component entropies [0.4,0.8,0.2] with weights [0.5,0.3,0.2]. Compute bound bits multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_690
+Macro debt maturity wall: Debt maturities due over 3 years are [42,58,66] billion. Refinancing spread over current coupon is [120,180,240] bps. Compute weighted average annual interest cost increase in billions.
+### END
+
+### PROBLEM_ID: quant_691
+Hedge-fund fee convexity: Fund AUM 700 million, annual gross return distribution has mean 12 percent and sigma 18 percent. Approximate expected incentive fee with 20 percent fee above zero using Bachelier call formula. Compute dollars divided by 100000.
+### END
+
+### PROBLEM_ID: quant_692
+Quantum regime half-life: Decoherence matrix has eigenvalue 0.91 per day for regime memory. Compute half-life in days. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_693
+Micro trade-sign entropy: Trade signs over a window have probabilities buy 0.57, sell 0.35, zero 0.08. Compute entropy bits multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_694
+Macro central-bank balance-sheet duration: Asset duration 5.8, liability duration 0.4, assets 8.2 trillion, equity 0.19 trillion. Yield rise 100 bps changes economic equity by duration gap times assets. Compute equity loss as multiple of equity multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_695
+Quantum differentiable backtest: Smooth turnover penalty is lambda*sum sqrt(trade_i^2+epsilon) with trades [0.12,-0.04,0.31,-0.18], lambda=0.006, epsilon=0.0001. Compute penalty multiplied by 100000.
+### END
+
+### PROBLEM_ID: quant_696
+Macro risk-premium decomposition: Equity risk premium equals consumption_beta*price_of_risk + disaster_prob*disaster_loss. Use beta=1.3, price_of_risk=3.1 percent, disaster_prob=0.025, disaster_loss=38 percent. Compute ERP bps.
+### END
+
+### PROBLEM_ID: quant_697
+Quantum kill-switch voting: Five independent risk sentinels trigger with probabilities [0.04,0.07,0.11,0.03,0.09]. Kill switch activates if at least two trigger. Approximate probability by summing pair products and ignoring higher-order correction. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_698
+Micro closing-auction alpha: Closing imbalance predicts return with coefficient 0.006 bps per 1000 oz. Imbalance is -850000 oz, participation cap is 12 percent of 3 million auction volume, and expected reversal cost is 1.4 bps. Compute tradable alpha bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_699
+Macro commodity collateral chain: Gold collateral reuse length has multiplier 1/(1-haircut*reuse_propensity). Haircut 0.12 and reuse propensity 0.68. Physical collateral base 240 billion. Compute effective collateral in billions.
+### END
+
+### PROBLEM_ID: quant_700
+Mini-fund fourth gate: Operational readiness uses audited models 0.71, live execution 0.64, counterparty setup 0.82, capital efficiency 0.57, and drawdown controls 0.90 with weights [0.2,0.2,0.18,0.17,0.25]. Compute readiness multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_701
+Quantum crisis hedge budget: Hedge instruments have expected crash payoffs [18,11,26] percent and carry costs [3.2,1.7,5.4] percent. Crash probability is 0.12. Choose the instrument with highest expected crash-adjusted net value p*payoff-cost. Return its index.
+### END
+
+### PROBLEM_ID: quant_702
+Macro volatility targeting: Expected sleeve returns [7,11,4] percent and vols [6,14,9] percent. Correlations are 0.25, -0.15, and 0.10. Equal weights are scaled to target 8 percent vol. Compute scaled expected return bps.
+### END
+
+### PROBLEM_ID: quant_703
+Micro exchange outage risk: Venue outage probability is 0.006/day. If outage occurs, open orders lose 4.2 bps on 35 million exposure. Backup routing costs 1800 dollars/day and halves outage loss. Compute expected daily value of backup in dollars.
+### END
+
+### PROBLEM_ID: quant_704
+Quantum macro hedge fidelity: Desired hedge state is [0.6,0.8]. Implemented hedge after constraints is [0.51,0.86] normalized. Compute squared fidelity between normalized vectors. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_705
+Fund liquidity waterfall: Cash 18 million, T-bills 52 million with 1-day liquidity haircut 2 percent, gold ETF 41 million haircut 9 percent, OTC options 33 million haircut 38 percent. Compute 1-day liquid resources in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_706
+Macro recession nowcast: Probit score z=-0.8+0.6*credit_spread_z+0.4*claims_z-0.3*equity_z+0.5*curve_inversion_z. Use [1.2,0.9,-0.7,1.5]. With Phi(1.29)=0.902, compute recession probability multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_707
+Quantum portfolio drawdown amplitude: Mild, major, and fatal drawdown amplitudes evolve by multiplying [0.91,1.08,1.22] and renormalizing from probabilities [0.74,0.21,0.05]. Compute fatal probability after update. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_708
+Micro optimal cancel: Keeping a stale quote has expected adverse cost 0.52 ticks times hazard 0.38. Canceling loses queue option value 0.11 ticks and pays message cost 0.02 ticks. Compute cancel advantage ticks multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_709
+Macro carry portfolio stress: EM carry sleeve 35 percent loses 14 percent, rates duration sleeve 25 percent gains 5 percent, gold sleeve 20 percent gains 11 percent, cash 20 percent earns 0. Compute portfolio stress return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_710
+Quantum alpha decay half-space: Alpha vector [4,3,-1,2] bps is projected onto risk-neutral subspace orthogonal to beta [1,1,0,2]. Compute norm of projected alpha. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_711
+Prime-broker rehypothecation: Collateral posted 120 million can be rehypothecated at 65 percent. PB shares 30 percent of rehypothecation spread 42 bps with fund. Compute annual fund benefit dollars.
+### END
+
+### PROBLEM_ID: quant_712
+Macro FX fair-value blend: PPP says currency undervalued 12 percent, BEER model says overvalued 4 percent, flow model says undervalued 7 percent. Model precisions are [0.3,0.5,0.2]. Compute blended undervaluation percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_713
+Quantum validation Bonferroni: A signal p-value is 0.0007 after testing 640 variants. Bonferroni-adjusted p-value is min(1,p*N). Compute adjusted p-value multiplied by 100000.
+### END
+
+### PROBLEM_ID: quant_714
+Micro inventory correlation: Two market makers' inventories have covariance 18, variances 64 and 49. Crowding penalty is correlation squared times 250000 dollars. Compute penalty dollars.
+### END
+
+### PROBLEM_ID: quant_715
+Macro inflation-linked carry: TIPS real yield 1.9 percent, expected inflation 2.7 percent, breakeven 2.35 percent, liquidity penalty 0.16 percent. Compute expected excess return over nominal in bps.
+### END
+
+### PROBLEM_ID: quant_716
+Quantum adversarial slippage: Worst-case perturbation within L2 radius 0.12 against cost gradient [1.7,-0.4,0.9] increases cost by epsilon*||grad||. Compute increase in bps multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_717
+Fund drawdown governance: NAV is 500 million. Soft stop at 6 percent drawdown cuts gross by 35 percent, hard stop at 10 percent cuts remaining gross by 70 percent. Current drawdown is 8 percent and gross is 1.8x. Compute new gross exposure multiple multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_718
+Macro swap-line value: Swap line activation probability 0.28 reduces dollar funding spread by 95 bps on 220 million for 120 days. Compute expected funding benefit dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_719
+Quantum factor crowding entropy: Crowding probabilities across four factors are [0.55,0.2,0.17,0.08]. Compute entropy deficit from uniform four-factor entropy. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_720
+Micro queue-position option: Order is 320 units back. Ahead cancellations rate 18/sec and marketable flow rate 7/sec. Expected alpha at fill decays at 0.03 ticks/sec from 1.1 ticks. Compute expected alpha at fill in ticks multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_721
+Macro financial-conditions index: FCI = 0.35*credit_z + 0.25*equity_z + 0.20*rate_z + 0.20*dollar_z. Use shocks [1.4,-0.8,0.6,1.1]. GDP beta is -0.55 percent per FCI unit. Compute GDP impact bps.
+### END
+
+### PROBLEM_ID: quant_722
+Quantum Bayesian capital call: Prior probability of investor redemption is 0.11. Negative monthly return likelihood is 0.62 if redeeming type and 0.28 if stable type. Observed negative month. Compute posterior redemption probability multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_723
+Options dealer feedback loop: Spot selloff 3 percent increases dealer short gamma hedging flow by 120 million per percent. Market depth is 900 million per percent. Compute additional endogenous selloff percent after one feedback round. Multiply by 100.
+### END
+
+### PROBLEM_ID: quant_724
+Macro reserve-currency seigniorage: Foreign demand holds 7.2 trillion in low-yield assets at yield discount 62 bps. Compute annual seigniorage benefit in billions.
+### END
+
+### PROBLEM_ID: quant_725
+Quantum risk-limit Lagrangian: Maximize alpha*w - lambda*w^2 subject to w<=cap. alpha=0.083, lambda=0.21, cap=0.14. Compute optimal w multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_726
+Micro fill-to-cancel ratio: Strategy sends 48000 orders/day, fills 6200, cancels 39500, rejects 2300. Regulatory risk score is cancels/fills plus 0.5*rejects/fills. Compute score multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_727
+Macro productivity dispersion: Sector TFP shocks [2.4,0.7,-1.1,3.2] percent with GDP weights [0.22,0.31,0.18,0.29]. Compute aggregate TFP shock bps.
+### END
+
+### PROBLEM_ID: quant_728
+Quantum walk regime hitting: A biased random walk in risk score moves up with p=0.57 and down with q=0.43. Starting at 3 with absorbing ruin at 0 and target at 8, compute probability of hitting target first using gambler's ruin formula. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_729
+Fund side-pocket stress: Illiquid side-pocket 14 percent of NAV is marked down 32 percent. Liquid book is up 4.1 percent. Compute total fund return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_730
+Macro commodity substitution frontier: Copper demand shock -5 percent and aluminum demand shock +7 percent with portfolio weights [0.55,0.45] and price elasticities [-0.4,-0.7]. Compute weighted price impact percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_731
+Quantum noise floor: Signal variance is 0.0025 and measurement noise variance is 0.0016. Averaging N independent measurements reduces noise variance by N. Find smallest N so signal-to-noise variance ratio exceeds 10.
+### END
+
+### PROBLEM_ID: quant_732
+Micro broker selection: Brokers have expected costs [2.4,2.1,2.8] bps and cost variances [1.2,2.7,0.9]. Risk aversion penalty is 0.3*variance. Select lowest penalized cost. Return broker index.
+### END
+
+### PROBLEM_ID: quant_733
+Macro inequality inflation: Supply shock raises prices 3 percent. Household demand response offsets inflation by MPC_weighted*shock where bottom MPC 0.8 weight 0.4 and top MPC 0.25 weight 0.6. Compute net inflation percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_734
+Quantum ensemble capacity: Capacity consumed by model i is proportional to squared amplitude times turnover. Amplitudes [0.6,0.5,0.4] and turnovers [3.2,1.7,0.8]. Normalize probabilities and compute weighted turnover. Multiply by 1000.
+### END
+
+### PROBLEM_ID: quant_735
+Cross-margin benefit: Standalone margins are rates 18 million, FX 11 million, commodities 15 million. Correlation offsets reduce combined margin to sqrt(sum m_i^2 + 2*0.25*(m1m2+m1m3+m2m3)). Compute margin saving in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_736
+Macro safe-haven convexity: Gold return to VIX shock is beta1*dVIX+beta2*dVIX^2 with beta1=0.18 percent/point and beta2=0.006 percent/point^2. VIX shock is 12 points. Compute gold return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_737
+Quantum model ensemble KL: Production allocation probabilities [0.4,0.3,0.2,0.1] diverge from research posterior [0.25,0.35,0.25,0.15]. Compute KL(production||posterior) in nats. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_738
+Micro impact-adjusted alpha: Raw alpha 6.8 bps, expected spread cost 0.9, temporary impact 1.7, permanent impact 0.8, borrow fee 0.4, and rebate 0.2. Compute net alpha bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_739
+Macro output option portfolio: Growth call payoff max(g-2,0), recession put payoff max(0,0-g), probabilities for g=[-2,0,1,3,5] are [0.12,0.18,0.31,0.25,0.14]. Compute expected combined payoff percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_740
+Quantum shadow price of attention: Analyst attention budget 60 hours. Alpha discovery value for hours h is 1-exp(-0.05h); risk reduction value is 0.8*(1-exp(-0.08*(60-h))). Test h in [0,10,20,30,40,50,60] maximizing sum. Return h.
+### END
+
+### PROBLEM_ID: quant_741
+Fund treasury bill ladder: Ladder amounts [25,30,20,15] million mature in [1,2,3,4] months with yields [4.9,5.0,5.05,5.1] percent. Compute annual interest income dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_742
+Macro policy-mistake loss: Probability of over-tightening 0.31 causes -9 percent risk-asset return; under-tightening 0.22 causes -6 percent real-bond return; correct policy 0.47 gives +5 percent diversified return. Compute expected fund return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_743
+Quantum PnL attribution: PnL amplitudes for alpha, beta, carry, noise are [0.52,0.31,0.44,0.67]. Normalize squared amplitudes and compute noise attribution probability. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_744
+Micro market-data ROI: Premium feed costs 1.8 million/year and improves slippage by 0.12 bps on 9.4 billion annual traded notional. Compute net ROI percentage. Round.
+### END
+
+### PROBLEM_ID: quant_745
+Macro greenflation hedge: Green capex demand raises copper 9 percent and power prices 6 percent; carbon tax shock lowers industrial output 1.8 percent. Portfolio betas are [0.4,0.3,-0.7]. Compute portfolio return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_746
+Quantum sequential probability ratio: Test log-likelihood ratio starts 0 and accepts alpha at +3.2, rejects at -2.4. Observations add [0.7,0.5,-0.3,1.1,0.9,0.6]. Return 1 if accepted, -1 if rejected, 0 if undecided after sequence.
+### END
+
+### PROBLEM_ID: quant_747
+Portfolio tail hedge sizing: Target crash payoff is 8 percent of NAV. Put option pays 34x premium in crash, premium is 1.1 percent of notional, and NAV is 600 million. Compute premium budget dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_748
+Macro real-options investment: A mining project value is 220 million if real rates fall, 130 otherwise. Probability rates fall 0.38. Investment cost 155 million, option deferral value 18 million. Compute NPV including deferral in millions.
+### END
+
+### PROBLEM_ID: quant_749
+Quantum strategy correlation test: Observed overlap statistic is 0.29 with null mean 0.12 and null sigma 0.05. Compute z-score multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_750
+Micro auction sniping: Sniping profit per stale quote is 0.34 ticks. Batch auction reduces stale opportunities by 83 percent but lowers fill alpha by 0.06 ticks. Original opportunities 1400/day. Compute daily net tick benefit.
+### END
+
+### PROBLEM_ID: quant_751
+Macro external-balance crisis: Real effective exchange rate overvaluation 18 percent, reserves/imports gap -2 months, and credit growth 11 percent enter crisis score 0.04*overvaluation-0.22*reserve_gap+0.03*credit. Compute score multiplied by 1000.
+### END
+
+### PROBLEM_ID: quant_752
+Quantum slippage VaR: Slippage distribution has probabilities [0.6,0.25,0.1,0.05] for costs [1,3,7,15] bps. Compute 95 percent quantile cost bps.
+### END
+
+### PROBLEM_ID: quant_753
+Fund investor concentration: Investor tickets are [80,60,45,35,25,20,15,10] million. Compute Herfindahl concentration of investor capital. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_754
+Macro rate-cut path: OIS-implied cuts over four meetings are [18,24,31,37] bps. Strategy DV01 per meeting bucket is [12000,18000,24000,21000] dollars/bp. Compute expected PnL dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_755
+Quantum covariance stress rotation: Factor covariance eigenvalues [9,4,1] are stressed by rotating 30 degrees in first two dimensions. Eigenvalues unchanged. Compute determinant of stressed covariance.
+### END
+
+### PROBLEM_ID: quant_756
+Micro liquidity horizon: Average daily volume 1.2 billion, participation cap 8 percent, position 260 million, and stressed ADV multiplier 0.55. Compute liquidation days rounded up.
+### END
+
+### PROBLEM_ID: quant_757
+Macro central-bank credibility: Inflation expectation update weight on target is credibility c=0.62, on realized inflation is 1-c. Target 2 percent, realized 5.1 percent. Compute updated expectation percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_758
+Quantum data moat decay: Data advantage value starts at 42 million and decays with hazard 0.19/year. Maintenance investment 3 million/year reduces hazard by 35 percent. Compute 3-year PV advantage at discount 8 percent with maintenance. Divide by 1000000 and round.
+### END
+
+### PROBLEM_ID: quant_759
+Portfolio stress correlation: Normal portfolio vol 7 percent assumes average correlation 0.12 among 6 equal-vol sleeves. Crisis correlation 0.68 and sleeve vol doubles. Compute crisis vol percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_760
+Macro commodity FX triangle: Gold in local currency moves by USD gold return plus USD/local FX return plus cross term. USD gold +4.8 percent, local currency depreciates 6.2 percent versus USD. Compute local gold return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_761
+Quantum governance quorum: Risk committee members independently detect a model flaw with probabilities [0.7,0.62,0.55,0.48,0.41]. Quorum requires at least 3 detections. Approximate probability by exact enumeration. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_762
+Micro exchange fee tier: Monthly volume tiers charge [0.30,0.24,0.18] bps for thresholds [0,500,1500] million. Expected volume 1.8 billion, strategy edge before fees 1.1 bps. Compute net edge bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_763
+Macro liquidity beta timing: Liquidity beta forecast is -0.8 in stress and 0.2 in calm. Stress probability rises from 0.25 to 0.46. Liquidity shock expected is +70 bps. Compute change in expected return bps.
+### END
+
+### PROBLEM_ID: quant_764
+Quantum capital efficiency: Objective is alpha per unit entanglement risk. Alpha vector [8,5,3] bps, entanglement risk [0.6,0.25,0.15], capital usage [40,25,15] million. Compute best sleeve alpha/(risk*capital) multiplied by 1000 and return rounded value.
+### END
+
+### PROBLEM_ID: quant_765
+Regulatory stress liquidity: SEC-style liquidity buckets are daily 38 percent, weekly 34 percent, monthly 18 percent, illiquid 10 percent. If illiquid limit is 15 percent after a 25 percent markdown only on liquid assets, compute post-shock illiquid percentage multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_766
+Macro geopolitical jump: Event probability 0.09, oil jumps 18 percent, gold jumps 7 percent, equities fall 12 percent. Portfolio weights oil 0.15, gold 0.35, equities 0.30, cash 0.20. Compute expected event contribution percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_767
+Quantum execution regret: Best hindsight route cost 1.4 bps. Chosen route costs by day [2.1,1.8,1.6,2.4,1.9]. Compute average regret bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_768
+Fund management company valuation: Management company earns 1.4 percent fee on 850 million AUM, EBITDA margin 42 percent, tax rate 24 percent, and valuation multiple 9x after-tax earnings. Compute valuation in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_769
+Macro liquidity preference shock: Desired cash share rises from 8 to 13 percent across 4 trillion managed assets. If 35 percent of cash raise comes from equities and equity market depth is 120 billion per 1 percent move, compute equity impact percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_770
+Quantum factor timing regret: Regime classifier selects factor A with probability 0.58. Factor A beats B by 6 bps in regime 1 and loses by 9 bps in regime 2. True regime 1 probability is 0.64. Compute expected timing edge bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_771
+Micro settlement fail chain: Fail probability per counterparty is 0.04 for 7 counterparties. If any fail occurs, liquidity reserve use is 6 million plus 1.2 million per fail. Compute expected reserve use in millions multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_772
+Macro secular stagnation signal: Natural rate model r*=0.4*productivity+0.2*population_growth-0.5*savings_surplus. Inputs are [0.9,0.1,1.8] percent. Compute r* in bps.
+### END
+
+### PROBLEM_ID: quant_773
+Quantum online-learning rate: Regret bound is sqrt(2*T*log(N)) with T=252 and N=128 strategies. Compute regret bound multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_774
+Portfolio convexity budget: Total convexity exposure cap is 150 million dollar-gamma. Current sleeves use [42,31,27,18] million, proposed trade adds 39 million. Return 1 if within cap, 0 otherwise.
+### END
+
+### PROBLEM_ID: quant_775
+Macro climate transition VaR: Carbon price shock 75 dollars, portfolio carbon intensity 0.42 tons per 1000 dollars revenue, revenue exposure 1.6 billion, and pass-through 55 percent. Compute loss in millions.
+### END
+
+### PROBLEM_ID: quant_776
+Quantum factor decay: Factor information coefficient begins at 0.041 and decays exponentially with rate 0.23/month. Rebalance every 3 months. Compute average IC over the interval. Multiply by 100000.
+### END
+
+### PROBLEM_ID: quant_777
+Micro trade-through penalty: Probability of trade-through is 0.012 per 1000 orders. Daily orders 85000, regulatory fine expected per event 4200 dollars, and prevention system costs 9000/day reducing probability by 80 percent. Compute net daily value of prevention dollars.
+### END
+
+### PROBLEM_ID: quant_778
+Macro fiscal multiplier state dependence: Multiplier is 0.6 in expansion, 1.7 at zero lower bound, 1.1 in recession. Probabilities [0.5,0.2,0.3]. Fiscal shock 1.2 percent GDP. Compute expected GDP impulse percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_779
+Quantum liquidity reservoir: A reserve buffer refills by 15 percent of gap to target each day. Target 100 million, current 62 million, and stress outflow tomorrow 18 million before refill. Compute buffer after 5 days with no further outflows. Round millions.
+### END
+
+### PROBLEM_ID: quant_780
+Fund execution kill metric: Kill metric is 0.4*slippage_z +0.3*reject_z +0.2*latency_z +0.1*drawdown_z. Current z values [2.1,1.4,2.8,0.9]. Kill threshold is 2.0. Return 1 if kill triggers, 0 otherwise.
+### END
+
+### PROBLEM_ID: quant_781
+Macro reserve diversification: Reserve manager shifts 3 percent of 600 billion from USD bills yielding 4.6 percent to gold with expected carry -0.4 percent and crisis beta value 7.2 percent times crisis probability 0.18. Compute expected annual opportunity cost in millions.
+### END
+
+### PROBLEM_ID: quant_782
+Quantum model governance entropy: Model approval probabilities across four reviewers are [0.9,0.75,0.6,0.55]. Assuming independence, compute probability at least three approve. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_783
+Micro hidden alpha capacity: Alpha decays with participation rate p as alpha=alpha0*(1-p)^1.7. alpha0=9 bps. Impact cost is 18*p^2 bps. Find p on grid [0.05,0.10,0.15,0.20,0.25,0.30] maximizing net alpha. Return p multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_784
+Macro crisis correlation hedge: Hedge payoff is a+b*VIX+c*VIX^2 with a=-1,b=0.12,c=0.004 in percent. VIX jumps from 18 to 52. Compute hedge payoff percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_785
+Quantum final-state alpha: Research state probabilities over [discard,paper,deploy,scale] are [0.22,0.31,0.34,0.13]. Payoffs in expected annual bps are [0,80,240,520]. Compute expected research payoff bps.
+### END
+
+### PROBLEM_ID: quant_786
+Fund counterparty wrong-way: Counterparty default probability 1.8 percent, exposure in stress 42 million, exposure in normal 18 million, stress probability conditional on default 0.55, LGD 0.6. Compute expected loss dollars divided by 1000.
+### END
+
+### PROBLEM_ID: quant_787
+Macro monetary-fiscal game: Payoff to bond-long strategy is 6 if monetary dominance, -9 if fiscal dominance, and 2 if coordination. Probabilities [0.48,0.22,0.30]. Compute expected payoff multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_788
+Quantum alpha capacity frontier: Frontier alpha(capital)=0.16*capital^0.42 where capital is in billions and alpha is dollars in billions. Compute marginal alpha at capital=0.75 billion. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_789
+Micro venue concentration: Executed volume shares [0.46,0.22,0.14,0.10,0.08]. Compute venue Herfindahl index multiplied by 10000.
+### END
+
+### PROBLEM_ID: quant_790
+Macro debt monetization hedge: Monetization probability 0.27 raises inflation 3.4 percent and lowers real rates 1.2 percent. Gold beta to inflation is 1.1 and to real-rate change is -1.8. Compute expected gold return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_791
+Quantum launch-readiness amplitude: Readiness amplitudes for data, models, execution, risk, operations are [0.82,0.74,0.69,0.88,0.77]. Normalize squared amplitudes and compute probability mass in risk plus operations. Multiply by 10000.
+### END
+
+### PROBLEM_ID: quant_792
+Fund expense ratio under scale: Fixed costs 5.2 million, variable costs 0.38 percent AUM, research reinvestment 1.1 million. At AUM 1.2 billion, compute total expense ratio bps.
+### END
+
+### PROBLEM_ID: quant_793
+Macro tail-regime allocation: Tail regime probability 0.18. Crisis alpha sleeve returns 22 percent in tail and -3 percent otherwise. Core alpha returns -8 percent in tail and 9 percent otherwise. Choose crisis sleeve weight w so expected tail-state portfolio return is zero. Multiply w by 10000.
+### END
+
+### PROBLEM_ID: quant_794
+Quantum execution audit: Observed cost vector [2.3,1.9,3.1,2.7] and benchmark vector [2.0,2.1,2.6,2.5] bps. Compute root-mean-square excess cost. Multiply by 1000.
+### END
+
+### PROBLEM_ID: quant_795
+Portfolio insurance CPPI: Floor is 90 million, NAV 120 million, multiplier 4, risky allocation cap 100 percent NAV. Compute risky allocation in millions.
+### END
+
+### PROBLEM_ID: quant_796
+Macro final stress blend: Inflation shock loses 4 percent, growth shock gains 2 percent, liquidity shock loses 7 percent, geopolitical shock gains 6 percent. Scenario probabilities are [0.25,0.30,0.28,0.17]. Compute expected stress return percent multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_797
+Quantum capital lockup: Investor lockup survival probability is exp(-lambda*T) with lambda=0.18/year and T=2.5. Locked capital starts 900 million. Compute expected locked capital in millions.
+### END
+
+### PROBLEM_ID: quant_798
+Fund enterprise risk score: Score uses model risk 0.22, liquidity risk 0.18, counterparty risk 0.16, operational risk 0.11, market risk 0.33 with severity values [7,6,5,4,8]. Compute weighted severity multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_799
+Macro-to-micro integrated alpha: Macro signal contributes 4.2 bps, quantum signal 3.1 bps, microstructure execution adds 1.4 bps, crowding penalty 2.6 bps, and financing drag 0.9 bps. Compute deployable alpha bps multiplied by 100.
+### END
+
+### PROBLEM_ID: quant_800
+Mini hedge fund final gate: The fund can launch only if weighted score across alpha, risk, execution, macro robustness, quantum research, operations, and investor terms exceeds 0.75. Scores are [0.81,0.86,0.73,0.69,0.77,0.84,0.71] with weights [0.22,0.20,0.16,0.13,0.11,0.10,0.08]. Compute weighted launch score multiplied by 10000.
+### END

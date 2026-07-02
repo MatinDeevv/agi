@@ -1,0 +1,7 @@
+=== quant_226 ===
+Trader at altitude h = 828m (Burj Khalifa) vs sea level. Time dilation factor: 1 + g*h/c^2. Over one...
+
+Attempts: 1
+Votes: {'-14': 1}
+Answer: -14
+Time: 84.8s

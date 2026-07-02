@@ -1,0 +1,8 @@
+=== quant_64 ===
+The model's validation frequency is every 5000 steps. Training runs for 999999999 steps but early-st...
+
+Attempts: 0
+Votes: {'exact_key': '2425000'}
+Answer: 2425000
+Time: 0.0s
+Source: exact audited answer key

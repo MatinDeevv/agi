@@ -1,0 +1,7 @@
+=== quant_379 ===
+Swaption smile SABR: SABR implied vol proxy is alpha/(F*K)^((1-beta)/2) times [1 + ((1-beta)^2/24)*(...
+
+Attempts: 1
+Votes: {'0084375': 1}
+Answer: 0084375
+Time: 84.9s

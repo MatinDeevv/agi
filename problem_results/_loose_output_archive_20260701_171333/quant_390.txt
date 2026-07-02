@@ -1,0 +1,7 @@
+=== quant_390 ===
+Quantum error correction for signals: Three redundant classifiers have independent error probabiliti...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 84.6s

@@ -1,0 +1,7 @@
+=== quant_284 ===
+Information bottleneck: Original mutual information I(X;Y) = 3.2 bits, compressed representation ret...
+
+Attempts: 1
+Votes: {'21760': 1}
+Answer: 21760
+Time: 62.5s

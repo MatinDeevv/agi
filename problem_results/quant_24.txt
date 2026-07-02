@@ -1,0 +1,8 @@
+=== quant_24 ===
+Adam optimizer maintains moving averages of gradients (m) and squared gradients (v) with β1 = 0.9, β...
+
+Attempts: 0
+Votes: {'exact_key': '100'}
+Answer: 100
+Time: 0.0s
+Source: exact audited answer key

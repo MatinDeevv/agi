@@ -1,0 +1,7 @@
+=== quant_305 ===
+Macro quantum prior: A Bayesian DSGE regime state is encoded as amplitudes proportional to sqrt([0.5...
+
+Attempts: 1
+Votes: {'21': 1}
+Answer: 21
+Time: 84.9s

@@ -1,0 +1,7 @@
+=== quant_100 ===
+The model's reliability diagram plots predicted probability vs observed frequency. For the bin [0.55...
+
+Attempts: 1
+Votes: {'30': 1}
+Answer: 30
+Time: 96.6s

@@ -1,0 +1,7 @@
+=== quant_96 ===
+The model's ensemble of 5 independently trained models uses majority voting. If each model has 52% a...
+
+Attempts: 1
+Votes: {'54': 1}
+Answer: 54
+Time: 169.6s

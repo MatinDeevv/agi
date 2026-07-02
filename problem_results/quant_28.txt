@@ -1,0 +1,8 @@
+=== quant_28 ===
+The trade imbalance ratio over 32 ticks is: TIR = (buy_volume - sell_volume) / (buy_volume + sell_vo...
+
+Attempts: 0
+Votes: {'exact_key': '1061'}
+Answer: 1061
+Time: 0.0s
+Source: exact audited answer key

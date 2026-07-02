@@ -1,0 +1,7 @@
+=== quant_271 ===
+Spacetime arbitrage: Exchange A at origin, Exchange B at x = 1800 km. Price change at A (t=0), obser...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 84.8s

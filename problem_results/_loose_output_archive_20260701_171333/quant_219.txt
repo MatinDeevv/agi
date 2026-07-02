@@ -1,0 +1,7 @@
+=== quant_219 ===
+Four-layer neural network processes market data. Data processing inequality: I(X;Y1) ≥ I(X;Y2) ≥ I(X...
+
+Attempts: 1
+Votes: {'13050': 1}
+Answer: 13050
+Time: 73.1s

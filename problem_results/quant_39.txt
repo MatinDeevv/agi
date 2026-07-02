@@ -1,0 +1,7 @@
+=== quant_39 ===
+The model's output is a probability distribution [p_UP, p_NEUTRAL, p_DOWN]. If p_UP = 0.52 and p_DOW...
+
+Attempts: 1
+Votes: {'250': 1}
+Answer: 250
+Time: 64.7s

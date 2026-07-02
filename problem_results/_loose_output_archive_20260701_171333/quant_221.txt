@@ -1,0 +1,8 @@
+=== FAILED VERIFICATION ===
+Entropy of limit order book: 8 price levels with volumes [100, 150, 80, 200, 120, 90, 110, 150]. Nor...
+
+Attempts: 1
+Votes: {'69314': 1}
+Rejected answer: 69314
+Reason: Probability x 10000 = 69314 out of range
+Time: 84.9s

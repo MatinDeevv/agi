@@ -1,0 +1,7 @@
+=== quant_252 ===
+Channel capacity with interference: Desired signal S = 8 mW, interference I = 1.5 mW, noise N = 0.8 ...
+
+Attempts: 1
+Votes: {'11778': 1}
+Answer: 11778
+Time: 84.7s

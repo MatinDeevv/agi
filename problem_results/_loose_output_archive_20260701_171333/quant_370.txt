@@ -1,0 +1,7 @@
+=== quant_370 ===
+Macro balance-sheet channel: Bank lending supply elasticity to reserves is 0.38, reserves fall 640 b...
+
+Attempts: 1
+Votes: {'146': 1}
+Answer: 146
+Time: 84.8s

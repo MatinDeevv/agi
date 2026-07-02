@@ -1,0 +1,7 @@
+=== quant_301 ===
+Fund kernel: A hidden two-state liquidity Hamiltonian has generator Q=[[-0.42,0.42],[0.18,-0.18]] pe...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 85.0s

@@ -1,0 +1,8 @@
+=== quant_96 ===
+The model's ensemble of 5 independently trained models uses majority voting. If each model has 52% a...
+
+Attempts: 0
+Votes: {'exact_key': '5375'}
+Answer: 5375
+Time: 0.0s
+Source: exact audited answer key

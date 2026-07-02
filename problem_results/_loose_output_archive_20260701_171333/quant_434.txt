@@ -1,0 +1,7 @@
+=== quant_434 ===
+Hidden Markov carry crash: Carry strategy has state returns calm=0.09/year and crash=-0.31/year. Sta...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 84.7s

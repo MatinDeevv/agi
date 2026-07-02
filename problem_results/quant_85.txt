@@ -1,0 +1,8 @@
+=== quant_85 ===
+The model's adversarial robustness is tested by adding Gaussian noise ε ~ N(0, σ²) to inputs. If σ =...
+
+Attempts: 0
+Votes: {'exact_key': '300'}
+Answer: 300
+Time: 0.0s
+Source: exact audited answer key

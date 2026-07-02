@@ -1,0 +1,7 @@
+=== quant_244 ===
+Gravitational time dilation: Geostationary satellite (35786 km altitude) vs ground. dt_sat/dt_ground...
+
+Attempts: 1
+Votes: {'6371': 1}
+Answer: 6371
+Time: 84.9s

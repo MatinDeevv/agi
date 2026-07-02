@@ -1,0 +1,7 @@
+=== quant_02 ===
+A tick-level XAUUSD dataset has 539M rows. You window it with 512-tick windows, stride 64, and predi...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 86.4s

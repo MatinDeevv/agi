@@ -1,0 +1,7 @@
+=== quant_347 ===
+Geometric arbitrage curvature: Connection coefficients around a triangular currency loop imply log h...
+
+Attempts: 1
+Votes: {'100': 1}
+Answer: 100
+Time: 84.9s

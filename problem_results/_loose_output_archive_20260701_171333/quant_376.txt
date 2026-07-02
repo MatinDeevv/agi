@@ -1,0 +1,7 @@
+=== quant_376 ===
+Repo spiral fixed point: Haircut h satisfies h=h0+a*sigma*sqrt(1/(1-h)) with h0=0.04,a=1.8,sigma=0.1...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 84.8s

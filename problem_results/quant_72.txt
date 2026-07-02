@@ -1,0 +1,7 @@
+=== quant_72 ===
+The model's output dimension is 3 (UP/NEUTRAL/DOWN). If you add 2 new classes (STRONG_UP, STRONG_DOW...
+
+Attempts: 1
+Votes: {'256': 1}
+Answer: 256
+Time: 57.3s

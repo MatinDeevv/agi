@@ -1,0 +1,7 @@
+=== quant_80 ===
+The model's effective batch size with gradient accumulation is: batch_size × accum_steps. Given batc...
+
+Attempts: 1
+Votes: {'4096': 1}
+Answer: 4096
+Time: 28.5s

@@ -1,0 +1,7 @@
+=== quant_89 ===
+The model's AUC-ROC for binary classification (UP vs DOWN, ignoring NEUTRAL) is 0.64. Express × 1000...
+
+Attempts: 1
+Votes: {'6400': 1}
+Answer: 6400
+Time: 29.7s

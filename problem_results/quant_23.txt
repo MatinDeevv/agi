@@ -1,0 +1,8 @@
+=== quant_23 ===
+The model uses He initialization for weights: w ~ N(0, 2/n_in). For the first layer (243 → 256), n_i...
+
+Attempts: 0
+Votes: {'exact_key': '907'}
+Answer: 907
+Time: 0.0s
+Source: exact audited answer key

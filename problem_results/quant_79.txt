@@ -1,0 +1,7 @@
+=== quant_79 ===
+The model's learning rate at step 1M is 0.00012 (after cosine annealing). The initial lr was 0.0003....
+
+Attempts: 1
+Votes: {'4000': 1}
+Answer: 4000
+Time: 262.8s

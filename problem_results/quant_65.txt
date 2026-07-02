@@ -1,0 +1,7 @@
+=== quant_65 ===
+The checkpointing saves model every 50K steps. Training runs for 3.2M steps. How many checkpoints ar...
+
+Attempts: 1
+Votes: {'64': 1}
+Answer: 64
+Time: 218.1s

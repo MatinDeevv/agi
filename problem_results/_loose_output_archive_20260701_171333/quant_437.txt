@@ -1,0 +1,7 @@
+=== quant_437 ===
+Cross-entropy model allocation: Four sleeve probabilities from a regime model are [0.48,0.22,0.18,0....
+
+Attempts: 1
+Votes: {'10': 1}
+Answer: 10
+Time: 84.8s

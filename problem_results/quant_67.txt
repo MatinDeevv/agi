@@ -1,0 +1,8 @@
+=== quant_67 ===
+The GPU memory bandwidth of RTX 3050 is 224 GB/s. For a matrix multiplication A(243×256) × B(256×102...
+
+Attempts: 0
+Votes: {'exact_key': '10'}
+Answer: 10
+Time: 0.0s
+Source: exact audited answer key

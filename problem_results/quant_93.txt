@@ -1,0 +1,8 @@
+=== quant_93 ===
+The model's prediction entropy is H = -Σ p_c·log(p_c). Given predicted distribution [0.50, 0.30, 0.2...
+
+Attempts: 0
+Votes: {'exact_key': '1030'}
+Answer: 1030
+Time: 0.0s
+Source: exact audited answer key

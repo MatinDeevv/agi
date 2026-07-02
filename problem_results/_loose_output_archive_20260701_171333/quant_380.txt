@@ -1,0 +1,7 @@
+=== quant_380 ===
+Quantum Kelly: A signal has two amplitudes whose squared probabilities imply p_win=0.537. Payoff rat...
+
+Attempts: 1
+Votes: {'1575': 1}
+Answer: 1575
+Time: 84.8s

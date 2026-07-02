@@ -1,0 +1,7 @@
+=== quant_414 ===
+Industrial-organization dark pool: Fill probability in a dark pool is q=1-exp(-D*x) with D=0.000018 ...
+
+Attempts: 1
+Votes: {'74076': 1}
+Answer: 74076
+Time: 84.9s

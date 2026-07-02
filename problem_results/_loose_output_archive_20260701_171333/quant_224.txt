@@ -1,0 +1,7 @@
+=== quant_224 ===
+Minkowski metric: Event A (t=0, x=0), Event B (t=5ms, x=1200km). Compute spacetime interval ds^2 = -...
+
+Attempts: 1
+Votes: {'8': 1}
+Answer: 8
+Time: 84.9s

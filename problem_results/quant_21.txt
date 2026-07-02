@@ -1,0 +1,8 @@
+=== quant_21 ===
+Purged cross-validation removes samples from the validation set that overlap (in time) with any trai...
+
+Attempts: 0
+Votes: {'exact_key': '0'}
+Answer: 0
+Time: 0.0s
+Source: exact audited answer key

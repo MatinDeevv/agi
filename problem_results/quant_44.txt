@@ -1,0 +1,7 @@
+=== quant_44 ===
+The model's recall for DOWN class is: recall = TP / (TP + FN). Given: TP = 5400, FN = 1900. Compute ...
+
+Attempts: 1
+Votes: {'7397': 1}
+Answer: 7397
+Time: 133.2s

@@ -1,0 +1,7 @@
+=== quant_426 ===
+Open quantum walk fill model: Queue position can move forward, stay, or backward with probabilities ...
+
+Attempts: 1
+Votes: {'20': 1}
+Answer: 20
+Time: 84.8s

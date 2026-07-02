@@ -1,0 +1,7 @@
+=== quant_30 ===
+The model's confidence gate rejects predictions where max(p_c) < threshold. If threshold = 0.50 (onl...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 35.1s

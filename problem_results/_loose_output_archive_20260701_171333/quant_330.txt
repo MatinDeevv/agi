@@ -1,0 +1,7 @@
+=== quant_330 ===
+Cross-asset cointegration: Gold, real yield, and dollar index have cointegrating vector [1, 52, 0.73...
+
+Attempts: 1
+Votes: {'0386': 1}
+Answer: 0386
+Time: 84.9s

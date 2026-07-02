@@ -1,0 +1,7 @@
+=== quant_363 ===
+Dealer skew inventory: A gold options dealer has inventory delta 1400 oz, gamma -75 oz per dollar, a...
+
+Attempts: 1
+Votes: {'560': 1}
+Answer: 560
+Time: 31.5s

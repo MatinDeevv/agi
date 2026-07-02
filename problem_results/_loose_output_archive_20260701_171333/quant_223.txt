@@ -1,0 +1,7 @@
+=== quant_223 ===
+Continuous source: Gaussian returns with variance sigma^2 = 0.09. Differential entropy h(X) = (1/2)l...
+
+Attempts: 1
+Votes: {'53715212': 1}
+Answer: 53715212
+Time: 87.1s

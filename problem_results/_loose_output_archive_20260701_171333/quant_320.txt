@@ -1,0 +1,7 @@
+=== quant_320 ===
+Quantum Black-Litterman: Prior return vector is [0.06,0.04,-0.01]. A view operator projects onto vec...
+
+Attempts: 1
+Votes: {'006': 1}
+Answer: 006
+Time: 85.1s

@@ -1,0 +1,7 @@
+=== quant_351 ===
+Rough path signature: A three-step path has increments in (price,volume) [(0.02,5),(-0.01,8),(0.03,-...
+
+Attempts: 1
+Votes: {'-0': 1}
+Answer: -0
+Time: 84.9s

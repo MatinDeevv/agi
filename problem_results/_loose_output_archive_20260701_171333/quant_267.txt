@@ -1,0 +1,7 @@
+=== quant_267 ===
+Doppler trading: Satellite link moving at v = 7200 m/s. Signal frequency f = 12 GHz. Approaching pha...
+
+Attempts: 1
+Votes: {'14': 1}
+Answer: 14
+Time: 84.6s

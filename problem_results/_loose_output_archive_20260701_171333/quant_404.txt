@@ -1,0 +1,7 @@
+=== quant_404 ===
+Insurance balance-sheet arbitrage: A catastrophe bond spread is 940 bps, expected loss 310 bps, capi...
+
+Attempts: 1
+Votes: {'190': 1}
+Answer: 190
+Time: 67.3s

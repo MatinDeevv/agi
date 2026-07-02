@@ -1,0 +1,7 @@
+=== quant_335 ===
+Quantum annealing allocation: Objective energy for weights w is w'Qw-c'w with Q=[[0.08,0.02],[0.02,0...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 84.9s

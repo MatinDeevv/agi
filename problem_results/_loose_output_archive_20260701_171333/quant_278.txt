@@ -1,0 +1,7 @@
+=== quant_278 ===
+Differential entropy of log-normal returns: X ~ LogNormal(mu, sigma^2) has h(X) = log2(X*sigma*sqrt(...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 84.9s

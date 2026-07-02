@@ -1,0 +1,7 @@
+=== quant_355 ===
+Optimal execution with transient impact: A 5-slice schedule trades q=[22,18,15,25,20] thousand ounce...
+
+Attempts: 1
+Votes: {'004': 1}
+Answer: 004
+Time: 84.9s

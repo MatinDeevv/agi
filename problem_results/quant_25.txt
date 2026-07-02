@@ -1,0 +1,7 @@
+=== quant_25 ===
+Your backtest shows: win rate = 58%, average win = $2.10, average loss = $1.85. What is the profit f...
+
+Attempts: 1
+Votes: {'1568': 1}
+Answer: 1568
+Time: 95.1s

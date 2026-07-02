@@ -1,0 +1,7 @@
+=== quant_365 ===
+Causal Hawkes macro path: A CPI shock raises rates intensity by 0.9, rates events raise gold sell in...
+
+Attempts: 1
+Votes: {'-675': 1}
+Answer: -675
+Time: 55.6s

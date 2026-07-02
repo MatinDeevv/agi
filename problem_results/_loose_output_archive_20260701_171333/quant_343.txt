@@ -1,0 +1,7 @@
+=== quant_343 ===
+Macro carry convexity: FX carry expected return is interest differential 2.7 percent minus crash int...
+
+Attempts: 1
+Votes: {'174': 1}
+Answer: 174
+Time: 83.4s

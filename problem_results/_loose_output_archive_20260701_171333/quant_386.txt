@@ -1,0 +1,7 @@
+=== quant_386 ===
+Quantum random feature budget: A kernel approximation error scales as 1/sqrt(M). Current error is 0....
+
+Attempts: 1
+Votes: {'27340': 1}
+Answer: 27340
+Time: 54.2s

@@ -1,0 +1,7 @@
+=== quant_220 ===
+Proper time for trader: spaceship moving at v = 0.001c for t = 1 hour (coordinate time). Proper time...
+
+Attempts: 1
+Votes: {'000': 1}
+Answer: 000
+Time: 84.7s

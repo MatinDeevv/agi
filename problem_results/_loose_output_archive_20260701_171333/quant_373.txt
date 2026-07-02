@@ -1,0 +1,7 @@
+=== quant_373 ===
+RBC productivity hedge: A technology shock z has AR(1) rho=0.91, innovation -0.018, and current z=0....
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 84.9s

@@ -1,0 +1,7 @@
+=== quant_222 ===
+Information horizon: price adjusts within 100 microseconds of news. Maximum exploitation distance at...
+
+Attempts: 1
+Votes: {'12': 1}
+Answer: 12
+Time: 84.5s

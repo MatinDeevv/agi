@@ -1,0 +1,7 @@
+=== quant_364 ===
+Stochastic dominance screen: Strategy A terminal returns [-8,-2,4,11,19] percent with probabilities ...
+
+Attempts: 1
+Votes: {'57': 1}
+Answer: 57
+Time: 85.0s

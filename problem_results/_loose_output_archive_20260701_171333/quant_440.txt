@@ -1,0 +1,7 @@
+=== quant_440 ===
+Collateral transformation carry: Borrow HQLA at 42 bps, lend lower-grade collateral at 118 bps, hair...
+
+Attempts: 1
+Votes: {'9': 1}
+Answer: 9
+Time: 84.7s

@@ -1,0 +1,7 @@
+=== quant_265 ===
+Light cone constraint: Price discovery at (t=0, x=0). Trader at x = 1500 km. Earliest possible aware...
+
+Attempts: 1
+Votes: {'7': 1}
+Answer: 7
+Time: 84.9s

@@ -1,0 +1,7 @@
+=== quant_427 ===
+Macro stress VaR scaling: Base 99 percent VaR is 7.8 million. Stress multiplier equals exp(0.4*z_cre...
+
+Attempts: 1
+Votes: {'14': 1}
+Answer: 14
+Time: 84.9s

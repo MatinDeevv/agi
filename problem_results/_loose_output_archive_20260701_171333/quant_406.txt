@@ -1,0 +1,7 @@
+=== quant_406 ===
+Limit-order queue hazard: A posted order has fill hazard lambda_f=0.38/sec and adverse move hazard l...
+
+Attempts: 1
+Votes: {'-70': 1}
+Answer: -70
+Time: 84.7s

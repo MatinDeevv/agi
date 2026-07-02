@@ -1,0 +1,8 @@
+=== quant_91 ===
+The model's Cohen's Kappa (agreement beyond chance) is κ = (p_o - p_e) / (1 - p_e) where p_o = obser...
+
+Attempts: 0
+Votes: {'exact_key': '2800'}
+Answer: 2800
+Time: 0.0s
+Source: exact audited answer key

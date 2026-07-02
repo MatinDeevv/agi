@@ -1,0 +1,7 @@
+=== quant_22 ===
+The Welford online normalization algorithm updates mean and variance incrementally. After processing...
+
+Attempts: 1
+Votes: {'2012': 1}
+Answer: 2012
+Time: 117.5s

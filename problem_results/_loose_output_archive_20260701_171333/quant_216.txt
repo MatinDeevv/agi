@@ -1,0 +1,7 @@
+=== quant_216 ===
+Three-exchange arbitrage triangle: NYC-London-Tokyo-NYC via fiber. NYC-London: 5585 km at c/1.47, Lo...
+
+Attempts: 1
+Votes: {'95': 1}
+Answer: 95
+Time: 84.9s

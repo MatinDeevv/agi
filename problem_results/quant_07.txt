@@ -1,0 +1,8 @@
+=== quant_07 ===
+Walk-forward validation uses 10 anchored folds. Each fold trains on all data up to time T, validates...
+
+Attempts: 0
+Votes: {'exact_key': '903'}
+Answer: 903
+Time: 0.0s
+Source: exact audited answer key

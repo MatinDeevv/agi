@@ -1,0 +1,7 @@
+=== quant_274 ===
+Markov mixing time: Transition matrix P with second eigenvalue lambda_2 = 0.65. Mixing time t_mix ≈ ...
+
+Attempts: 1
+Votes: {'4307': 1}
+Answer: 4307
+Time: 84.6s

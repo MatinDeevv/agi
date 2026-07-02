@@ -1,0 +1,7 @@
+=== quant_325 ===
+Portfolio Ising model: Four strategies have spins s=[1,-1,1,1], fields h=[0.12,-0.04,0.07,0.03], and...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 85.5s

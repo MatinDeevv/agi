@@ -1,0 +1,7 @@
+=== quant_359 ===
+Schelling liquidity game: 11 dealers choose lit or dark. Payoff to lit is 3+0.4*n_lit, payoff to dar...
+
+Attempts: 1
+Votes: {'5': 1}
+Answer: 5
+Time: 58.5s

@@ -1,0 +1,7 @@
+=== quant_258 ===
+Information geometry: Fisher metric distance between two Gaussians N(0, sigma1^2) and N(0, sigma2^2)...
+
+Attempts: 1
+Votes: {'1823': 1}
+Answer: 1823
+Time: 84.8s

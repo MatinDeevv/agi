@@ -1,0 +1,7 @@
+=== quant_424 ===
+Quantum swap curve basis: A curve state is a superposition of level, slope, curvature with probabili...
+
+Attempts: 1
+Votes: {'885': 1}
+Answer: 885
+Time: 77.5s

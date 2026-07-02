@@ -1,0 +1,8 @@
+=== quant_62 ===
+The model's second-pass normalization uses z = (x - μ) / σ where μ and σ are computed from 200K samp...
+
+Attempts: 0
+Votes: {'exact_key': '22'}
+Answer: 22
+Time: 0.0s
+Source: exact audited answer key

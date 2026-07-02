@@ -1,0 +1,7 @@
+=== quant_264 ===
+Conditional mutual information: I(X;Y|Z) = H(X|Z) - H(X|Y,Z). Given H(X|Z) = 1.5 bits, H(X|Y,Z) = 0....
+
+Attempts: 1
+Votes: {'1400': 1}
+Answer: 1400
+Time: 46.8s

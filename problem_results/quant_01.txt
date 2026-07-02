@@ -1,0 +1,8 @@
+=== quant_01 ===
+You have a 3-layer MLP (243->256->128->3) predicting XAUUSD direction with 52% directional accuracy....
+
+Attempts: 0
+Votes: {'exact_key': '124'}
+Answer: 124
+Time: 0.0s
+Source: exact audited answer key

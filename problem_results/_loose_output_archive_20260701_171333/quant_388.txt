@@ -1,0 +1,7 @@
+=== quant_388 ===
+Stochastic volatility leverage: Heston instantaneous covariance between return and variance is rho*s...
+
+Attempts: 1
+Votes: {'-2252': 1}
+Answer: -2252
+Time: 68.6s

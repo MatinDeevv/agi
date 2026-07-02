@@ -1,0 +1,7 @@
+=== quant_353 ===
+Exotic autocallable hedge: A note has delta=-1.8 million, vega=240000, and barrier vanna=-52000 per ...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 85.0s

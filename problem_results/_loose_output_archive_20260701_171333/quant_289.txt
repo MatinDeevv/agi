@@ -1,0 +1,7 @@
+=== quant_289 ===
+Time dilation for jet trader: Private jet at v = 250 m/s, flight time 4 hours. Proper time tau = t*s...
+
+Attempts: 1
+Votes: {'500000000000001': 1}
+Answer: 500000000000001
+Time: 84.6s

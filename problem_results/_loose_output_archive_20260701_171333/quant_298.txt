@@ -1,0 +1,7 @@
+=== quant_298 ===
+Trans-Pacific cable: San Francisco to Tokyo (8280 km) with two segments: 4500 km at c/1.47, 3780 km ...
+
+Attempts: 1
+Votes: {'100': 1}
+Answer: 100
+Time: 84.7s

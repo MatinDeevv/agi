@@ -1,0 +1,8 @@
+=== quant_17 ===
+The volume clock deviation measures tick arrival rate vs exponential moving average. Given EMA_λ wit...
+
+Attempts: 0
+Votes: {'exact_key': '10655'}
+Answer: 10655
+Time: 0.0s
+Source: exact audited answer key

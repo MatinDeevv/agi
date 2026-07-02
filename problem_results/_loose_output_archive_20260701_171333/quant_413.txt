@@ -1,0 +1,7 @@
+=== quant_413 ===
+Commodity convenience-yield Kalman: Prior convenience yield is 1.8 percent with variance 0.64. Futur...
+
+Attempts: 1
+Votes: {'238': 1}
+Answer: 238
+Time: 73.9s

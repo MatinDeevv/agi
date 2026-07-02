@@ -1,0 +1,7 @@
+=== quant_273 ===
+Gravitational redshift effect: Ground station transmits at f = 10 GHz to trading satellite at h = 20...
+
+Attempts: 1
+Votes: {'22': 1}
+Answer: 22
+Time: 62.8s

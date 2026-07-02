@@ -1,0 +1,7 @@
+=== quant_339 ===
+DSGE Taylor shock: Policy rate rule i=r_star+pi+phi_pi*(pi-target)+phi_y*gap with r_star=0.008, pi=0...
+
+Attempts: 1
+Votes: {'059': 1}
+Answer: 059
+Time: 84.9s

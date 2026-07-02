@@ -1,0 +1,7 @@
+=== quant_374 ===
+Optimal collateral allocation: Two margin accounts require liquidity with haircuts h=[0.06,0.18], ex...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 64.9s

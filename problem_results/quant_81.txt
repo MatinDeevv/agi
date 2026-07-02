@@ -1,0 +1,7 @@
+=== quant_81 ===
+The mixed precision training uses FP16 for forward/backward and FP32 for optimizer. Memory saved: (p...
+
+Attempts: 1
+Votes: {'379': 1}
+Answer: 379
+Time: 63.2s

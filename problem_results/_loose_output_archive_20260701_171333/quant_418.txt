@@ -1,0 +1,7 @@
+=== quant_418 ===
+Quantum transition market maker: A two-state Markov chain has transition matrix [[0.86,0.14],[0.33,0...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 84.7s

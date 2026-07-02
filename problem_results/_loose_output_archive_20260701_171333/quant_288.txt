@@ -1,0 +1,7 @@
+=== quant_288 ===
+Joint source-channel coding: Source entropy H(S) = 2.6 bits/symbol, channel capacity C = 3.2 bits/ch...
+
+Attempts: 1
+Votes: {'12': 1}
+Answer: 12
+Time: 84.8s

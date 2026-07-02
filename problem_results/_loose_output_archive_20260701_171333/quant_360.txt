@@ -1,0 +1,7 @@
+=== quant_360 ===
+XVA wrong-way intensity: Exposure E=18 million, default intensity lambda0=0.012, wrong-way multiplie...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 84.9s

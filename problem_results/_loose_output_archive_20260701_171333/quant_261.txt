@@ -1,0 +1,7 @@
+=== quant_261 ===
+Penrose process analogy: Rotating market (angular velocity omega) with volatility radius R. Energy e...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 84.6s

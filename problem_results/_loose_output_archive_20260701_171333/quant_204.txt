@@ -1,0 +1,7 @@
+=== quant_204 ===
+Two exchanges are 420 km apart. Price change at Exchange A propagates via fiber at c/1.48. If price ...
+
+Attempts: 1
+Votes: {'1658': 1}
+Answer: 1658
+Time: 84.9s

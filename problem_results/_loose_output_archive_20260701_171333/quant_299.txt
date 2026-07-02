@@ -1,0 +1,7 @@
+=== quant_299 ===
+Mutual information gain: Prior I(X;Y) = 1.8 bits. After feature engineering, I(X';Y) = 2.5 bits. Inf...
+
+Attempts: 1
+Votes: {'140': 1}
+Answer: 140
+Time: 70.7s

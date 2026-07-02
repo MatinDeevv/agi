@@ -1,0 +1,7 @@
+=== quant_340 ===
+Adverse selection PIN: Trades are buys=1240, sells=980, no-trade intervals=210. Easley-O'Hara proxy ...
+
+Attempts: 1
+Votes: {'2009': 1}
+Answer: 2009
+Time: 84.9s

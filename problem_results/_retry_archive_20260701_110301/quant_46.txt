@@ -1,0 +1,7 @@
+=== quant_46 ===
+The confusion matrix diagonal sum (correct predictions) is 52000 out of 100000 total. What is the ov...
+
+Attempts: 1
+Votes: {'52': 1}
+Answer: 52
+Time: 43.2s

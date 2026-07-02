@@ -1,0 +1,7 @@
+=== quant_324 ===
+Liquidity Casimir effect: Two venues separated by latency d have cross-impact energy E=-pi*c_eff/(24...
+
+Attempts: 1
+Votes: {'14': 1}
+Answer: 14
+Time: 84.7s

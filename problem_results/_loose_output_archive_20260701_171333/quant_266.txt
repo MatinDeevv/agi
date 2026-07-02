@@ -1,0 +1,7 @@
+=== quant_266 ===
+Rate-distortion with multiple sources: Two correlated Gaussian sources with covariance matrix [[0.04...
+
+Attempts: 1
+Votes: {'23': 1}
+Answer: 23
+Time: 85.1s

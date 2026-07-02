@@ -1,0 +1,7 @@
+=== quant_309 ===
+Micro auction adverse selection: In a call auction, informed flow probability is 0.22. Conditional o...
+
+Attempts: 1
+Votes: {'46': 1}
+Answer: 46
+Time: 84.9s

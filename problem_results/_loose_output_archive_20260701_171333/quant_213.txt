@@ -1,0 +1,7 @@
+=== quant_213 ===
+Joint entropy H(X,Y) = 3.2 bits for features X and Y. Marginal H(X) = 2.1 bits, H(Y) = 1.8 bits. Com...
+
+Attempts: 1
+Votes: {'7000': 1}
+Answer: 7000
+Time: 51.7s

@@ -1,0 +1,7 @@
+=== quant_06 ===
+The model uses 9 summary scales per feature: [mean_all, std_all, mean_64, std_64, mean_16, std_16, l...
+
+Attempts: 1
+Votes: {'3823': 1}
+Answer: 3823
+Time: 106.9s

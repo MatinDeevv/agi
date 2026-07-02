@@ -1,0 +1,7 @@
+=== quant_34 ===
+The model's inference latency is 15 microseconds per sample on GPU. At this speed, what is the maxim...
+
+Attempts: 1
+Votes: {'66667': 1}
+Answer: 66667
+Time: 69.9s

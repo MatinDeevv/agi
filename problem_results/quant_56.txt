@@ -1,0 +1,8 @@
+=== quant_56 ===
+The model's weight decay is equivalent to L2 regularization with coefficient λ. If weight decay = 0....
+
+Attempts: 0
+Votes: {'exact_key': '0'}
+Answer: 0
+Time: 0.0s
+Source: exact audited answer key

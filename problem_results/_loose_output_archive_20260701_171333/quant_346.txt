@@ -1,0 +1,7 @@
+=== quant_346 ===
+Stochastic-clock alpha: A signal has edge 3.5 bps per trade-time unit. Trade-time clock runs at Gamm...
+
+Attempts: 1
+Votes: {'12': 1}
+Answer: 12
+Time: 84.7s

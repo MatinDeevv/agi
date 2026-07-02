@@ -1,0 +1,7 @@
+=== quant_296 ===
+Lorentz contraction: Fiber cable length L_0 = 1000 km in rest frame. Observer moving at v = 1000 m/s...
+
+Attempts: 1
+Votes: {'00556325028': 1}
+Answer: 00556325028
+Time: 84.7s

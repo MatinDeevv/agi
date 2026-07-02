@@ -1,0 +1,7 @@
+=== quant_407 ===
+Affine credit intensity: Default intensity is lambda=a+b*x with a=0.006,b=0.021, and macro factor x ...
+
+Attempts: 1
+Votes: {'000': 1}
+Answer: 000
+Time: 84.8s

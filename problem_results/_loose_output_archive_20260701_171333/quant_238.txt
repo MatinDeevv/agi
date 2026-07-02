@@ -1,0 +1,7 @@
+=== quant_238 ===
+Lorentz transformation: Exchange A frame sees order at (t=0, x=0). Exchange B frame moves at v=100 m...
+
+Attempts: 1
+Votes: {'564304': 1}
+Answer: 564304
+Time: 85.0s

@@ -1,0 +1,7 @@
+=== quant_214 ===
+Relativistic Doppler for price feed: satellite moving at v = 7500 m/s transmits at f_source = 10 GHz...
+
+Attempts: 1
+Votes: {'2997': 1}
+Answer: 2997
+Time: 84.8s

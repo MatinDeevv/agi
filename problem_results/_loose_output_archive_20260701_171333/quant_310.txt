@@ -1,0 +1,7 @@
+=== quant_310 ===
+Quantum finance no-arbitrage: A two-date market has state-price vector q=[0.41,0.33,0.26], risk-free...
+
+Attempts: 1
+Votes: {'12': 1}
+Answer: 12
+Time: 84.9s

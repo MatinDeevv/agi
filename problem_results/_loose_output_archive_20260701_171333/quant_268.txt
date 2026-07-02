@@ -1,0 +1,7 @@
+=== quant_268 ===
+Order book entropy dynamics: Start entropy H_0 = 2.1 bits. After large order, H_1 = 1.6 bits. Entrop...
+
+Attempts: 1
+Votes: {'5000': 1}
+Answer: 5000
+Time: 37.1s

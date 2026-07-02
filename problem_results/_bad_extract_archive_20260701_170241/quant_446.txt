@@ -1,0 +1,7 @@
+=== quant_446 ===
+Endogenous margin spiral: Price impact per forced-sale dollar is 0.00000004. Initial deleveraging is...
+
+Attempts: 1
+Votes: {'4': 1}
+Answer: 4
+Time: 84.7s

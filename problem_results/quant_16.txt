@@ -1,0 +1,8 @@
+=== quant_16 ===
+The spread compression signal is z_spread = (spread - mean_spread_64) / std_spread_64. When z_spread...
+
+Attempts: 0
+Votes: {'exact_key': '668'}
+Answer: 668
+Time: 0.0s
+Source: exact audited answer key

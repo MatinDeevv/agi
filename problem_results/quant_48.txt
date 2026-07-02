@@ -1,0 +1,7 @@
+=== quant_48 ===
+The gradient clipping threshold is 5.0. If a gradient has norm ||g|| = 12.3, what is the clipped gra...
+
+Attempts: 1
+Votes: {'500': 1}
+Answer: 500
+Time: 66.7s

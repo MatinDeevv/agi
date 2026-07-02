@@ -1,0 +1,8 @@
+=== FAILED VERIFICATION ===
+Quantum amplitude hedging: A two-factor signal state has amplitudes a=sqrt(0.63) and b=sqrt(0.37). A...
+
+Attempts: 1
+Votes: {'695807939958484': 1}
+Rejected answer: 695807939958484
+Reason: Answer 695807939958484 too large for multiplier 10000
+Time: 85.0s

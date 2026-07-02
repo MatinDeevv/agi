@@ -1,0 +1,7 @@
+=== quant_420 ===
+Funding liquidity eigenstress: Funding network matrix is [[0.2,0.7,0.1],[0.4,0.1,0.5],[0.3,0.2,0.5]]...
+
+Attempts: 1
+Votes: {'6': 1}
+Answer: 6
+Time: 84.8s

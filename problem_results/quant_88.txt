@@ -1,0 +1,7 @@
+=== quant_88 ===
+The model's log-loss (cross-entropy) on validation set is 0.83. The random baseline log-loss for 3 c...
+
+Attempts: 1
+Votes: {'2448': 1}
+Answer: 2448
+Time: 203.0s

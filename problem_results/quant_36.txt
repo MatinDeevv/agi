@@ -1,0 +1,8 @@
+=== quant_36 ===
+The parquet reader uses 8 threads to decompress chunks. If one chunk takes 125ms on a single thread,...
+
+Attempts: 0
+Votes: {'exact_key': '125'}
+Answer: 125
+Time: 0.0s
+Source: exact audited answer key

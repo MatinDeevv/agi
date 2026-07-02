@@ -1,0 +1,7 @@
+=== quant_383 ===
+Quantum control liquidation: Control u(t) reduces inventory and costs u^2 plus risk x^2. For scalar ...
+
+Attempts: 1
+Votes: {'449': 1}
+Answer: 449
+Time: 84.9s

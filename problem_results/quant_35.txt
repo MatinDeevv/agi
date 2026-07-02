@@ -1,0 +1,8 @@
+=== quant_35 ===
+The model file format is binary: magic (4 bytes) + version (4 bytes) + weights (97K parameters × 4 b...
+
+Attempts: 0
+Votes: {'exact_key': '380'}
+Answer: 380
+Time: 0.0s
+Source: exact audited answer key

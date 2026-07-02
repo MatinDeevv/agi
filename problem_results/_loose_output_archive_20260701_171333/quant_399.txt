@@ -1,0 +1,7 @@
+=== quant_399 ===
+Quantum channel capacity for signals: A binary symmetric signal channel has bit-flip probability p=0...
+
+Attempts: 1
+Votes: {'3422': 1}
+Answer: 3422
+Time: 84.6s

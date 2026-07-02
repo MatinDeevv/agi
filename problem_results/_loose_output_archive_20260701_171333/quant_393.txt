@@ -1,0 +1,7 @@
+=== quant_393 ===
+Quantum harmonic oscillator carry: A mean-reverting carry factor has potential k*x^2/2 with k=0.48 a...
+
+Attempts: 1
+Votes: {'265': 1}
+Answer: 265
+Time: 84.8s

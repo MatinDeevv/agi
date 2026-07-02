@@ -1,0 +1,7 @@
+=== quant_59 ===
+The multi-scale summarizer computes a slope feature via linear regression. For a 512-point window, t...
+
+Attempts: 1
+Votes: {'510': 1}
+Answer: 510
+Time: 45.8s

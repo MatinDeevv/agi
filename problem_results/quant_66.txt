@@ -1,0 +1,8 @@
+=== quant_66 ===
+The model's inference on a validation set of 1M samples takes 18 seconds. What is the throughput in ...
+
+Attempts: 0
+Votes: {'exact_key': '55556'}
+Answer: 55556
+Time: 0.0s
+Source: exact audited answer key

@@ -1,0 +1,7 @@
+=== quant_385 ===
+Counterparty initial margin: SIMM-like margin is sqrt(sum_i m_i^2 + 2*rho*m1*m2) for rates margin 4....
+
+Attempts: 1
+Votes: {'5653': 1}
+Answer: 5653
+Time: 84.7s

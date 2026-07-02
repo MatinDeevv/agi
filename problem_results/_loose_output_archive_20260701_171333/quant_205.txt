@@ -1,0 +1,7 @@
+=== quant_205 ===
+Order flow follows Markov chain with states {Aggressive, Passive, Idle} and transition matrix P = [[...
+
+Attempts: 1
+Votes: {'-0': 1}
+Answer: -0
+Time: 85.2s

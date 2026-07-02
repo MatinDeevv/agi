@@ -1,0 +1,7 @@
+=== quant_249 ===
+HFT proper time: Trader moves between datacenters at v = 300 m/s (helicopter) for trip duration t = ...
+
+Attempts: 1
+Votes: {'8024984': 1}
+Answer: 8024984
+Time: 84.6s

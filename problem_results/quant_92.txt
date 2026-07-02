@@ -1,0 +1,7 @@
+=== quant_92 ===
+The model's top-1 accuracy is 52%. If you instead measure top-2 accuracy (correct if true class is i...
+
+Attempts: 1
+Votes: {'86': 1}
+Answer: 86
+Time: 93.5s

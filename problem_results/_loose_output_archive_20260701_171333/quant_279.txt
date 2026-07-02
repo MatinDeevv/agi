@@ -1,0 +1,7 @@
+=== quant_279 ===
+Quantum-inspired entanglement entropy: Two correlated trading signals with correlation rho = 0.75. E...
+
+Attempts: 1
+Votes: {'-0': 1}
+Answer: -0
+Time: 84.7s

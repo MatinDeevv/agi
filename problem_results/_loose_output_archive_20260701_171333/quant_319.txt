@@ -1,0 +1,7 @@
+=== quant_319 ===
+Entropy budget: A research platform stores 14 independent binary feature gates with probabilities [0...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 85.1s

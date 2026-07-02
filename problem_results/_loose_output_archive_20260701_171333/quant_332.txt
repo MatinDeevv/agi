@@ -1,0 +1,7 @@
+=== quant_332 ===
+Rational-inattention macro signal: A portfolio manager has prior variance 0.09 on inflation beta and...
+
+Attempts: 1
+Votes: {'28404605': 1}
+Answer: 28404605
+Time: 84.8s

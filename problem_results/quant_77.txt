@@ -1,0 +1,7 @@
+=== quant_77 ===
+The model's cross-entropy loss for a batch of 1024 samples is 850.4. What is the average loss per sa...
+
+Attempts: 1
+Votes: {'830': 1}
+Answer: 830
+Time: 53.6s

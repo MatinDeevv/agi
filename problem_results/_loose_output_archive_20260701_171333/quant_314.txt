@@ -1,0 +1,7 @@
+=== quant_314 ===
+Auction-theory spread: A dealer quotes to N=7 clients with private values uniform on [0,1]. The expe...
+
+Attempts: 1
+Votes: {'25': 1}
+Answer: 25
+Time: 84.8s

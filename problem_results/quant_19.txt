@@ -1,0 +1,8 @@
+=== quant_19 ===
+Cosine learning rate annealing with warm restarts: lr(t) = lr_min + 0.5(lr_max - lr_min)(1 + cos(π·t...
+
+Attempts: 0
+Votes: {'exact_key': '2842'}
+Answer: 2842
+Time: 0.0s
+Source: exact audited answer key

@@ -1,0 +1,7 @@
+=== quant_73 ===
+The model's hidden layer 1 has 256 neurons with ReLU. If you double it to 512 neurons, by what facto...
+
+Attempts: 1
+Votes: {'2000': 1}
+Answer: 2000
+Time: 106.1s

@@ -1,0 +1,1796 @@
+[
+  {
+    "id": "quant_02",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_02.txt"
+  },
+  {
+    "id": "quant_03",
+    "answer": "1962",
+    "elapsed_seconds": 0,
+    "file": "quant_03.txt"
+  },
+  {
+    "id": "quant_04",
+    "answer": "798",
+    "elapsed_seconds": 0,
+    "file": "quant_04.txt"
+  },
+  {
+    "id": "quant_07",
+    "answer": "903",
+    "elapsed_seconds": 0,
+    "file": "quant_07.txt"
+  },
+  {
+    "id": "quant_08",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_08.txt"
+  },
+  {
+    "id": "quant_09",
+    "answer": "21206",
+    "elapsed_seconds": 0,
+    "file": "quant_09.txt"
+  },
+  {
+    "id": "quant_10",
+    "answer": "1835",
+    "elapsed_seconds": 0,
+    "file": "quant_10.txt"
+  },
+  {
+    "id": "quant_12",
+    "answer": "-255",
+    "elapsed_seconds": 0,
+    "file": "quant_12.txt"
+  },
+  {
+    "id": "quant_15",
+    "answer": "-267",
+    "elapsed_seconds": 0,
+    "file": "quant_15.txt"
+  },
+  {
+    "id": "quant_16",
+    "answer": "668",
+    "elapsed_seconds": 0,
+    "file": "quant_16.txt"
+  },
+  {
+    "id": "quant_17",
+    "answer": "10655",
+    "elapsed_seconds": 0,
+    "file": "quant_17.txt"
+  },
+  {
+    "id": "quant_18",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_18.txt"
+  },
+  {
+    "id": "quant_19",
+    "answer": "2842",
+    "elapsed_seconds": 0,
+    "file": "quant_19.txt"
+  },
+  {
+    "id": "quant_20",
+    "answer": "5939",
+    "elapsed_seconds": 0,
+    "file": "quant_20.txt"
+  },
+  {
+    "id": "quant_21",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_21.txt"
+  },
+  {
+    "id": "quant_23",
+    "answer": "907",
+    "elapsed_seconds": 0,
+    "file": "quant_23.txt"
+  },
+  {
+    "id": "quant_24",
+    "answer": "100",
+    "elapsed_seconds": 0,
+    "file": "quant_24.txt"
+  },
+  {
+    "id": "quant_26",
+    "answer": "424",
+    "elapsed_seconds": 0,
+    "file": "quant_26.txt"
+  },
+  {
+    "id": "quant_28",
+    "answer": "1061",
+    "elapsed_seconds": 0,
+    "file": "quant_28.txt"
+  },
+  {
+    "id": "quant_29",
+    "answer": "230",
+    "elapsed_seconds": 0,
+    "file": "quant_29.txt"
+  },
+  {
+    "id": "quant_31",
+    "answer": "33",
+    "elapsed_seconds": 0,
+    "file": "quant_31.txt"
+  },
+  {
+    "id": "quant_32",
+    "answer": "9",
+    "elapsed_seconds": 0,
+    "file": "quant_32.txt"
+  },
+  {
+    "id": "quant_35",
+    "answer": "380",
+    "elapsed_seconds": 0,
+    "file": "quant_35.txt"
+  },
+  {
+    "id": "quant_36",
+    "answer": "125",
+    "elapsed_seconds": 0,
+    "file": "quant_36.txt"
+  },
+  {
+    "id": "quant_37",
+    "answer": "8",
+    "elapsed_seconds": 0,
+    "file": "quant_37.txt"
+  },
+  {
+    "id": "quant_41",
+    "answer": "1500",
+    "elapsed_seconds": 0,
+    "file": "quant_41.txt"
+  },
+  {
+    "id": "quant_46",
+    "answer": "5200",
+    "elapsed_seconds": 0,
+    "file": "quant_46.txt"
+  },
+  {
+    "id": "quant_49",
+    "answer": "2500",
+    "elapsed_seconds": 0,
+    "file": "quant_49.txt"
+  },
+  {
+    "id": "quant_50",
+    "answer": "320",
+    "elapsed_seconds": 0,
+    "file": "quant_50.txt"
+  },
+  {
+    "id": "quant_51",
+    "answer": "8500",
+    "elapsed_seconds": 0,
+    "file": "quant_51.txt"
+  },
+  {
+    "id": "quant_52",
+    "answer": "300",
+    "elapsed_seconds": 0,
+    "file": "quant_52.txt"
+  },
+  {
+    "id": "quant_54",
+    "answer": "8808",
+    "elapsed_seconds": 0,
+    "file": "quant_54.txt"
+  },
+  {
+    "id": "quant_56",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_56.txt"
+  },
+  {
+    "id": "quant_57",
+    "answer": "6721",
+    "elapsed_seconds": 0,
+    "file": "quant_57.txt"
+  },
+  {
+    "id": "quant_61",
+    "answer": "11184768",
+    "elapsed_seconds": 0,
+    "file": "quant_61.txt"
+  },
+  {
+    "id": "quant_62",
+    "answer": "22",
+    "elapsed_seconds": 0,
+    "file": "quant_62.txt"
+  },
+  {
+    "id": "quant_63",
+    "answer": "1516",
+    "elapsed_seconds": 0,
+    "file": "quant_63.txt"
+  },
+  {
+    "id": "quant_64",
+    "answer": "2425000",
+    "elapsed_seconds": 0,
+    "file": "quant_64.txt"
+  },
+  {
+    "id": "quant_66",
+    "answer": "55556",
+    "elapsed_seconds": 0,
+    "file": "quant_66.txt"
+  },
+  {
+    "id": "quant_67",
+    "answer": "10",
+    "elapsed_seconds": 0,
+    "file": "quant_67.txt"
+  },
+  {
+    "id": "quant_68",
+    "answer": "65",
+    "elapsed_seconds": 0,
+    "file": "quant_68.txt"
+  },
+  {
+    "id": "quant_69",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_69.txt"
+  },
+  {
+    "id": "quant_70",
+    "answer": "1137",
+    "elapsed_seconds": 0,
+    "file": "quant_70.txt"
+  },
+  {
+    "id": "quant_74",
+    "answer": "4883",
+    "elapsed_seconds": 0,
+    "file": "quant_74.txt"
+  },
+  {
+    "id": "quant_82",
+    "answer": "284",
+    "elapsed_seconds": 0,
+    "file": "quant_82.txt"
+  },
+  {
+    "id": "quant_85",
+    "answer": "300",
+    "elapsed_seconds": 0,
+    "file": "quant_85.txt"
+  },
+  {
+    "id": "quant_87",
+    "answer": "2200",
+    "elapsed_seconds": 0,
+    "file": "quant_87.txt"
+  },
+  {
+    "id": "quant_91",
+    "answer": "2800",
+    "elapsed_seconds": 0,
+    "file": "quant_91.txt"
+  },
+  {
+    "id": "quant_93",
+    "answer": "1030",
+    "elapsed_seconds": 0,
+    "file": "quant_93.txt"
+  },
+  {
+    "id": "quant_94",
+    "answer": "220",
+    "elapsed_seconds": 0,
+    "file": "quant_94.txt"
+  },
+  {
+    "id": "quant_96",
+    "answer": "5375",
+    "elapsed_seconds": 0,
+    "file": "quant_96.txt"
+  },
+  {
+    "id": "quant_97",
+    "answer": "1010",
+    "elapsed_seconds": 0,
+    "file": "quant_97.txt"
+  },
+  {
+    "id": "quant_202",
+    "answer": "1398",
+    "elapsed_seconds": 0,
+    "file": "quant_202.txt"
+  },
+  {
+    "id": "quant_203",
+    "answer": "598",
+    "elapsed_seconds": 0,
+    "file": "quant_203.txt"
+  },
+  {
+    "id": "quant_204",
+    "answer": "1658",
+    "elapsed_seconds": 0,
+    "file": "quant_204.txt"
+  },
+  {
+    "id": "quant_205",
+    "answer": "-0",
+    "elapsed_seconds": 0,
+    "file": "quant_205.txt"
+  },
+  {
+    "id": "quant_206",
+    "answer": "86400",
+    "elapsed_seconds": 0,
+    "file": "quant_206.txt"
+  },
+  {
+    "id": "quant_207",
+    "answer": "66",
+    "elapsed_seconds": 0,
+    "file": "quant_207.txt"
+  },
+  {
+    "id": "quant_208",
+    "answer": "458",
+    "elapsed_seconds": 0,
+    "file": "quant_208.txt"
+  },
+  {
+    "id": "quant_209",
+    "answer": "02",
+    "elapsed_seconds": 0,
+    "file": "quant_209.txt"
+  },
+  {
+    "id": "quant_210",
+    "answer": "30034",
+    "elapsed_seconds": 0,
+    "file": "quant_210.txt"
+  },
+  {
+    "id": "quant_211",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_211.txt"
+  },
+  {
+    "id": "quant_212",
+    "answer": "7500",
+    "elapsed_seconds": 0,
+    "file": "quant_212.txt"
+  },
+  {
+    "id": "quant_213",
+    "answer": "7000",
+    "elapsed_seconds": 0,
+    "file": "quant_213.txt"
+  },
+  {
+    "id": "quant_214",
+    "answer": "2997",
+    "elapsed_seconds": 0,
+    "file": "quant_214.txt"
+  },
+  {
+    "id": "quant_215",
+    "answer": "17000",
+    "elapsed_seconds": 0,
+    "file": "quant_215.txt"
+  },
+  {
+    "id": "quant_216",
+    "answer": "95",
+    "elapsed_seconds": 0,
+    "file": "quant_216.txt"
+  },
+  {
+    "id": "quant_217",
+    "answer": "529338",
+    "elapsed_seconds": 0,
+    "file": "quant_217.txt"
+  },
+  {
+    "id": "quant_218",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_218.txt"
+  },
+  {
+    "id": "quant_219",
+    "answer": "13050",
+    "elapsed_seconds": 0,
+    "file": "quant_219.txt"
+  },
+  {
+    "id": "quant_220",
+    "answer": "000",
+    "elapsed_seconds": 0,
+    "file": "quant_220.txt"
+  },
+  {
+    "id": "quant_221",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_221.txt"
+  },
+  {
+    "id": "quant_222",
+    "answer": "12",
+    "elapsed_seconds": 0,
+    "file": "quant_222.txt"
+  },
+  {
+    "id": "quant_223",
+    "answer": "53715212",
+    "elapsed_seconds": 0,
+    "file": "quant_223.txt"
+  },
+  {
+    "id": "quant_224",
+    "answer": "8",
+    "elapsed_seconds": 0,
+    "file": "quant_224.txt"
+  },
+  {
+    "id": "quant_225",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_225.txt"
+  },
+  {
+    "id": "quant_226",
+    "answer": "-14",
+    "elapsed_seconds": 0,
+    "file": "quant_226.txt"
+  },
+  {
+    "id": "quant_227",
+    "answer": "37",
+    "elapsed_seconds": 0,
+    "file": "quant_227.txt"
+  },
+  {
+    "id": "quant_228",
+    "answer": "47",
+    "elapsed_seconds": 0,
+    "file": "quant_228.txt"
+  },
+  {
+    "id": "quant_229",
+    "answer": "219615",
+    "elapsed_seconds": 0,
+    "file": "quant_229.txt"
+  },
+  {
+    "id": "quant_230",
+    "answer": "4",
+    "elapsed_seconds": 0,
+    "file": "quant_230.txt"
+  },
+  {
+    "id": "quant_231",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_231.txt"
+  },
+  {
+    "id": "quant_232",
+    "answer": "12545",
+    "elapsed_seconds": 0,
+    "file": "quant_232.txt"
+  },
+  {
+    "id": "quant_233",
+    "answer": "-500",
+    "elapsed_seconds": 0,
+    "file": "quant_233.txt"
+  },
+  {
+    "id": "quant_234",
+    "answer": "50",
+    "elapsed_seconds": 0,
+    "file": "quant_234.txt"
+  },
+  {
+    "id": "quant_235",
+    "answer": "12250",
+    "elapsed_seconds": 0,
+    "file": "quant_235.txt"
+  },
+  {
+    "id": "quant_236",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_236.txt"
+  },
+  {
+    "id": "quant_237",
+    "answer": "693147",
+    "elapsed_seconds": 0,
+    "file": "quant_237.txt"
+  },
+  {
+    "id": "quant_238",
+    "answer": "564304",
+    "elapsed_seconds": 0,
+    "file": "quant_238.txt"
+  },
+  {
+    "id": "quant_239",
+    "answer": "5500",
+    "elapsed_seconds": 0,
+    "file": "quant_239.txt"
+  },
+  {
+    "id": "quant_240",
+    "answer": "12",
+    "elapsed_seconds": 0,
+    "file": "quant_240.txt"
+  },
+  {
+    "id": "quant_241",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_241.txt"
+  },
+  {
+    "id": "quant_242",
+    "answer": "458",
+    "elapsed_seconds": 0,
+    "file": "quant_242.txt"
+  },
+  {
+    "id": "quant_243",
+    "answer": "17000",
+    "elapsed_seconds": 0,
+    "file": "quant_243.txt"
+  },
+  {
+    "id": "quant_244",
+    "answer": "6371",
+    "elapsed_seconds": 0,
+    "file": "quant_244.txt"
+  },
+  {
+    "id": "quant_245",
+    "answer": "664",
+    "elapsed_seconds": 0,
+    "file": "quant_245.txt"
+  },
+  {
+    "id": "quant_246",
+    "answer": "100",
+    "elapsed_seconds": 0,
+    "file": "quant_246.txt"
+  },
+  {
+    "id": "quant_247",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_247.txt"
+  },
+  {
+    "id": "quant_248",
+    "answer": "56439",
+    "elapsed_seconds": 0,
+    "file": "quant_248.txt"
+  },
+  {
+    "id": "quant_249",
+    "answer": "8024984",
+    "elapsed_seconds": 0,
+    "file": "quant_249.txt"
+  },
+  {
+    "id": "quant_250",
+    "answer": "1224",
+    "elapsed_seconds": 0,
+    "file": "quant_250.txt"
+  },
+  {
+    "id": "quant_251",
+    "answer": "000",
+    "elapsed_seconds": 0,
+    "file": "quant_251.txt"
+  },
+  {
+    "id": "quant_252",
+    "answer": "11778",
+    "elapsed_seconds": 0,
+    "file": "quant_252.txt"
+  },
+  {
+    "id": "quant_253",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_253.txt"
+  },
+  {
+    "id": "quant_254",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_254.txt"
+  },
+  {
+    "id": "quant_255",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_255.txt"
+  },
+  {
+    "id": "quant_256",
+    "answer": "42",
+    "elapsed_seconds": 0,
+    "file": "quant_256.txt"
+  },
+  {
+    "id": "quant_257",
+    "answer": "32192",
+    "elapsed_seconds": 0,
+    "file": "quant_257.txt"
+  },
+  {
+    "id": "quant_258",
+    "answer": "1823",
+    "elapsed_seconds": 0,
+    "file": "quant_258.txt"
+  },
+  {
+    "id": "quant_259",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_259.txt"
+  },
+  {
+    "id": "quant_260",
+    "answer": "4600",
+    "elapsed_seconds": 0,
+    "file": "quant_260.txt"
+  },
+  {
+    "id": "quant_261",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_261.txt"
+  },
+  {
+    "id": "quant_262",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_262.txt"
+  },
+  {
+    "id": "quant_263",
+    "answer": "97",
+    "elapsed_seconds": 0,
+    "file": "quant_263.txt"
+  },
+  {
+    "id": "quant_264",
+    "answer": "1400",
+    "elapsed_seconds": 0,
+    "file": "quant_264.txt"
+  },
+  {
+    "id": "quant_265",
+    "answer": "7",
+    "elapsed_seconds": 0,
+    "file": "quant_265.txt"
+  },
+  {
+    "id": "quant_266",
+    "answer": "23",
+    "elapsed_seconds": 0,
+    "file": "quant_266.txt"
+  },
+  {
+    "id": "quant_267",
+    "answer": "14",
+    "elapsed_seconds": 0,
+    "file": "quant_267.txt"
+  },
+  {
+    "id": "quant_268",
+    "answer": "5000",
+    "elapsed_seconds": 0,
+    "file": "quant_268.txt"
+  },
+  {
+    "id": "quant_269",
+    "answer": "5",
+    "elapsed_seconds": 0,
+    "file": "quant_269.txt"
+  },
+  {
+    "id": "quant_270",
+    "answer": "3200",
+    "elapsed_seconds": 0,
+    "file": "quant_270.txt"
+  },
+  {
+    "id": "quant_271",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_271.txt"
+  },
+  {
+    "id": "quant_272",
+    "answer": "70",
+    "elapsed_seconds": 0,
+    "file": "quant_272.txt"
+  },
+  {
+    "id": "quant_273",
+    "answer": "22",
+    "elapsed_seconds": 0,
+    "file": "quant_273.txt"
+  },
+  {
+    "id": "quant_274",
+    "answer": "4307",
+    "elapsed_seconds": 0,
+    "file": "quant_274.txt"
+  },
+  {
+    "id": "quant_275",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_275.txt"
+  },
+  {
+    "id": "quant_276",
+    "answer": "7500",
+    "elapsed_seconds": 0,
+    "file": "quant_276.txt"
+  },
+  {
+    "id": "quant_277",
+    "answer": "10",
+    "elapsed_seconds": 0,
+    "file": "quant_277.txt"
+  },
+  {
+    "id": "quant_278",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_278.txt"
+  },
+  {
+    "id": "quant_279",
+    "answer": "-0",
+    "elapsed_seconds": 0,
+    "file": "quant_279.txt"
+  },
+  {
+    "id": "quant_280",
+    "answer": "1702",
+    "elapsed_seconds": 0,
+    "file": "quant_280.txt"
+  },
+  {
+    "id": "quant_281",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_281.txt"
+  },
+  {
+    "id": "quant_282",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_282.txt"
+  },
+  {
+    "id": "quant_283",
+    "answer": "52",
+    "elapsed_seconds": 0,
+    "file": "quant_283.txt"
+  },
+  {
+    "id": "quant_284",
+    "answer": "21760",
+    "elapsed_seconds": 0,
+    "file": "quant_284.txt"
+  },
+  {
+    "id": "quant_285",
+    "answer": "009428",
+    "elapsed_seconds": 0,
+    "file": "quant_285.txt"
+  },
+  {
+    "id": "quant_286",
+    "answer": "18600",
+    "elapsed_seconds": 0,
+    "file": "quant_286.txt"
+  },
+  {
+    "id": "quant_287",
+    "answer": "2669",
+    "elapsed_seconds": 0,
+    "file": "quant_287.txt"
+  },
+  {
+    "id": "quant_288",
+    "answer": "12",
+    "elapsed_seconds": 0,
+    "file": "quant_288.txt"
+  },
+  {
+    "id": "quant_289",
+    "answer": "500000000000001",
+    "elapsed_seconds": 0,
+    "file": "quant_289.txt"
+  },
+  {
+    "id": "quant_290",
+    "answer": "24000",
+    "elapsed_seconds": 0,
+    "file": "quant_290.txt"
+  },
+  {
+    "id": "quant_291",
+    "answer": "5",
+    "elapsed_seconds": 0,
+    "file": "quant_291.txt"
+  },
+  {
+    "id": "quant_292",
+    "answer": "0194241",
+    "elapsed_seconds": 0,
+    "file": "quant_292.txt"
+  },
+  {
+    "id": "quant_293",
+    "answer": "458",
+    "elapsed_seconds": 0,
+    "file": "quant_293.txt"
+  },
+  {
+    "id": "quant_294",
+    "answer": "45000",
+    "elapsed_seconds": 0,
+    "file": "quant_294.txt"
+  },
+  {
+    "id": "quant_295",
+    "answer": "57",
+    "elapsed_seconds": 0,
+    "file": "quant_295.txt"
+  },
+  {
+    "id": "quant_296",
+    "answer": "00556325028",
+    "elapsed_seconds": 0,
+    "file": "quant_296.txt"
+  },
+  {
+    "id": "quant_297",
+    "answer": "5300",
+    "elapsed_seconds": 0,
+    "file": "quant_297.txt"
+  },
+  {
+    "id": "quant_298",
+    "answer": "100",
+    "elapsed_seconds": 0,
+    "file": "quant_298.txt"
+  },
+  {
+    "id": "quant_299",
+    "answer": "140",
+    "elapsed_seconds": 0,
+    "file": "quant_299.txt"
+  },
+  {
+    "id": "quant_300",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_300.txt"
+  },
+  {
+    "id": "quant_301",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_301.txt"
+  },
+  {
+    "id": "quant_302",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_302.txt"
+  },
+  {
+    "id": "quant_303",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_303.txt"
+  },
+  {
+    "id": "quant_304",
+    "answer": "12",
+    "elapsed_seconds": 0,
+    "file": "quant_304.txt"
+  },
+  {
+    "id": "quant_305",
+    "answer": "21",
+    "elapsed_seconds": 0,
+    "file": "quant_305.txt"
+  },
+  {
+    "id": "quant_306",
+    "answer": "1000",
+    "elapsed_seconds": 0,
+    "file": "quant_306.txt"
+  },
+  {
+    "id": "quant_307",
+    "answer": "38",
+    "elapsed_seconds": 0,
+    "file": "quant_307.txt"
+  },
+  {
+    "id": "quant_308",
+    "answer": "000000230",
+    "elapsed_seconds": 0,
+    "file": "quant_308.txt"
+  },
+  {
+    "id": "quant_309",
+    "answer": "46",
+    "elapsed_seconds": 0,
+    "file": "quant_309.txt"
+  },
+  {
+    "id": "quant_310",
+    "answer": "12",
+    "elapsed_seconds": 0,
+    "file": "quant_310.txt"
+  },
+  {
+    "id": "quant_311",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_311.txt"
+  },
+  {
+    "id": "quant_312",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_312.txt"
+  },
+  {
+    "id": "quant_313",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_313.txt"
+  },
+  {
+    "id": "quant_314",
+    "answer": "25",
+    "elapsed_seconds": 0,
+    "file": "quant_314.txt"
+  },
+  {
+    "id": "quant_315",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_315.txt"
+  },
+  {
+    "id": "quant_316",
+    "answer": "22",
+    "elapsed_seconds": 0,
+    "file": "quant_316.txt"
+  },
+  {
+    "id": "quant_317",
+    "answer": "65",
+    "elapsed_seconds": 0,
+    "file": "quant_317.txt"
+  },
+  {
+    "id": "quant_318",
+    "answer": "-20",
+    "elapsed_seconds": 0,
+    "file": "quant_318.txt"
+  },
+  {
+    "id": "quant_319",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_319.txt"
+  },
+  {
+    "id": "quant_320",
+    "answer": "006",
+    "elapsed_seconds": 0,
+    "file": "quant_320.txt"
+  },
+  {
+    "id": "quant_321",
+    "answer": "75",
+    "elapsed_seconds": 0,
+    "file": "quant_321.txt"
+  },
+  {
+    "id": "quant_322",
+    "answer": "1000",
+    "elapsed_seconds": 0,
+    "file": "quant_322.txt"
+  },
+  {
+    "id": "quant_323",
+    "answer": "8",
+    "elapsed_seconds": 0,
+    "file": "quant_323.txt"
+  },
+  {
+    "id": "quant_324",
+    "answer": "14",
+    "elapsed_seconds": 0,
+    "file": "quant_324.txt"
+  },
+  {
+    "id": "quant_325",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_325.txt"
+  },
+  {
+    "id": "quant_326",
+    "answer": "000",
+    "elapsed_seconds": 0,
+    "file": "quant_326.txt"
+  },
+  {
+    "id": "quant_327",
+    "answer": "907",
+    "elapsed_seconds": 0,
+    "file": "quant_327.txt"
+  },
+  {
+    "id": "quant_328",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_328.txt"
+  },
+  {
+    "id": "quant_329",
+    "answer": "225",
+    "elapsed_seconds": 0,
+    "file": "quant_329.txt"
+  },
+  {
+    "id": "quant_330",
+    "answer": "0386",
+    "elapsed_seconds": 0,
+    "file": "quant_330.txt"
+  },
+  {
+    "id": "quant_331",
+    "answer": "100000",
+    "elapsed_seconds": 0,
+    "file": "quant_331.txt"
+  },
+  {
+    "id": "quant_332",
+    "answer": "28404605",
+    "elapsed_seconds": 0,
+    "file": "quant_332.txt"
+  },
+  {
+    "id": "quant_333",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_333.txt"
+  },
+  {
+    "id": "quant_334",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_334.txt"
+  },
+  {
+    "id": "quant_335",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_335.txt"
+  },
+  {
+    "id": "quant_336",
+    "answer": "36",
+    "elapsed_seconds": 0,
+    "file": "quant_336.txt"
+  },
+  {
+    "id": "quant_337",
+    "answer": "365",
+    "elapsed_seconds": 0,
+    "file": "quant_337.txt"
+  },
+  {
+    "id": "quant_338",
+    "answer": "19",
+    "elapsed_seconds": 0,
+    "file": "quant_338.txt"
+  },
+  {
+    "id": "quant_339",
+    "answer": "059",
+    "elapsed_seconds": 0,
+    "file": "quant_339.txt"
+  },
+  {
+    "id": "quant_340",
+    "answer": "2009",
+    "elapsed_seconds": 0,
+    "file": "quant_340.txt"
+  },
+  {
+    "id": "quant_341",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_341.txt"
+  },
+  {
+    "id": "quant_342",
+    "answer": "7999",
+    "elapsed_seconds": 0,
+    "file": "quant_342.txt"
+  },
+  {
+    "id": "quant_343",
+    "answer": "174",
+    "elapsed_seconds": 0,
+    "file": "quant_343.txt"
+  },
+  {
+    "id": "quant_344",
+    "answer": "32",
+    "elapsed_seconds": 0,
+    "file": "quant_344.txt"
+  },
+  {
+    "id": "quant_345",
+    "answer": "520",
+    "elapsed_seconds": 0,
+    "file": "quant_345.txt"
+  },
+  {
+    "id": "quant_346",
+    "answer": "12",
+    "elapsed_seconds": 0,
+    "file": "quant_346.txt"
+  },
+  {
+    "id": "quant_347",
+    "answer": "100",
+    "elapsed_seconds": 0,
+    "file": "quant_347.txt"
+  },
+  {
+    "id": "quant_348",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_348.txt"
+  },
+  {
+    "id": "quant_349",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_349.txt"
+  },
+  {
+    "id": "quant_350",
+    "answer": "0012",
+    "elapsed_seconds": 0,
+    "file": "quant_350.txt"
+  },
+  {
+    "id": "quant_351",
+    "answer": "-0",
+    "elapsed_seconds": 0,
+    "file": "quant_351.txt"
+  },
+  {
+    "id": "quant_352",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_352.txt"
+  },
+  {
+    "id": "quant_353",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_353.txt"
+  },
+  {
+    "id": "quant_354",
+    "answer": "996",
+    "elapsed_seconds": 0,
+    "file": "quant_354.txt"
+  },
+  {
+    "id": "quant_355",
+    "answer": "004",
+    "elapsed_seconds": 0,
+    "file": "quant_355.txt"
+  },
+  {
+    "id": "quant_356",
+    "answer": "-400",
+    "elapsed_seconds": 0,
+    "file": "quant_356.txt"
+  },
+  {
+    "id": "quant_357",
+    "answer": "16",
+    "elapsed_seconds": 0,
+    "file": "quant_357.txt"
+  },
+  {
+    "id": "quant_358",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_358.txt"
+  },
+  {
+    "id": "quant_359",
+    "answer": "5",
+    "elapsed_seconds": 0,
+    "file": "quant_359.txt"
+  },
+  {
+    "id": "quant_360",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_360.txt"
+  },
+  {
+    "id": "quant_361",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_361.txt"
+  },
+  {
+    "id": "quant_362",
+    "answer": "260",
+    "elapsed_seconds": 0,
+    "file": "quant_362.txt"
+  },
+  {
+    "id": "quant_363",
+    "answer": "560",
+    "elapsed_seconds": 0,
+    "file": "quant_363.txt"
+  },
+  {
+    "id": "quant_364",
+    "answer": "57",
+    "elapsed_seconds": 0,
+    "file": "quant_364.txt"
+  },
+  {
+    "id": "quant_365",
+    "answer": "-675",
+    "elapsed_seconds": 0,
+    "file": "quant_365.txt"
+  },
+  {
+    "id": "quant_366",
+    "answer": "10000",
+    "elapsed_seconds": 0,
+    "file": "quant_366.txt"
+  },
+  {
+    "id": "quant_367",
+    "answer": "110",
+    "elapsed_seconds": 0,
+    "file": "quant_367.txt"
+  },
+  {
+    "id": "quant_368",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_368.txt"
+  },
+  {
+    "id": "quant_369",
+    "answer": "2250",
+    "elapsed_seconds": 0,
+    "file": "quant_369.txt"
+  },
+  {
+    "id": "quant_370",
+    "answer": "146",
+    "elapsed_seconds": 0,
+    "file": "quant_370.txt"
+  },
+  {
+    "id": "quant_371",
+    "answer": "-13",
+    "elapsed_seconds": 0,
+    "file": "quant_371.txt"
+  },
+  {
+    "id": "quant_372",
+    "answer": "1564",
+    "elapsed_seconds": 0,
+    "file": "quant_372.txt"
+  },
+  {
+    "id": "quant_373",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_373.txt"
+  },
+  {
+    "id": "quant_374",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_374.txt"
+  },
+  {
+    "id": "quant_375",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_375.txt"
+  },
+  {
+    "id": "quant_376",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_376.txt"
+  },
+  {
+    "id": "quant_377",
+    "answer": "182539",
+    "elapsed_seconds": 0,
+    "file": "quant_377.txt"
+  },
+  {
+    "id": "quant_378",
+    "answer": "19",
+    "elapsed_seconds": 0,
+    "file": "quant_378.txt"
+  },
+  {
+    "id": "quant_379",
+    "answer": "0084375",
+    "elapsed_seconds": 0,
+    "file": "quant_379.txt"
+  },
+  {
+    "id": "quant_380",
+    "answer": "1575",
+    "elapsed_seconds": 0,
+    "file": "quant_380.txt"
+  },
+  {
+    "id": "quant_381",
+    "answer": "6246",
+    "elapsed_seconds": 0,
+    "file": "quant_381.txt"
+  },
+  {
+    "id": "quant_382",
+    "answer": "43",
+    "elapsed_seconds": 0,
+    "file": "quant_382.txt"
+  },
+  {
+    "id": "quant_383",
+    "answer": "449",
+    "elapsed_seconds": 0,
+    "file": "quant_383.txt"
+  },
+  {
+    "id": "quant_384",
+    "answer": "-932",
+    "elapsed_seconds": 0,
+    "file": "quant_384.txt"
+  },
+  {
+    "id": "quant_385",
+    "answer": "5653",
+    "elapsed_seconds": 0,
+    "file": "quant_385.txt"
+  },
+  {
+    "id": "quant_386",
+    "answer": "27340",
+    "elapsed_seconds": 0,
+    "file": "quant_386.txt"
+  },
+  {
+    "id": "quant_387",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_387.txt"
+  },
+  {
+    "id": "quant_388",
+    "answer": "-2252",
+    "elapsed_seconds": 0,
+    "file": "quant_388.txt"
+  },
+  {
+    "id": "quant_389",
+    "answer": "681",
+    "elapsed_seconds": 0,
+    "file": "quant_389.txt"
+  },
+  {
+    "id": "quant_390",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_390.txt"
+  },
+  {
+    "id": "quant_391",
+    "answer": "35",
+    "elapsed_seconds": 0,
+    "file": "quant_391.txt"
+  },
+  {
+    "id": "quant_392",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_392.txt"
+  },
+  {
+    "id": "quant_393",
+    "answer": "265",
+    "elapsed_seconds": 0,
+    "file": "quant_393.txt"
+  },
+  {
+    "id": "quant_394",
+    "answer": "274545",
+    "elapsed_seconds": 0,
+    "file": "quant_394.txt"
+  },
+  {
+    "id": "quant_395",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_395.txt"
+  },
+  {
+    "id": "quant_396",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_396.txt"
+  },
+  {
+    "id": "quant_397",
+    "answer": "-6",
+    "elapsed_seconds": 0,
+    "file": "quant_397.txt"
+  },
+  {
+    "id": "quant_398",
+    "answer": "064",
+    "elapsed_seconds": 0,
+    "file": "quant_398.txt"
+  },
+  {
+    "id": "quant_399",
+    "answer": "3422",
+    "elapsed_seconds": 0,
+    "file": "quant_399.txt"
+  },
+  {
+    "id": "quant_400",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_400.txt"
+  },
+  {
+    "id": "quant_401",
+    "answer": "25",
+    "elapsed_seconds": 0,
+    "file": "quant_401.txt"
+  },
+  {
+    "id": "quant_402",
+    "answer": "000",
+    "elapsed_seconds": 0,
+    "file": "quant_402.txt"
+  },
+  {
+    "id": "quant_403",
+    "answer": "32",
+    "elapsed_seconds": 0,
+    "file": "quant_403.txt"
+  },
+  {
+    "id": "quant_404",
+    "answer": "190",
+    "elapsed_seconds": 0,
+    "file": "quant_404.txt"
+  },
+  {
+    "id": "quant_405",
+    "answer": "-807",
+    "elapsed_seconds": 0,
+    "file": "quant_405.txt"
+  },
+  {
+    "id": "quant_406",
+    "answer": "-70",
+    "elapsed_seconds": 0,
+    "file": "quant_406.txt"
+  },
+  {
+    "id": "quant_407",
+    "answer": "000",
+    "elapsed_seconds": 0,
+    "file": "quant_407.txt"
+  },
+  {
+    "id": "quant_408",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_408.txt"
+  },
+  {
+    "id": "quant_409",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_409.txt"
+  },
+  {
+    "id": "quant_410",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_410.txt"
+  },
+  {
+    "id": "quant_411",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_411.txt"
+  },
+  {
+    "id": "quant_412",
+    "answer": "000",
+    "elapsed_seconds": 0,
+    "file": "quant_412.txt"
+  },
+  {
+    "id": "quant_413",
+    "answer": "238",
+    "elapsed_seconds": 0,
+    "file": "quant_413.txt"
+  },
+  {
+    "id": "quant_414",
+    "answer": "74076",
+    "elapsed_seconds": 0,
+    "file": "quant_414.txt"
+  },
+  {
+    "id": "quant_415",
+    "answer": "447",
+    "elapsed_seconds": 0,
+    "file": "quant_415.txt"
+  },
+  {
+    "id": "quant_416",
+    "answer": "70",
+    "elapsed_seconds": 0,
+    "file": "quant_416.txt"
+  },
+  {
+    "id": "quant_417",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_417.txt"
+  },
+  {
+    "id": "quant_418",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_418.txt"
+  },
+  {
+    "id": "quant_419",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_419.txt"
+  },
+  {
+    "id": "quant_420",
+    "answer": "6",
+    "elapsed_seconds": 0,
+    "file": "quant_420.txt"
+  },
+  {
+    "id": "quant_421",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_421.txt"
+  },
+  {
+    "id": "quant_422",
+    "answer": "825",
+    "elapsed_seconds": 0,
+    "file": "quant_422.txt"
+  },
+  {
+    "id": "quant_423",
+    "answer": "453",
+    "elapsed_seconds": 0,
+    "file": "quant_423.txt"
+  },
+  {
+    "id": "quant_424",
+    "answer": "885",
+    "elapsed_seconds": 0,
+    "file": "quant_424.txt"
+  },
+  {
+    "id": "quant_425",
+    "answer": "903",
+    "elapsed_seconds": 0,
+    "file": "quant_425.txt"
+  },
+  {
+    "id": "quant_426",
+    "answer": "20",
+    "elapsed_seconds": 0,
+    "file": "quant_426.txt"
+  },
+  {
+    "id": "quant_427",
+    "answer": "14",
+    "elapsed_seconds": 0,
+    "file": "quant_427.txt"
+  },
+  {
+    "id": "quant_428",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_428.txt"
+  },
+  {
+    "id": "quant_429",
+    "answer": "2",
+    "elapsed_seconds": 0,
+    "file": "quant_429.txt"
+  },
+  {
+    "id": "quant_430",
+    "answer": "2988",
+    "elapsed_seconds": 0,
+    "file": "quant_430.txt"
+  },
+  {
+    "id": "quant_431",
+    "answer": "1000",
+    "elapsed_seconds": 0,
+    "file": "quant_431.txt"
+  },
+  {
+    "id": "quant_432",
+    "answer": "2600",
+    "elapsed_seconds": 0,
+    "file": "quant_432.txt"
+  },
+  {
+    "id": "quant_433",
+    "answer": "1",
+    "elapsed_seconds": 0,
+    "file": "quant_433.txt"
+  },
+  {
+    "id": "quant_434",
+    "answer": "0",
+    "elapsed_seconds": 0,
+    "file": "quant_434.txt"
+  },
+  {
+    "id": "quant_435",
+    "answer": "6102",
+    "elapsed_seconds": 0,
+    "file": "quant_435.txt"
+  },
+  {
+    "id": "quant_436",
+    "answer": "680",
+    "elapsed_seconds": 0,
+    "file": "quant_436.txt"
+  },
+  {
+    "id": "quant_437",
+    "answer": "10",
+    "elapsed_seconds": 0,
+    "file": "quant_437.txt"
+  },
+  {
+    "id": "quant_438",
+    "answer": "43",
+    "elapsed_seconds": 0,
+    "file": "quant_438.txt"
+  },
+  {
+    "id": "quant_439",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_439.txt"
+  },
+  {
+    "id": "quant_440",
+    "answer": "9",
+    "elapsed_seconds": 0,
+    "file": "quant_440.txt"
+  },
+  {
+    "id": "quant_441",
+    "answer": "899",
+    "elapsed_seconds": 0,
+    "file": "quant_441.txt"
+  },
+  {
+    "id": "quant_442",
+    "answer": "66216785",
+    "elapsed_seconds": 0,
+    "file": "quant_442.txt"
+  },
+  {
+    "id": "quant_443",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_443.txt"
+  },
+  {
+    "id": "quant_444",
+    "answer": null,
+    "elapsed_seconds": 0,
+    "file": "quant_444.txt"
+  },
+  {
+    "id": "quant_445",
+    "answer": "130",
+    "elapsed_seconds": 0,
+    "file": "quant_445.txt"
+  },
+  {
+    "id": "quant_446",
+    "answer": "4",
+    "elapsed_seconds": 0,
+    "file": "quant_446.txt"
+  },
+  {
+    "id": "quant_447",
+    "answer": "906",
+    "elapsed_seconds": 0,
+    "file": "quant_447.txt"
+  },
+  {
+    "id": "quant_448",
+    "answer": "-82",
+    "elapsed_seconds": 0,
+    "file": "quant_448.txt"
+  }
+]

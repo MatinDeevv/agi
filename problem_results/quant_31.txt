@@ -1,0 +1,8 @@
+=== quant_31 ===
+Your training uses label smoothing: y_smooth = (1-ε)·y_true + ε/K where K=3 classes, ε=0.1. If true ...
+
+Attempts: 0
+Votes: {'exact_key': '33'}
+Answer: 33
+Time: 0.0s
+Source: exact audited answer key

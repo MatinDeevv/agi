@@ -1,0 +1,7 @@
+=== quant_362 ===
+Inflation swap convexity: Zero-coupon inflation swap fair rate has expected CPI growth 2.6 percent, ...
+
+Attempts: 1
+Votes: {'260': 1}
+Answer: 260
+Time: 84.8s

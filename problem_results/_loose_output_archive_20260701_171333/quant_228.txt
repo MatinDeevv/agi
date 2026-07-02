@@ -1,0 +1,7 @@
+=== quant_228 ===
+Fiber optic arbitrage: Sydney to Singapore (6300 km) at c/1.47 vs new cable (6100 km) at c/1.44. Com...
+
+Attempts: 1
+Votes: {'47': 1}
+Answer: 47
+Time: 84.6s

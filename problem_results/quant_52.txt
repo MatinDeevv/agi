@@ -1,0 +1,8 @@
+=== quant_52 ===
+The batch normalization layer has learned parameters γ = 1.2, β = -0.3. Given normalized activation ...
+
+Attempts: 0
+Votes: {'exact_key': '300'}
+Answer: 300
+Time: 0.0s
+Source: exact audited answer key

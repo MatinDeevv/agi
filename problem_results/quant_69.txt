@@ -1,0 +1,8 @@
+=== quant_69 ===
+The backpropagation computes gradients in reverse order: dL/dW3, dL/dW2, dL/dW1. Each requires ~2× t...
+
+Attempts: 0
+Votes: {'exact_key': '2'}
+Answer: 2
+Time: 0.0s
+Source: exact audited answer key

@@ -1,0 +1,7 @@
+=== quant_247 ===
+Spacetime interval for arbitrage validation: Event separation dt = 8 ms, dx = 2100 km. Compute s^2 =...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 55.0s

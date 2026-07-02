@@ -1,0 +1,7 @@
+=== quant_251 ===
+Fiber route optimization: Current path (3 segments): 400 km at c/1.46, 350 km at c/1.48, 300 km at c...
+
+Attempts: 1
+Votes: {'000': 1}
+Answer: 000
+Time: 84.9s

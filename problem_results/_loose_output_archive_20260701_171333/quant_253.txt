@@ -1,0 +1,8 @@
+=== FAILED VERIFICATION ===
+KL divergence for regime change: Pre-event P = [0.5, 0.3, 0.2], Post-event Q = [0.3, 0.4, 0.3]. Comp...
+
+Attempts: 1
+Votes: {'4150375016788913': 1}
+Rejected answer: 4150375016788913
+Reason: Answer 4150375016788913 too large for multiplier 10000
+Time: 84.8s

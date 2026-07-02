@@ -1,0 +1,7 @@
+=== quant_381 ===
+New Keynesian eigenvalue: Linearized system matrix for inflation-output dynamics is [[0.72,0.18],[-0...
+
+Attempts: 1
+Votes: {'6246': 1}
+Answer: 6246
+Time: 84.6s

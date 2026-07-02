@@ -1,0 +1,7 @@
+=== quant_05 ===
+Your model's validation split uses an "embargo period" of 3200 ticks between train and validation to...
+
+Attempts: 1
+Votes: {'4957': 1}
+Answer: 4957
+Time: 144.3s

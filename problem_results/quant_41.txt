@@ -1,0 +1,8 @@
+=== quant_41 ===
+The Sharpe ratio is SR = E[R] / σ[R] where R is returns. If annualized return = 18% and annualized v...
+
+Attempts: 0
+Votes: {'exact_key': '1500'}
+Answer: 1500
+Time: 0.0s
+Source: exact audited answer key

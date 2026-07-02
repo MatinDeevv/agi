@@ -1,0 +1,7 @@
+=== quant_311 ===
+Nelson-Siegel macro book: Yield curve parameters are beta0=0.042, beta1=-0.018, beta2=0.031, tau=1.7...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 85.1s

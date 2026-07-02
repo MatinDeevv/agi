@@ -1,0 +1,7 @@
+=== quant_209 ===
+Fisher information for volatility parameter: I(sigma) = E[(d/dsigma log f(r|sigma))^2] where returns...
+
+Attempts: 1
+Votes: {'02': 1}
+Answer: 02
+Time: 84.7s

@@ -1,0 +1,7 @@
+=== quant_11 ===
+cuBLAS matrix multiplication achieves 2M samples/sec on RTX 3050 4GB for a 243×256 weight matrix. Th...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 88.5s

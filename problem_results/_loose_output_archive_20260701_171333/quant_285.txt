@@ -1,0 +1,7 @@
+=== quant_285 ===
+Minkowski distance: Two market events in spacetime: Event 1 (t=0, x=0), Event 2 (t=15ms, x=3500km). ...
+
+Attempts: 1
+Votes: {'009428': 1}
+Answer: 009428
+Time: 84.8s

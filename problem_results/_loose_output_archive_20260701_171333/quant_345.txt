@@ -1,0 +1,7 @@
+=== quant_345 ===
+Auction reserve optimization: Client RFQ value V is exponential with mean 5.2 bps. Quote spread rese...
+
+Attempts: 1
+Votes: {'520': 1}
+Answer: 520
+Time: 54.7s

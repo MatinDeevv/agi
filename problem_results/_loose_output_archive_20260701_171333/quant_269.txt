@@ -1,0 +1,7 @@
+=== quant_269 ===
+Transcontinental arbitrage: London-NYC (5585 km) via trans-Atlantic cable at c/1.47, then NYC-San Fr...
+
+Attempts: 1
+Votes: {'5': 1}
+Answer: 5
+Time: 85.0s

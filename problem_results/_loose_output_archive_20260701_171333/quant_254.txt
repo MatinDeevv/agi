@@ -1,0 +1,7 @@
+=== quant_254 ===
+Relativistic simultaneity: Observer moving at v = 200 m/s sees two exchange updates separated by dx ...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 84.9s

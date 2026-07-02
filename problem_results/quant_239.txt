@@ -1,0 +1,7 @@
+=== quant_239 ===
+Conditional entropy: H(Y|X) = 1.8 bits, H(Y) = 2.9 bits. Mutual information I(X;Y) = H(Y) - H(Y|X). ...
+
+Attempts: 2
+Votes: {'5500': 2}
+Answer: 5500
+Time: 63.0s

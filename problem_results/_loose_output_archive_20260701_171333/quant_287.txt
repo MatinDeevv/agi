@@ -1,0 +1,7 @@
+=== quant_287 ===
+Atmospheric delay: Microwave link 800 km with variable refractive index. Clear weather: n = 1.0003 (...
+
+Attempts: 1
+Votes: {'2669': 1}
+Answer: 2669
+Time: 84.3s

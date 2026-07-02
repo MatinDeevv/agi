@@ -1,0 +1,7 @@
+=== quant_66 ===
+The model's inference on a validation set of 1M samples takes 18 seconds. What is the throughput in ...
+
+Attempts: 1
+Votes: {'556': 1}
+Answer: 556
+Time: 29.9s

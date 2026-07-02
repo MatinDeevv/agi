@@ -1,0 +1,7 @@
+=== quant_403 ===
+Rough Heston leverage edge: Expected skew PnL is notional*vega*skew_error*sqrt(T). Use notional mult...
+
+Attempts: 1
+Votes: {'32': 1}
+Answer: 32
+Time: 67.5s

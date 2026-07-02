@@ -1,0 +1,7 @@
+=== quant_367 ===
+Microeconomic price discrimination: A data vendor offers latency tiers with demand q(p)=120-0.08p fo...
+
+Attempts: 1
+Votes: {'110': 1}
+Answer: 110
+Time: 84.7s

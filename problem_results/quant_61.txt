@@ -1,0 +1,8 @@
+=== quant_61 ===
+The linear regression slope over a window [x_1, ..., x_n] is: β = Σ(x_i - x̄)(i - ī) / Σ(i - ī)². Fo...
+
+Attempts: 0
+Votes: {'exact_key': '11184768'}
+Answer: 11184768
+Time: 0.0s
+Source: exact audited answer key

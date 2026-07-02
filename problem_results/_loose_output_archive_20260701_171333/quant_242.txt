@@ -1,0 +1,7 @@
+=== quant_242 ===
+Light-speed arbitrage: Tokyo to NYC (10850 km straight line) via theoretical vacuum channel at c vs ...
+
+Attempts: 1
+Votes: {'458': 1}
+Answer: 458
+Time: 84.6s

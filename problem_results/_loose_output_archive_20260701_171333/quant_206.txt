@@ -1,0 +1,7 @@
+=== quant_206 ===
+Trading algorithm on floor 150 (450m high) vs ground floor. Gravitational time dilation: dt_high/dt_...
+
+Attempts: 1
+Votes: {'86400': 1}
+Answer: 86400
+Time: 84.8s

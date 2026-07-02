@@ -1,0 +1,7 @@
+=== quant_42 ===
+The Kelly fraction is f* = (p·b - q) / b where p = win rate, q = loss rate, b = win/loss ratio. Give...
+
+Attempts: 1
+Votes: {'196': 1}
+Answer: 196
+Time: 103.9s

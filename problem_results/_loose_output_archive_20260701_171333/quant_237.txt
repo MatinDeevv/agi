@@ -1,0 +1,7 @@
+=== quant_237 ===
+Rate-distortion for binary source: p(0) = 0.6, p(1) = 0.4. For Hamming distortion D = 0.05, R(D) = H...
+
+Attempts: 1
+Votes: {'693147': 1}
+Answer: 693147
+Time: 84.8s

@@ -1,0 +1,7 @@
+=== quant_260 ===
+Entropy pool analysis: Trade direction sequence entropy H = 0.92 bits/symbol. Over 50000 trades, com...
+
+Attempts: 1
+Votes: {'4600': 1}
+Answer: 4600
+Time: 54.3s

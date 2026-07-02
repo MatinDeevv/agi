@@ -1,0 +1,7 @@
+=== quant_215 ===
+Order book compression via Lempel-Ziv: original sequence 50000 bits, compressed to 8500 bits. Approx...
+
+Attempts: 2
+Votes: {'17000': 2}
+Answer: 17000
+Time: 97.7s

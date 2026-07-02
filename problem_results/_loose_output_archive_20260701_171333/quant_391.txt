@@ -1,0 +1,7 @@
+=== quant_391 ===
+Cross-impact propagator: Trading asset A by q=9 million causes asset B move G_AB*q where G_AB(t)=0.0...
+
+Attempts: 1
+Votes: {'35': 1}
+Answer: 35
+Time: 84.8s

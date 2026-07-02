@@ -1,0 +1,7 @@
+=== quant_263 ===
+AWGN detection: Signal amplitude A = 5 mV, noise std dev sigma_n = 1.2 mV. SNR = (A^2)/(2*sigma_n^2)...
+
+Attempts: 1
+Votes: {'97': 1}
+Answer: 97
+Time: 84.9s

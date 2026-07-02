@@ -1,0 +1,8 @@
+=== quant_37 ===
+The windowing stride is 64 ticks. If you have 539M ticks and create windows of size 512, how many wi...
+
+Attempts: 0
+Votes: {'exact_key': '8'}
+Answer: 8
+Time: 0.0s
+Source: exact audited answer key

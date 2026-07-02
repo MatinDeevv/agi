@@ -1,0 +1,7 @@
+=== quant_322 ===
+Gamma scalping thermodynamics: An options book has gamma=820000 per dollar squared, realized varianc...
+
+Attempts: 1
+Votes: {'1000': 1}
+Answer: 1000
+Time: 84.9s

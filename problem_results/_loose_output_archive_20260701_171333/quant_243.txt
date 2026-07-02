@@ -1,0 +1,7 @@
+=== quant_243 ===
+Joint distribution of (Signal, Return): H(S,R) = 4.2 bits, H(S) = 2.5 bits, H(R) = 2.3 bits. Compute...
+
+Attempts: 1
+Votes: {'17000': 1}
+Answer: 17000
+Time: 57.4s

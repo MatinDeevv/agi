@@ -1,0 +1,7 @@
+=== quant_60 ===
+The short/long ratio feature is: ratio = mean_16 / mean_all, clamped to [-3, 3]. If mean_16 = 2.8 an...
+
+Attempts: 1
+Votes: {'3111': 1}
+Answer: 3111
+Time: 66.0s

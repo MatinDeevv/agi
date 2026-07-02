@@ -1,0 +1,7 @@
+=== quant_283 ===
+Entropy of volatility regime: {Low, Medium, High, Extreme} with probabilities [0.45, 0.30, 0.18, 0.0...
+
+Attempts: 1
+Votes: {'52': 1}
+Answer: 52
+Time: 84.7s

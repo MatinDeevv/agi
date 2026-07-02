@@ -1,0 +1,7 @@
+=== quant_419 ===
+Micro principal-agent contract: A researcher chooses effort e with alpha production 2.4*sqrt(e) bps ...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 84.8s

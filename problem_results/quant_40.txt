@@ -1,0 +1,7 @@
+=== quant_40 ===
+The expected edge per trade is: E[profit] = p_win · avg_win - p_loss · avg_loss. Given: p_win = 0.56...
+
+Attempts: 1
+Votes: {'328': 1}
+Answer: 328
+Time: 56.3s

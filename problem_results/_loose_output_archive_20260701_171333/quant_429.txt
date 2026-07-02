@@ -1,0 +1,7 @@
+=== quant_429 ===
+Quantum phase estimation of cycle: A macro cycle frequency estimate uses phase phi=2*pi*0.37 with re...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 84.6s

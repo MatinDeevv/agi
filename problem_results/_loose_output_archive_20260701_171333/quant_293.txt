@@ -1,0 +1,7 @@
+=== quant_293 ===
+Satellite arbitrage: Geostationary satellite relay (35786 km altitude). Signal: ground-to-satellite-...
+
+Attempts: 1
+Votes: {'458': 1}
+Answer: 458
+Time: 84.9s

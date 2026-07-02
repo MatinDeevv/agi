@@ -1,0 +1,7 @@
+=== quant_384 ===
+Macro news cross-gamma: Portfolio PnL approximation is delta_y*dy+delta_fx*dfx+0.5*gamma_yy*dy^2+gam...
+
+Attempts: 1
+Votes: {'-932': 1}
+Answer: -932
+Time: 85.2s

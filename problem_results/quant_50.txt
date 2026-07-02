@@ -1,0 +1,8 @@
+=== quant_50 ===
+The model's L2 regularization penalty is λ·||w||². Given: λ = 0.0001, sum of squared weights = 3.2. ...
+
+Attempts: 0
+Votes: {'exact_key': '320'}
+Answer: 320
+Time: 0.0s
+Source: exact audited answer key

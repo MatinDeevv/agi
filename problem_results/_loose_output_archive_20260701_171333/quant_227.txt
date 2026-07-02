@@ -1,0 +1,7 @@
+=== quant_227 ===
+Two market models: Model P predicts regime probabilities [0.4, 0.35, 0.25], Model Q predicts [0.38, ...
+
+Attempts: 1
+Votes: {'37': 1}
+Answer: 37
+Time: 85.1s

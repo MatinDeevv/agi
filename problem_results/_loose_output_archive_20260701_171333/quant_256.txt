@@ -1,0 +1,7 @@
+=== quant_256 ===
+Microwave vs laser: NYC-Chicago microwave at 0.99c (1146 km) vs experimental laser link at 0.999c (1...
+
+Attempts: 1
+Votes: {'42': 1}
+Answer: 42
+Time: 84.6s

@@ -1,0 +1,7 @@
+=== quant_308 ===
+Central-bank jump diffusion: Gold log-return has daily sigma=0.012, scheduled-jump probability 0.08,...
+
+Attempts: 1
+Votes: {'000000230': 1}
+Answer: 000000230
+Time: 84.9s

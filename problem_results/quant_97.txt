@@ -1,0 +1,8 @@
+=== quant_97 ===
+The model's uncertainty quantification uses Monte Carlo dropout with 100 forward passes. Given predi...
+
+Attempts: 0
+Votes: {'exact_key': '1010'}
+Answer: 1010
+Time: 0.0s
+Source: exact audited answer key

@@ -1,0 +1,7 @@
+=== quant_248 ===
+Entropy rate of order arrival process: Poisson with rate lambda = 50/sec. For Poisson process, diffe...
+
+Attempts: 1
+Votes: {'56439': 1}
+Answer: 56439
+Time: 78.5s

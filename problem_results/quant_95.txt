@@ -1,0 +1,7 @@
+=== quant_95 ===
+The model's perplexity is exp(cross-entropy). Given cross-entropy = 0.85, compute perplexity × 1000 ...
+
+Attempts: 1
+Votes: {'2340': 1}
+Answer: 2340
+Time: 36.3s

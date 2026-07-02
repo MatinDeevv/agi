@@ -1,0 +1,7 @@
+=== quant_217 ===
+Binary symmetric channel with crossover p = 0.12 transmits trading signals. Channel capacity C = 1 -...
+
+Attempts: 1
+Votes: {'529338': 1}
+Answer: 529338
+Time: 84.7s

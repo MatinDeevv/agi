@@ -1,0 +1,7 @@
+=== quant_402 ===
+Monetary-policy reaction hedge: A reaction function has coefficients on inflation gap, unemployment ...
+
+Attempts: 1
+Votes: {'000': 1}
+Answer: 000
+Time: 84.8s

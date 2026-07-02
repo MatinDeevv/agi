@@ -1,0 +1,7 @@
+=== quant_329 ===
+Keynesian limit order multiplier: Autonomous liquidity injection is 35 million, marginal propensity ...
+
+Attempts: 1
+Votes: {'225': 1}
+Answer: 225
+Time: 84.9s

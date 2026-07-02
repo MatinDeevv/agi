@@ -1,0 +1,7 @@
+=== quant_354 ===
+Quantum PCA: A normalized covariance density matrix has eigenvalues [0.52,0.21,0.14,0.08,0.05]. Comp...
+
+Attempts: 1
+Votes: {'996': 1}
+Answer: 996
+Time: 84.7s

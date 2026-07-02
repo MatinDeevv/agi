@@ -1,0 +1,7 @@
+=== quant_212 ===
+Market impact propagates at fiber speed c/1.5 from trading desk to exchange 75 km away. Price respon...
+
+Attempts: 1
+Votes: {'7500': 1}
+Answer: 7500
+Time: 84.8s

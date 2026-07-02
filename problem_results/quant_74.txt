@@ -1,0 +1,8 @@
+=== quant_74 ===
+The training dataset is 5M samples. Using batch size 1024, how many batches per epoch? Express as in...
+
+Attempts: 0
+Votes: {'exact_key': '4883'}
+Answer: 4883
+Time: 0.0s
+Source: exact audited answer key

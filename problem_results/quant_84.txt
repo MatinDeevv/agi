@@ -1,0 +1,7 @@
+=== quant_84 ===
+The model's SHAP value for feature #22 (Kyle Lambda) on a given prediction is +0.15 (pushes toward U...
+
+Attempts: 1
+Votes: {'5200': 1}
+Answer: 5200
+Time: 113.1s

@@ -1,0 +1,7 @@
+=== quant_372 ===
+Entangled factor drawdown: Two strategies have marginal drawdown probabilities p1=0.08 and p2=0.11 w...
+
+Attempts: 1
+Votes: {'1564': 1}
+Answer: 1564
+Time: 68.3s

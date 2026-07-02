@@ -1,0 +1,7 @@
+=== quant_316 ===
+Open-system alpha decay: Strategy edge decays by Lindblad-like law dE/dt=-gamma*E+source with gamma=...
+
+Attempts: 1
+Votes: {'22': 1}
+Answer: 22
+Time: 84.8s

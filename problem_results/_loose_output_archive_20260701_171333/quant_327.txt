@@ -1,0 +1,7 @@
+=== quant_327 ===
+Sovereign CDS jump hedge: Default intensity lambda=0.018, recovery=0.37, and gold jump beta to defau...
+
+Attempts: 1
+Votes: {'907': 1}
+Answer: 907
+Time: 38.4s

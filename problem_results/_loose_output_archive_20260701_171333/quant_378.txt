@@ -1,0 +1,7 @@
+=== quant_378 ===
+Kinetic wealth model: Strategy capital share evolves by replicator equation dw/dt=w*(alpha-bar_alpha...
+
+Attempts: 1
+Votes: {'19': 1}
+Answer: 19
+Time: 84.9s

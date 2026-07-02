@@ -1,0 +1,7 @@
+=== quant_302 ===
+Quantum filter gate: A midprice signal is measured through two noncommuting observables A=[[1,0],[0,...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 85.3s

@@ -1,0 +1,7 @@
+=== quant_275 ===
+Channel mutual information: Binary input X with p(0) = 0.6, p(1) = 0.4. Channel transitions p(y=0|x=...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 84.8s

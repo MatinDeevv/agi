@@ -1,0 +1,7 @@
+=== quant_13 ===
+Your model predicts UP with probability p = 0.58 for a given sample. The calibration curve (binned p...
+
+Attempts: 1
+Votes: {'400': 1}
+Answer: 400
+Time: 75.4s

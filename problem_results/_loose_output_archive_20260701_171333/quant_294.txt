@@ -1,0 +1,7 @@
+=== quant_294 ===
+Fisher information for Poisson: Trade arrivals ~ Poisson(lambda). I(lambda) = 1/lambda. For estimate...
+
+Attempts: 1
+Votes: {'45000': 1}
+Answer: 45000
+Time: 31.6s

@@ -1,0 +1,7 @@
+=== quant_334 ===
+Latent Dirichlet regime: Four macro narratives have Dirichlet counts alpha=[8.5,3.2,5.1,1.7]. A new ...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 84.8s

@@ -1,0 +1,7 @@
+=== quant_366 ===
+Quantum martingale test: Discounted price amplitudes produce expected next price 101.37 from current...
+
+Attempts: 1
+Votes: {'10000': 1}
+Answer: 10000
+Time: 84.9s

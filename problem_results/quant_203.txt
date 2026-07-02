@@ -1,0 +1,8 @@
+=== quant_203 ===
+A binary trading signal has channel capacity C = 1 - H(p) where p = 0.08 is the bit flip probability...
+
+Attempts: 0
+Votes: {'exact_key': '598'}
+Answer: 598
+Time: 0.0s
+Source: exact audited answer key

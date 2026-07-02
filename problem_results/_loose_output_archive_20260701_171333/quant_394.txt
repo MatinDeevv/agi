@@ -1,0 +1,7 @@
+=== quant_394 ===
+Industrial organization exchange fee: Exchange demand is Q=90000-220000*f contracts/day, marginal co...
+
+Attempts: 1
+Votes: {'274545': 1}
+Answer: 274545
+Time: 84.7s

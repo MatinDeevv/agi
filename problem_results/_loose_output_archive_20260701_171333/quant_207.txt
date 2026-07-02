@@ -1,0 +1,7 @@
+=== quant_207 ===
+Gaussian price change with sigma^2 = 0.04. Rate-distortion R(D) = (1/2)log2(sigma^2/D). For distorti...
+
+Attempts: 1
+Votes: {'66': 1}
+Answer: 66
+Time: 84.7s

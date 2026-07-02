@@ -1,0 +1,7 @@
+=== quant_401 ===
+Quantum liquidity tomography: A two-venue order book density matrix has diagonal probabilities [0.58...
+
+Attempts: 1
+Votes: {'25': 1}
+Answer: 25
+Time: 84.9s

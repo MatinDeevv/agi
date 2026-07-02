@@ -1,0 +1,7 @@
+=== quant_392 ===
+Bayesian model averaging: Three alpha models have posterior probabilities [0.22,0.51,0.27] and expec...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 85.0s

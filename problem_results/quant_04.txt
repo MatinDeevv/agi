@@ -1,0 +1,8 @@
+=== quant_04 ===
+Kyle's Lambda (price impact per unit volume) is computed as λ = Cov(ΔP, V_signed) / Var(V_signed) ov...
+
+Attempts: 0
+Votes: {'exact_key': '798'}
+Answer: 798
+Time: 0.0s
+Source: exact audited answer key

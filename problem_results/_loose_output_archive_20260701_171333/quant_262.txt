@@ -1,0 +1,7 @@
+=== quant_262 ===
+Multi-path arbitrage: Path 1 (2 hops): 500 km + 450 km at c/1.48. Path 2 (direct): 920 km at c/1.46....
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 84.9s

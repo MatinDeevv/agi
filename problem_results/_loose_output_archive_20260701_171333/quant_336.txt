@@ -1,0 +1,7 @@
+=== quant_336 ===
+Merton jump option: A one-day digital crash hedge pays 1 million if log-return below -3 percent. Dif...
+
+Attempts: 1
+Votes: {'36': 1}
+Answer: 36
+Time: 84.4s

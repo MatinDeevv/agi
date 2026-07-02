@@ -1,0 +1,7 @@
+=== quant_281 ===
+Asymmetric channel capacity: p(y=0|x=0) = 0.92, p(y=1|x=1) = 0.88, input distribution p(x=0) = 0.55....
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 84.9s

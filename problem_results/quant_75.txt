@@ -1,0 +1,7 @@
+=== quant_75 ===
+The validation dataset is 1M samples. If validation runs at 50K samples/sec, how long does one valid...
+
+Attempts: 1
+Votes: {'20': 1}
+Answer: 20
+Time: 67.6s

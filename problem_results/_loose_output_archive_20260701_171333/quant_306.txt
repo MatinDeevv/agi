@@ -1,0 +1,7 @@
+=== quant_306 ===
+Dealer inventory Schrodinger bridge: Inventory begins normally distributed with mean 0 and variance ...
+
+Attempts: 1
+Votes: {'1000': 1}
+Answer: 1000
+Time: 84.9s

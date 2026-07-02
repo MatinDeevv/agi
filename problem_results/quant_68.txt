@@ -1,0 +1,8 @@
+=== quant_68 ===
+The model's forward pass uses 3 matrix multiplications: W1(243×256), W2(256×128), W3(128×3). Total F...
+
+Attempts: 0
+Votes: {'exact_key': '65'}
+Answer: 65
+Time: 0.0s
+Source: exact audited answer key

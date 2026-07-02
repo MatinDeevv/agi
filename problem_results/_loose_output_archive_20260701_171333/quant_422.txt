@@ -1,0 +1,7 @@
+=== quant_422 ===
+Macro inventory cycle: Inventory accumulation follows I_next=0.81*I+0.34*demand_shock-0.22*rate_shoc...
+
+Attempts: 1
+Votes: {'825': 1}
+Answer: 825
+Time: 63.3s

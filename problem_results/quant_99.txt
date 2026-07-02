@@ -1,0 +1,7 @@
+=== quant_99 ===
+The model's maximum calibration error (MCE) is the worst bin error. Given bin errors: [0.02, 0.04, 0...
+
+Attempts: 1
+Votes: {'6': 1}
+Answer: 6
+Time: 63.9s

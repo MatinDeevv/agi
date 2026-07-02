@@ -1,0 +1,8 @@
+=== quant_12 ===
+The Bid-Ask Bounce feature measures mean-reversion: B = Corr(ΔP_t, -ΔP_{t-1}) over a 32-tick window....
+
+Attempts: 0
+Votes: {'exact_key': '-255'}
+Answer: -255
+Time: 0.0s
+Source: exact audited answer key

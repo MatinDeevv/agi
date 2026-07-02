@@ -1,0 +1,7 @@
+=== quant_382 ===
+Limit-order option value: Posting a bid earns spread 0.9 ticks if filled, loses adverse selection A=...
+
+Attempts: 1
+Votes: {'43': 1}
+Answer: 43
+Time: 84.7s

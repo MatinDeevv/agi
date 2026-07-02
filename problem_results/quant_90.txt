@@ -1,0 +1,7 @@
+=== quant_90 ===
+The model's Matthews Correlation Coefficient (MCC) for 3-class problem is 0.28. Express × 1000 as in...
+
+Attempts: 1
+Votes: {'280': 1}
+Answer: 280
+Time: 31.4s

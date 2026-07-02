@@ -1,0 +1,7 @@
+=== quant_86 ===
+The model's calibration error (ECE) is computed by binning predictions into 10 bins and measuring |a...
+
+Attempts: 1
+Votes: {'350': 1}
+Answer: 350
+Time: 55.2s

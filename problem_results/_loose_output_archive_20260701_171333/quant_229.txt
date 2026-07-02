@@ -1,0 +1,7 @@
+=== quant_229 ===
+AWGN channel: signal power S = 10 mW, noise power N = 0.5 mW, bandwidth B = 50 kHz. Channel capacity...
+
+Attempts: 1
+Votes: {'219615': 1}
+Answer: 219615
+Time: 75.0s

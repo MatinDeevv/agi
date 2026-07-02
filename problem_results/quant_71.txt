@@ -1,0 +1,7 @@
+=== quant_71 ===
+The model's input dimension is 243. If you add 10 new features (each summarized to 9 scales), how ma...
+
+Attempts: 1
+Votes: {'90': 1}
+Answer: 90
+Time: 83.2s

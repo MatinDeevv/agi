@@ -1,0 +1,7 @@
+=== quant_303 ===
+Path-integral slippage: Execution cost density is L(v,x)=0.5*eta*v^2+0.5*kappa*x^2 with eta=0.018 an...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 85.1s

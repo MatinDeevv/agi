@@ -1,0 +1,7 @@
+=== quant_397 ===
+High-frequency thermodynamic limit: A strategy makes n=54000 micro bets with mean 0.000012 and varia...
+
+Attempts: 1
+Votes: {'-6': 1}
+Answer: -6
+Time: 84.8s

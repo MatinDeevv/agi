@@ -1,0 +1,20 @@
+### PROBLEM_ID: arch_001
+You are designing an HFT prediction system from scratch for XAUUSD. Given: typical XAUUSD tick rate = 8.5 ticks/sec, prediction horizon should capture meaningful price moves (>1 spread = 0.03), but not be so long that signal decays. Historical analysis shows autocorrelation drops below 0.05 at lag = 256 ticks.
+
+Step 1: Calculate typical time span of 256 ticks at 8.5 ticks/sec (seconds)
+Step 2: This is your prediction horizon in ticks. Round to nearest power of 2 for computational efficiency.
+Step 3: Express as integer.
+
+FINAL ANSWER: [integer] (prediction horizon in ticks)
+### END
+
+### PROBLEM_ID: arch_002  
+Given prediction horizon from arch_001 = 256 ticks, design the lookback window. Requirements: must capture sufficient market context (≥2× prediction horizon per Nyquist-Shannon), but not so long that old data is irrelevant. Information-theoretic analysis suggests optimal ratio window:horizon = 2:1 for non-stationary time series.
+
+Step 1: Multiply arch_001 answer by 2
+Step 2: Round to nearest power of 2
+Step 3: This is your window size in ticks.
+
+FINAL ANSWER: [integer] (window size)
+### END
+

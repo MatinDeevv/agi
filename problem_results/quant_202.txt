@@ -1,0 +1,8 @@
+=== quant_202 ===
+HFT firm transmits signals from London to Frankfurt (650 km). Microwave link operates at 0.98c while...
+
+Attempts: 0
+Votes: {'exact_key': '1398'}
+Answer: 1398
+Time: 0.0s
+Source: exact audited answer key

@@ -1,0 +1,8 @@
+=== quant_10 ===
+The model's second-pass normalization (z-score on 243-dim vectors) uses mean/std computed from the f...
+
+Attempts: 0
+Votes: {'exact_key': '1835'}
+Answer: 1835
+Time: 0.0s
+Source: exact audited answer key

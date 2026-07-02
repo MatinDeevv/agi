@@ -1,0 +1,7 @@
+=== quant_441 ===
+Quantum signal decoherence: A signal's Sharpe contribution is 1.45 before latency. Coherence decays ...
+
+Attempts: 1
+Votes: {'899': 1}
+Answer: 899
+Time: 84.7s

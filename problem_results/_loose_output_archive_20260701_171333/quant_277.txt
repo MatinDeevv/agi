@@ -1,0 +1,7 @@
+=== quant_277 ===
+Cross-continental latency: Tokyo-London (9560 km) via three cable segments: 3200 km at c/1.46, 3180 ...
+
+Attempts: 1
+Votes: {'10': 1}
+Answer: 10
+Time: 84.8s

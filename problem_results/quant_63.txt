@@ -1,0 +1,8 @@
+=== quant_63 ===
+The t-statistic for the slope coefficient in linear regression is t = β / SE(β) where SE(β) = σ / sq...
+
+Attempts: 0
+Votes: {'exact_key': '1516'}
+Answer: 1516
+Time: 0.0s
+Source: exact audited answer key

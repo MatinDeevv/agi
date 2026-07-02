@@ -1,0 +1,7 @@
+=== quant_321 ===
+HJM drift audit: Forward-rate volatility is sigma(t,T)=0.012*exp(-0.35*(T-t)). Under HJM, drift at m...
+
+Attempts: 1
+Votes: {'75': 1}
+Answer: 75
+Time: 84.9s

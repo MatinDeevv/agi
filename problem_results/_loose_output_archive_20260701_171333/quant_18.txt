@@ -1,0 +1,7 @@
+=== quant_18 ===
+Your model's cross-entropy loss is class-weighted: w_UP = 1.2, w_NEUTRAL = 0.8, w_DOWN = 1.2 (penali...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 85.3s

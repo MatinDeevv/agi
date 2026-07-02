@@ -1,0 +1,7 @@
+=== quant_442 ===
+Microstructure invariance: Bet size under market microstructure invariance scales with (volume*volat...
+
+Attempts: 1
+Votes: {'66216785': 1}
+Answer: 66216785
+Time: 84.7s

@@ -1,0 +1,7 @@
+=== quant_78 ===
+The model's gradient norm before clipping is 18.5. After clipping to max_norm = 5.0, what is the sca...
+
+Attempts: 1
+Votes: {'270': 1}
+Answer: 270
+Time: 176.0s

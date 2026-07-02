@@ -1,0 +1,7 @@
+=== quant_304 ===
+Rough-volatility lab: A rough Bergomi variance process has H=0.11, eta=1.9, xi0=0.032, and log-money...
+
+Attempts: 1
+Votes: {'12': 1}
+Answer: 12
+Time: 85.2s

@@ -1,0 +1,7 @@
+=== quant_416 ===
+Cross-border macro capital flow: A rate differential shock of +85 bps, risk premium shock -40 bps, a...
+
+Attempts: 1
+Votes: {'70': 1}
+Answer: 70
+Time: 39.2s

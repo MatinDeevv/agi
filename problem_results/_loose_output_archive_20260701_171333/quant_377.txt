@@ -1,0 +1,7 @@
+=== quant_377 ===
+Market-design batch auction: Continuous trading adverse selection cost is 1.8 bps per trade. Frequen...
+
+Attempts: 1
+Votes: {'182539': 1}
+Answer: 182539
+Time: 84.8s

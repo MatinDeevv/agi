@@ -1,0 +1,8 @@
+=== quant_82 ===
+The model's inference uses INT8 quantization for weights (FP32 → INT8). Compression ratio = 4×. For ...
+
+Attempts: 0
+Votes: {'exact_key': '284'}
+Answer: 284
+Time: 0.0s
+Source: exact audited answer key

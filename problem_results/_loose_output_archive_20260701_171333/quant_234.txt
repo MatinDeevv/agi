@@ -1,0 +1,7 @@
+=== quant_234 ===
+Fisher information for drift parameter mu in N(mu, sigma^2) with sigma = 0.2: I(mu) = n/sigma^2. For...
+
+Attempts: 1
+Votes: {'50': 1}
+Answer: 50
+Time: 72.2s

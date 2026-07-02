@@ -1,0 +1,8 @@
+=== quant_09 ===
+The Amihud illiquidity measure is defined as |ΔP| / DollarVolume. For XAUUSD with typical spread = 0...
+
+Attempts: 0
+Votes: {'exact_key': '21206'}
+Answer: 21206
+Time: 0.0s
+Source: exact audited answer key

@@ -1,0 +1,7 @@
+=== quant_218 ===
+Spacelike separation test: Exchange A at (t=0, x=0), Exchange B at (t=2ms, x=800km). Spacetime inter...
+
+Attempts: 2
+Votes: {'280': 1}
+Answer: 280
+Time: 125.4s

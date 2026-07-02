@@ -1,0 +1,7 @@
+=== quant_448 ===
+Macro reserve currency premium: Dollar safe-asset demand shock lowers Treasury yield by 23 bps, rais...
+
+Attempts: 1
+Votes: {'-82': 1}
+Answer: -82
+Time: 84.7s

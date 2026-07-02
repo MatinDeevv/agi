@@ -1,0 +1,7 @@
+=== quant_398 ===
+Macro liquidity preference: Money demand is M/P=Y*(i+phi)^-eta with Y=22.4 trillion, i=0.047, phi=0....
+
+Attempts: 1
+Votes: {'064': 1}
+Answer: 064
+Time: 84.9s

@@ -1,0 +1,7 @@
+=== quant_396 ===
+Quantum Bayesian risk parity: Asset risk contributions before measurement are [0.31,0.27,0.22,0.20]....
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 84.9s

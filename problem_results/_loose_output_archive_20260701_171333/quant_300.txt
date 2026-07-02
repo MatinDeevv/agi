@@ -1,0 +1,7 @@
+=== quant_300 ===
+Relativistic energy-information: Information packet energy E = m*c^2. For m = 1 nanogram equivalent,...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 42.2s

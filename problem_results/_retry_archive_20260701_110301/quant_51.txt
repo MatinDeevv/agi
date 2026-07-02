@@ -1,0 +1,7 @@
+=== quant_51 ===
+The model's dropout rate during training is 0.15. What fraction of neurons remain active in expectat...
+
+Attempts: 1
+Votes: {'85': 1}
+Answer: 85
+Time: 40.1s

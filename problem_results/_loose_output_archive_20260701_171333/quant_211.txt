@@ -1,0 +1,7 @@
+=== quant_211 ===
+Two trading models: P (historical) with distribution [0.3, 0.25, 0.2, 0.15, 0.1] and Q (current) wit...
+
+Attempts: 1
+Votes: {'0': 1}
+Answer: 0
+Time: 85.1s

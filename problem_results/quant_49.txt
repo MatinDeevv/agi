@@ -1,0 +1,8 @@
+=== quant_49 ===
+The learning rate warmup increases lr linearly from 0 to lr_max over 1000 steps. At step 250, what f...
+
+Attempts: 0
+Votes: {'exact_key': '2500'}
+Answer: 2500
+Time: 0.0s
+Source: exact audited answer key

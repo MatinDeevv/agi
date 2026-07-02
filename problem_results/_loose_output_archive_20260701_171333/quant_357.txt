@@ -1,0 +1,7 @@
+=== quant_357 ===
+Rare-metal collateral haircut: Collateral value is 32 million, daily vol is 1.9 percent, liquidation...
+
+Attempts: 1
+Votes: {'16': 1}
+Answer: 16
+Time: 51.8s

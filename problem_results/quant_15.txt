@@ -1,0 +1,8 @@
+=== quant_15 ===
+The volatility regime indicator is defined as RV_ratio = RV16 / RV256 (short-term vol / long-term vo...
+
+Attempts: 0
+Votes: {'exact_key': '-267'}
+Answer: -267
+Time: 0.0s
+Source: exact audited answer key

@@ -1,0 +1,7 @@
+=== quant_297 ===
+Entropy-based anomaly: Normal order flow entropy H_normal = 2.35 bits. Anomalous period H_anomaly = ...
+
+Attempts: 1
+Votes: {'5300': 1}
+Answer: 5300
+Time: 36.5s

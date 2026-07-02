@@ -1,0 +1,7 @@
+=== quant_272 ===
+Entropy coding efficiency: Actual code length L_avg = 2.45 bits/symbol, optimal entropy H = 2.38 bit...
+
+Attempts: 1
+Votes: {'70': 1}
+Answer: 70
+Time: 60.2s

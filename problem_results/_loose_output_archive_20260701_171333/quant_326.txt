@@ -1,0 +1,7 @@
+=== quant_326 ===
+SDF calibration: A stochastic discount factor m=a-b*R has E[R]=0.008, Var(R)=0.0009, risk-free gross...
+
+Attempts: 1
+Votes: {'000': 1}
+Answer: 000
+Time: 84.9s

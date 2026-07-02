@@ -1,0 +1,7 @@
+=== quant_270 ===
+Fisher information matrix: Bivariate normal with params (mu, sigma). For sigma estimation with known...
+
+Attempts: 1
+Votes: {'3200': 1}
+Answer: 3200
+Time: 39.0s

@@ -1,0 +1,7 @@
+=== quant_76 ===
+The model's training speed is 2M samples/sec. To train on 5M samples for 100 epochs, how long does t...
+
+Attempts: 1
+Votes: {'4': 1}
+Answer: 4
+Time: 54.2s

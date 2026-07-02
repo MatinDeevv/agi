@@ -1,0 +1,7 @@
+=== quant_230 ===
+Cross-entropy between true distribution P = [0.3, 0.3, 0.2, 0.2] and model Q = [0.25, 0.35, 0.22, 0....
+
+Attempts: 1
+Votes: {'4': 1}
+Answer: 4
+Time: 84.9s

@@ -1,0 +1,7 @@
+=== quant_58 ===
+The curriculum learning schedule starts training on easy samples (high confidence labels) first. If ...
+
+Attempts: 1
+Votes: {'804': 1}
+Answer: 804
+Time: 98.5s

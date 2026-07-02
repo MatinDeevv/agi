@@ -1,0 +1,7 @@
+=== quant_433 ===
+Macro nowcast shrinkage: GDP nowcast from hard data is 1.7 percent, text model nowcast is 2.8 percen...
+
+Attempts: 1
+Votes: {'1': 1}
+Answer: 1
+Time: 84.8s

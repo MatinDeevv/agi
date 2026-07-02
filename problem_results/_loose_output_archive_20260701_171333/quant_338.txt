@@ -1,0 +1,7 @@
+=== quant_338 ===
+Quantum covariance shrinkage: Sample covariance eigenvalues are [4.8,1.9,0.72,0.31]. A quantum entro...
+
+Attempts: 1
+Votes: {'19': 1}
+Answer: 19
+Time: 84.7s

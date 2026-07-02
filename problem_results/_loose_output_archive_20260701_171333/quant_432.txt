@@ -1,0 +1,7 @@
+=== quant_432 ===
+Quantum Fisher information: A phase-encoded trading signal with pure state derivative norm squared 0...
+
+Attempts: 1
+Votes: {'2600': 1}
+Answer: 2600
+Time: 42.3s

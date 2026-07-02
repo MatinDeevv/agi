@@ -1,0 +1,7 @@
+=== quant_369 ===
+Quantum Zeno stop-loss: Repeated risk checks every dt reduce transition probability to ruin by p_N=s...
+
+Attempts: 1
+Votes: {'2250': 1}
+Answer: 2250
+Time: 84.7s

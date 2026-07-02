@@ -1,0 +1,7 @@
+=== quant_233 ===
+Causal structure test: Exchange A timestamp t_A = 1000.00 ms, Exchange B timestamp t_B = 1002.50 ms,...
+
+Attempts: 1
+Votes: {'-500': 1}
+Answer: -500
+Time: 53.2s

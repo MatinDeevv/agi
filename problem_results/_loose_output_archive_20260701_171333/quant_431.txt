@@ -1,0 +1,7 @@
+=== quant_431 ===
+Auction winner curse: Common value estimate has prior variance 25 and bidder signal variance 16. Win...
+
+Attempts: 1
+Votes: {'1000': 1}
+Answer: 1000
+Time: 84.8s

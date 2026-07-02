@@ -1,0 +1,399 @@
+### PROBLEM_ID: quant_01
+You have a 3-layer MLP (243->256->128->3) predicting XAUUSD direction with 52% directional accuracy. The model uses 27 microstructure features across 9 time scales. Given that the Kelly criterion suggests optimal bet sizing proportional to edge/variance, and your current Kelly fraction is 0.05, calculate: What is the maximum tolerable increase in prediction variance (measured as std of predicted probabilities) before the Kelly fraction drops below 0.01 (minimum viable edge)? Assume current edge = 0.02 per trade, current Sharpe = 1.2, and prediction variance σ²_pred = 0.08. Express answer as percentage increase (integer).
+### END
+
+### PROBLEM_ID: quant_02
+A tick-level XAUUSD dataset has 539M rows. You window it with 512-tick windows, stride 64, and predict 256 ticks ahead. Each sample has a temporal "footprint" from tick T to T+768. Two samples overlap if their footprints intersect. Using López de Prado's sample uniqueness weighting, what is the average uniqueness coefficient U for a sample at position 50M (midpoint of dataset) if the dataset is uniformly sampled? Formula: U = Σ(1/concurrent_samples) where concurrent = count of overlapping samples. Express as decimal × 10000, round to integer.
+### END
+
+### PROBLEM_ID: quant_03
+The Order Flow Imbalance (OFI) feature is defined as OFI_t = (AskVol_t - BidVol_t) / (AskVol_t + BidVol_t + ε). In a regime where market makers are aggressively widening spreads during volatility spikes, the correlation between |OFI| and realized volatility (64-tick window) becomes spurious. If current corr(|OFI|, RV64) = 0.73, and you want to orthogonalize OFI against RV64 to isolate pure order-flow signal, what is the variance reduction factor for the orthogonalized OFI'? Use Var(OFI') = Var(OFI)(1 - ρ²). Assume Var(OFI) = 0.042. Express Var(OFI') × 100000 as integer.
+### END
+
+### PROBLEM_ID: quant_04
+Kyle's Lambda (price impact per unit volume) is computed as λ = Cov(ΔP, V_signed) / Var(V_signed) over a 64-tick rolling window. In high-frequency data, this estimator is biased due to discrete tick sizes (min price move = 0.01). The bias-corrected estimator is λ* = λ - (tick_size / (2·std(V))). Given: measured λ = 0.000832, std(V_signed) = 147.3, tick_size = 0.01. Compute the bias-corrected λ* × 1000000 as integer.
+### END
+
+### PROBLEM_ID: quant_05
+Your model's validation split uses an "embargo period" of 3200 ticks between train and validation to prevent leakage from overlapping windows. However, autocorrelation in XAUUSD mid-price persists beyond 3200 ticks during low-volatility regimes. You measure ACF(lag=3200) = 0.08 (still significant). To reduce this to ACF < 0.02 (negligible), assuming exponential decay ACF(k) = ρ^k, what should the new embargo period be? Express as integer tick count.
+### END
+
+### PROBLEM_ID: quant_06
+The model uses 9 summary scales per feature: [mean_all, std_all, mean_64, std_64, mean_16, std_16, last_value, slope, short_long_ratio]. The slope is computed as linear regression over the 512-tick window. If the raw feature values are autocorrelated with AR(1) coefficient φ = 0.85, the variance of the slope estimator increases by factor (1+φ)/(1-φ). Given sample slope variance (uncorrected) = 0.0031, compute the Newey-West corrected variance × 100000 as integer.
+### END
+
+### PROBLEM_ID: quant_07
+Walk-forward validation uses 10 anchored folds. Each fold trains on all data up to time T, validates on [T+embargo, T+embargo+val_size]. The deflated Sharpe ratio adjusts for multiple testing: SR_deflated = SR / sqrt(1 + (N_trials - 1)·E[ρ]) where ρ is average cross-fold correlation. Given: raw Sharpe = 1.82 across 10 folds, average pairwise correlation between fold returns ρ_avg = 0.34. Compute SR_deflated × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_08
+The triple-barrier labeling method uses: upper barrier = +2·spread, lower barrier = -2·spread, time barrier = 256 ticks. In a Monte Carlo simulation of 1M labels under random walk with drift μ = 0.0001/tick and σ = 0.008/tick, what fraction of samples hit the time barrier (NEUTRAL label) before either price barrier? Assume barriers are checked every tick. Express as percentage × 100 (integer).
+### END
+
+### PROBLEM_ID: quant_09
+The Amihud illiquidity measure is defined as |ΔP| / DollarVolume. For XAUUSD with typical spread = 0.03, average tick size |ΔP| ≈ 0.015, and average dollar volume per tick = $180K, the raw Amihud = 8.33e-08. To make this feature's distribution more Gaussian for the MLP, you apply a rank-transform (percentile mapping). After rank-transform, the feature has uniform distribution U[0,1]. What is the entropy increase (in bits) from the original log-normal Amihud distribution (with μ_log = -16.3, σ_log = 1.2) to the uniform distribution? Use H(X) = ∫ p(x)log(p(x))dx. Express ΔH × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_10
+The model's second-pass normalization (z-score on 243-dim vectors) uses mean/std computed from the first 200K training samples. If these samples are drawn from a non-stationary regime (2023-Q1, low volatility), and inference is run on a different regime (2024-Q2, high volatility) where feature variances are 2.3x higher, the z-scores will be systematically biased. Given original std = 1.0 (by construction), new regime std = 2.3, what is the expected absolute z-score of a typical new sample if we incorrectly use old normalization? Assume features are Gaussian. Express E[|Z|] × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_11
+cuBLAS matrix multiplication achieves 2M samples/sec on RTX 3050 4GB for a 243×256 weight matrix. The theoretical FLOP count for one forward pass (243→256→128→3) is: 243·256 + 256·128 + 128·3 = 95,616 FLOPs per sample. At 2M samples/sec, that's 191.2 GFLOPs/sec. The RTX 3050's theoretical peak FP32 performance is 9.1 TFLOPs/sec. What is the compute utilization percentage (actual / peak)? Express as integer percentage.
+### END
+
+### PROBLEM_ID: quant_12
+The Bid-Ask Bounce feature measures mean-reversion: B = Corr(ΔP_t, -ΔP_{t-1}) over a 32-tick window. In a pure random walk, E[B] = -0.5 due to spread bounce. Your measured B = -0.38. This suggests partial mean-reversion is offset by momentum. To decompose B into a pure bounce component B_spread and a momentum component B_momentum, use the Hasbrouck (1991) decomposition: B = B_spread + B_momentum where B_spread = -spread/(2·σ_P). Given spread = 0.03, σ_P (32-tick) = 0.12. Compute B_momentum × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_13
+Your model predicts UP with probability p = 0.58 for a given sample. The calibration curve (binned predicted prob vs actual outcome) shows that when p_pred ∈ [0.55, 0.60], the actual win rate is 0.54 (model is overconfident). To optimally bet via Kelly, you should use the calibrated probability. Given: current bet size = 0.05 · 2(p-0.5) = 0.008 (0.8% of capital). After calibration (p_calib = 0.54), what is the new Kelly bet size? Express as percentage of capital × 1000, round to integer.
+### END
+
+### PROBLEM_ID: quant_14
+The Lee-Ready signed-trade classifier uses: if trade_price > mid, sign = +1; if trade_price < mid, sign = -1; if trade_price = mid, use previous sign. Your Lee-Ready sum (32-tick) = +18, indicating net buying pressure. However, in XAUUSD dealer quotes, ~30% of trades occur exactly at mid due to spread internalization. This introduces classification noise. If true signed volume sum = +24, and 30% of trades are misclassified due to mid-trades, what is the expected observed sum? Use E[observed] = true_sum · (1 - 2·error_rate). Express as integer.
+### END
+
+### PROBLEM_ID: quant_15
+The volatility regime indicator is defined as RV_ratio = RV16 / RV256 (short-term vol / long-term vol). When RV_ratio > 1.5, the market is in a volatility breakout regime. Your strategy applies a multiplier α = 0.5 to bet sizes during breakout regimes (reduce risk). If the fraction of time spent in breakout regimes is f = 0.12, and your Sharpe ratio during normal regimes is SR_normal = 1.4, what is the breakout regime Sharpe needed to maintain overall Sharpe = 1.2? Use weighted formula: SR_overall = f·SR_breakout + (1-f)·SR_normal. Express SR_breakout × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_16
+The spread compression signal is z_spread = (spread - mean_spread_64) / std_spread_64. When z_spread < -1.5, the spread is abnormally tight, indicating high liquidity. In your dataset, spread follows a log-normal distribution: ln(spread) ~ N(μ=-3.5, σ=0.4). What fraction of ticks have z_spread < -1.5? Use normal approximation after log-transform. Express as percentage × 100 (integer).
+### END
+
+### PROBLEM_ID: quant_17
+The volume clock deviation measures tick arrival rate vs exponential moving average. Given EMA_λ with λ = 0.95 (slow decay), and a sudden spike where tick rate jumps from 100 ticks/sec to 300 ticks/sec for 5 seconds, what is the peak deviation (rate - EMA) / EMA? Assume EMA starts at steady state 100. Express as percentage × 100 (integer).
+### END
+
+### PROBLEM_ID: quant_18
+Your model's cross-entropy loss is class-weighted: w_UP = 1.2, w_NEUTRAL = 0.8, w_DOWN = 1.2 (penalize neutral less). Given class distribution: 38% UP, 28% NEUTRAL, 34% DOWN. If the model always predicts the majority class (UP), what is its weighted cross-entropy loss per sample? Use L = -Σ w_c · p_c · log(p_pred_c) where p_pred(UP)=1. Express L × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_19
+Cosine learning rate annealing with warm restarts: lr(t) = lr_min + 0.5(lr_max - lr_min)(1 + cos(π·t_epoch/T_i)) where T_i doubles each cycle. Given lr_max = 0.0003, lr_min = 0.00001, initial T_0 = 5000 steps. At step 18000 (into 3rd restart cycle), what is the current learning rate? Express lr × 10000000 as integer.
+### END
+
+### PROBLEM_ID: quant_20
+The model's output layer uses softmax: p_c = exp(z_c) / Σ exp(z_k). For numerical stability, subtract max(z) before exponentiating. If raw logits are z = [3.2, -1.1, 2.8], what is the probability of class 0 (UP) after stable softmax? Express p(UP) × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_21
+Purged cross-validation removes samples from the validation set that overlap (in time) with any training sample. Given: train set = ticks [0, 5M], embargo = 3200 ticks, validation set = ticks [5.0032M, 6M]. A validation sample at tick 5.01M uses a 512-tick window starting at tick 5.0095M. Does this sample overlap with the last training sample (ending at tick 5M + 512)? If yes, it should be purged. Answer: 1 if purged, 0 if kept.
+### END
+
+### PROBLEM_ID: quant_22
+The Welford online normalization algorithm updates mean and variance incrementally. After processing 100K ticks, the normalizer is frozen. Given: frozen mean = 2.45, frozen std = 0.83. A new tick arrives with raw feature value x = 4.12. What is the normalized value (x - mean) / std? Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_23
+The model uses He initialization for weights: w ~ N(0, 2/n_in). For the first layer (243 → 256), n_in = 243. What is the standard deviation of the initial weight distribution? Express × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_24
+Adam optimizer maintains moving averages of gradients (m) and squared gradients (v) with β1 = 0.9, β2 = 0.999. After 1000 steps, the bias-corrected first moment is m̂ = m / (1 - β1^t). What is the bias correction factor (1 - β1^1000)^(-1)? Express × 100 as integer.
+### END
+
+### PROBLEM_ID: quant_25
+Your backtest shows: win rate = 58%, average win = $2.10, average loss = $1.85. What is the profit factor (gross profit / gross loss)? Assume 10000 trades with win rate exactly 0.58. Express PF × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_26
+The Roll spread estimator (from bid-ask bounce) is: spread_Roll = 2·sqrt(-Cov(ΔP_t, ΔP_{t-1})). Given Cov(ΔP_t, ΔP_{t-1}) = -0.00045 (negative due to bounce). Compute spread_Roll × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_27
+The microprice is defined as: P_micro = (BidVol·Ask + AskVol·Bid) / (BidVol + AskVol). If Bid = 2045.23, Ask = 2045.26, BidVol = 1200, AskVol = 800, what is the microprice? Express × 100 as integer (e.g., 2045.245 → 204524).
+### END
+
+### PROBLEM_ID: quant_28
+The trade imbalance ratio over 32 ticks is: TIR = (buy_volume - sell_volume) / (buy_volume + sell_volume). Given: total buy volume = 24500, total sell volume = 19800. Compute TIR × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_29
+The autocorrelation lag-1 indicator over 32 ticks is: ρ1 = Cov(x_t, x_{t-1}) / Var(x). If ρ1 = -0.23 (mean-reversion), and you want to trade counter-trend with position size proportional to |ρ1|, what is the position multiplier? Express |ρ1| × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_30
+The model's confidence gate rejects predictions where max(p_c) < threshold. If threshold = 0.50 (only trade when most confident class > 50%), and the model's predicted probabilities are p = [0.48, 0.29, 0.23], does this pass the gate? Answer: 1 if pass (max >= 0.50), 0 if reject.
+### END
+
+### PROBLEM_ID: quant_31
+Your training uses label smoothing: y_smooth = (1-ε)·y_true + ε/K where K=3 classes, ε=0.1. If true label is UP (one-hot = [1, 0, 0]), what is the smoothed label for class NEUTRAL? Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_32
+The dataset has 539M ticks spanning 2 years. Average ticks per second = 539M / (2·365·24·3600). Compute ticks/second as integer.
+### END
+
+### PROBLEM_ID: quant_33
+GPU memory required for one batch: batch_size × feature_dim × sizeof(float). Given batch_size = 1024, feature_dim = 243, sizeof(float) = 4 bytes. Compute total memory in MB. Express as integer.
+### END
+
+### PROBLEM_ID: quant_34
+The model's inference latency is 15 microseconds per sample on GPU. At this speed, what is the maximum throughput (samples per second)? Express as integer.
+### END
+
+### PROBLEM_ID: quant_35
+The model file format is binary: magic (4 bytes) + version (4 bytes) + weights (97K parameters × 4 bytes) + metadata (1KB). Compute total file size in KB. Express as integer.
+### END
+
+### PROBLEM_ID: quant_36
+The parquet reader uses 8 threads to decompress chunks. If one chunk takes 125ms on a single thread, what is the expected time to process 8 chunks in parallel (assuming perfect parallelism)? Express in milliseconds as integer.
+### END
+
+### PROBLEM_ID: quant_37
+The windowing stride is 64 ticks. If you have 539M ticks and create windows of size 512, how many windows do you generate? Express in millions, rounded to integer.
+### END
+
+### PROBLEM_ID: quant_38
+The validation set uses 1M samples. If each sample takes 0.5 microseconds to run inference, what is the total validation time? Express in seconds, rounded to integer.
+### END
+
+### PROBLEM_ID: quant_39
+The model's output is a probability distribution [p_UP, p_NEUTRAL, p_DOWN]. If p_UP = 0.52 and p_DOWN = 0.23, what is p_NEUTRAL? Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_40
+The expected edge per trade is: E[profit] = p_win · avg_win - p_loss · avg_loss. Given: p_win = 0.56, avg_win = 2.0, p_loss = 0.44, avg_loss = 1.8. Compute E[profit] × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_41
+The Sharpe ratio is SR = E[R] / σ[R] where R is returns. If annualized return = 18% and annualized volatility = 12%, what is the Sharpe ratio? Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_42
+The Kelly fraction is f* = (p·b - q) / b where p = win rate, q = loss rate, b = win/loss ratio. Given: p = 0.57, b = 1.15. Compute f* × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_43
+The model's precision for UP class is: prec = TP / (TP + FP). Given: TP = 5800, FP = 2300. Compute precision × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_44
+The model's recall for DOWN class is: recall = TP / (TP + FN). Given: TP = 5400, FN = 1900. Compute recall × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_45
+The F1 score is F1 = 2·prec·recall / (prec + recall). Given: precision = 0.68, recall = 0.72. Compute F1 × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_46
+The confusion matrix diagonal sum (correct predictions) is 52000 out of 100000 total. What is the overall accuracy? Express as percentage × 100 (integer).
+### END
+
+### PROBLEM_ID: quant_47
+The model's training loss converges to 0.85 (cross-entropy). The theoretical minimum loss for a perfect classifier on this 3-class problem is 0. What is the loss reduction percentage from random baseline (log(3) = 1.099) to current? Express as integer percentage.
+### END
+
+### PROBLEM_ID: quant_48
+The gradient clipping threshold is 5.0. If a gradient has norm ||g|| = 12.3, what is the clipped gradient norm? Express × 100 as integer.
+### END
+
+### PROBLEM_ID: quant_49
+The learning rate warmup increases lr linearly from 0 to lr_max over 1000 steps. At step 250, what fraction of lr_max has been reached? Express as percentage × 100 (integer).
+### END
+
+### PROBLEM_ID: quant_50
+The model's L2 regularization penalty is λ·||w||². Given: λ = 0.0001, sum of squared weights = 3.2. What is the regularization loss term? Express × 1000000 as integer.
+### END
+
+### PROBLEM_ID: quant_51
+The model's dropout rate during training is 0.15. What fraction of neurons remain active in expectation? Express as percentage × 100 (integer).
+### END
+
+### PROBLEM_ID: quant_52
+The batch normalization layer has learned parameters γ = 1.2, β = -0.3. Given normalized activation ẑ = 0.5, what is the output y = γ·ẑ + β? Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_53
+The ReLU activation function is f(x) = max(0, x). Given input x = -1.5, what is the output? Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_54
+The sigmoid activation is σ(x) = 1 / (1 + exp(-x)). Given x = 2.0, compute σ(x) × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_55
+The tanh activation is tanh(x) = (exp(x) - exp(-x)) / (exp(x) + exp(-x)). Given x = 1.5, compute tanh(x) × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_56
+The model's weight decay is equivalent to L2 regularization with coefficient λ. If weight decay = 0.01 and learning rate = 0.0003, what is the effective L2 coefficient? Express λ_eff × 100000 as integer.
+### END
+
+### PROBLEM_ID: quant_57
+The exponential moving average (EMA) model averaging uses α = 0.999. After updating θ_ema ← α·θ_ema + (1-α)·θ_current for 5000 steps, what is the effective weight of the initial θ_ema_0 in the current average? Express as percentage × 10000 (integer).
+### END
+
+### PROBLEM_ID: quant_58
+The curriculum learning schedule starts training on easy samples (high confidence labels) first. If threshold starts at 0.90 (only labels with distance > 0.9·spread) and decreases linearly to 0.50 over 50K steps, what is the threshold at step 12000? Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_59
+The multi-scale summarizer computes a slope feature via linear regression. For a 512-point window, the regression has n = 512 data points. What is the degrees of freedom for the t-statistic of the slope coefficient? Express as integer.
+### END
+
+### PROBLEM_ID: quant_60
+The short/long ratio feature is: ratio = mean_16 / mean_all, clamped to [-3, 3]. If mean_16 = 2.8 and mean_all = 0.9, what is the raw ratio before clamping? Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_61
+The linear regression slope over a window [x_1, ..., x_n] is: β = Σ(x_i - x̄)(i - ī) / Σ(i - ī)². For n=512, compute Σ(i - ī)² where ī = 256.5. Express as integer.
+### END
+
+### PROBLEM_ID: quant_62
+The model's second-pass normalization uses z = (x - μ) / σ where μ and σ are computed from 200K samples. If the sample mean estimator has standard error SE = σ/sqrt(n), what is SE for n = 200K and σ = 1.0? Express SE × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_63
+The t-statistic for the slope coefficient in linear regression is t = β / SE(β) where SE(β) = σ / sqrt(Σ(x_i - x̄)²). If β = 0.035, σ = 0.8, Σ(x_i - x̄)² = 1200, compute t × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_64
+The model's validation frequency is every 5000 steps. Training runs for 999999999 steps but early-stops at validation step 485 (loss has not improved for 50 validations). At what training step did early stopping occur? Express as integer.
+### END
+
+### PROBLEM_ID: quant_65
+The checkpointing saves model every 50K steps. Training runs for 3.2M steps. How many checkpoints are saved (including final)? Express as integer.
+### END
+
+### PROBLEM_ID: quant_66
+The model's inference on a validation set of 1M samples takes 18 seconds. What is the throughput in samples per second? Express as integer.
+### END
+
+### PROBLEM_ID: quant_67
+The GPU memory bandwidth of RTX 3050 is 224 GB/s. For a matrix multiplication A(243×256) × B(256×1024), the data moved is: (243×256 + 256×1024 + 243×1024)×4 bytes. Compute time in microseconds if bandwidth-bound. Express as integer.
+### END
+
+### PROBLEM_ID: quant_68
+The model's forward pass uses 3 matrix multiplications: W1(243×256), W2(256×128), W3(128×3). Total FLOPs = 243·256 + 256·128 + 128·3. What percentage of FLOPs is in the first layer? Express as integer percentage.
+### END
+
+### PROBLEM_ID: quant_69
+The backpropagation computes gradients in reverse order: dL/dW3, dL/dW2, dL/dW1. Each requires ~2× the FLOPs of forward pass for that layer. What is the total backward pass FLOP count relative to forward pass? Express as integer multiple (e.g., 2× → answer 2).
+### END
+
+### PROBLEM_ID: quant_70
+The Adam optimizer requires storing: m (first moment), v (second moment), and parameters θ. For 97K parameters, how much GPU memory is required (all float32)? Express in KB as integer.
+### END
+
+### PROBLEM_ID: quant_71
+The model's input dimension is 243. If you add 10 new features (each summarized to 9 scales), how many new dimensions are added? Express as integer.
+### END
+
+### PROBLEM_ID: quant_72
+The model's output dimension is 3 (UP/NEUTRAL/DOWN). If you add 2 new classes (STRONG_UP, STRONG_DOWN) for a 5-class problem, by how many parameters does the output layer grow? Old: 128→3 (384 params). New: 128→5. Compute new_params - old_params as integer.
+### END
+
+### PROBLEM_ID: quant_73
+The model's hidden layer 1 has 256 neurons with ReLU. If you double it to 512 neurons, by what factor do the parameter counts increase for layers 1 and 2 combined? Old: 243→256 (62208) + 256→128 (32768). New: 243→512 + 512→128. Express ratio new/old × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_74
+The training dataset is 5M samples. Using batch size 1024, how many batches per epoch? Express as integer.
+### END
+
+### PROBLEM_ID: quant_75
+The validation dataset is 1M samples. If validation runs at 50K samples/sec, how long does one validation pass take? Express in seconds as integer.
+### END
+
+### PROBLEM_ID: quant_76
+The model's training speed is 2M samples/sec. To train on 5M samples for 100 epochs, how long does training take (excluding validation)? Express in minutes as integer.
+### END
+
+### PROBLEM_ID: quant_77
+The model's cross-entropy loss for a batch of 1024 samples is 850.4. What is the average loss per sample? Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_78
+The model's gradient norm before clipping is 18.5. After clipping to max_norm = 5.0, what is the scaling factor applied? Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_79
+The model's learning rate at step 1M is 0.00012 (after cosine annealing). The initial lr was 0.0003. What is the decay factor? Express decay × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_80
+The model's effective batch size with gradient accumulation is: batch_size × accum_steps. Given batch_size = 1024, accum_steps = 4. What is the effective batch size? Express as integer.
+### END
+
+### PROBLEM_ID: quant_81
+The mixed precision training uses FP16 for forward/backward and FP32 for optimizer. Memory saved: (params + gradients) × (4 - 2) bytes. For 97K params, compute memory saved in KB. Express as integer.
+### END
+
+### PROBLEM_ID: quant_82
+The model's inference uses INT8 quantization for weights (FP32 → INT8). Compression ratio = 4×. For 97K parameters, compute model size reduction in KB. Express as integer.
+### END
+
+### PROBLEM_ID: quant_83
+The model's feature importance is measured by permutation test. Feature #14 (tick rate) has importance 0.082 (normalized). If there are 243 features total and importance is uniformly distributed, what is the expected importance per feature? Express × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_84
+The model's SHAP value for feature #22 (Kyle Lambda) on a given prediction is +0.15 (pushes toward UP). The base prediction is p(UP) = 0.48. After adding this SHAP contribution (in logit space), what is the approximate new probability? Assume logit(0.48) ≈ -0.08, new logit ≈ -0.08 + 0.15 = 0.07, p ≈ 0.52. Express × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_85
+The model's adversarial robustness is tested by adding Gaussian noise ε ~ N(0, σ²) to inputs. If σ = 0.1 (10% of feature std after normalization), and accuracy drops from 52% to 49%, what is the accuracy drop? Express as percentage points × 100 (integer).
+### END
+
+### PROBLEM_ID: quant_86
+The model's calibration error (ECE) is computed by binning predictions into 10 bins and measuring |avg_predicted_prob - actual_frequency| per bin. Given ECE = 0.035, express × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_87
+The model's Brier score is BS = (1/N)·Σ(p_predicted - y_actual)². Given: N = 100K, Σ(p - y)² = 22000. Compute BS × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_88
+The model's log-loss (cross-entropy) on validation set is 0.83. The random baseline log-loss for 3 classes is log(3) = 1.099. What is the skill score (1 - loss/baseline_loss)? Express × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_89
+The model's AUC-ROC for binary classification (UP vs DOWN, ignoring NEUTRAL) is 0.64. Express × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_90
+The model's Matthews Correlation Coefficient (MCC) for 3-class problem is 0.28. Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_91
+The model's Cohen's Kappa (agreement beyond chance) is κ = (p_o - p_e) / (1 - p_e) where p_o = observed accuracy = 0.52, p_e = expected by chance = 1/3 for uniform 3-class. Compute κ × 10000 as integer.
+### END
+
+### PROBLEM_ID: quant_92
+The model's top-1 accuracy is 52%. If you instead measure top-2 accuracy (correct if true class is in top 2 predictions), what is the approximate top-2 accuracy? For 3-class uniform, baseline is 67%. Assume improvement is proportional. Express as integer percentage.
+### END
+
+### PROBLEM_ID: quant_93
+The model's prediction entropy is H = -Σ p_c·log(p_c). Given predicted distribution [0.50, 0.30, 0.20], compute H (in nats, natural log). Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_94
+The model's mutual information between predictions and true labels is I(Y;Ŷ) = H(Y) - H(Y|Ŷ). Given: H(Y) = 1.05 nats (entropy of true labels), H(Y|Ŷ) = 0.83 nats (conditional entropy). Compute I × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_95
+The model's perplexity is exp(cross-entropy). Given cross-entropy = 0.85, compute perplexity × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_96
+The model's ensemble of 5 independently trained models uses majority voting. If each model has 52% accuracy (uncorrelated errors), what is the ensemble accuracy? Use binomial: P(≥3 correct) = Σ(k=3 to 5) C(5,k)·0.52^k·0.48^(5-k). Express as percentage × 100 (integer).
+### END
+
+### PROBLEM_ID: quant_97
+The model's uncertainty quantification uses Monte Carlo dropout with 100 forward passes. Given predictions: 52× UP, 30× NEUTRAL, 18× DOWN. What is the predictive entropy? H = -Σ (count_c/100)·log(count_c/100). Express × 1000 as integer.
+### END
+
+### PROBLEM_ID: quant_98
+The model's expected calibration error (ECE) uses 10 bins. Bin 5 (predictions [0.45, 0.55]) contains 12000 samples, avg predicted prob = 0.51, actual frequency = 0.48. What is the contribution of this bin to ECE? |0.51 - 0.48| × (12000/100000). Express × 100000 as integer.
+### END
+
+### PROBLEM_ID: quant_99
+The model's maximum calibration error (MCE) is the worst bin error. Given bin errors: [0.02, 0.04, 0.01, 0.06, 0.03], compute MCE × 100 as integer.
+### END
+
+### PROBLEM_ID: quant_100
+The model's reliability diagram plots predicted probability vs observed frequency. For the bin [0.55, 0.65], predicted avg = 0.60, observed = 0.57. The calibration curve should ideally lie on the diagonal y = x. What is the vertical distance from this bin to the diagonal? Express × 1000 as integer.
+### END

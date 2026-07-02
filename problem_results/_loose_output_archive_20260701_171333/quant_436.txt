@@ -1,0 +1,7 @@
+=== quant_436 ===
+Volcker inventory economics: Expected client facilitation revenue is 2.6 million, inventory VaR capi...
+
+Attempts: 1
+Votes: {'680': 1}
+Answer: 680
+Time: 76.9s

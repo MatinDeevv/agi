@@ -1,0 +1,7 @@
+=== quant_55 ===
+The tanh activation is tanh(x) = (exp(x) - exp(-x)) / (exp(x) + exp(-x)). Given x = 1.5, compute tan...
+
+Attempts: 1
+Votes: {'9051': 1}
+Answer: 9051
+Time: 163.0s

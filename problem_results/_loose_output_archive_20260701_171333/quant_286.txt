@@ -1,0 +1,7 @@
+=== quant_286 ===
+Lempel-Ziv complexity: Order sequence compressed to 62% of original size. Entropy estimate H_est = 0...
+
+Attempts: 1
+Votes: {'18600': 1}
+Answer: 18600
+Time: 47.9s

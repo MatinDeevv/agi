@@ -1,0 +1,7 @@
+=== quant_435 ===
+Quantum lattice gas liquidity: Density evolves rho_next=rho-D*(rho-left)-(rho-right)*D with rho=0.63...
+
+Attempts: 1
+Votes: {'6102': 1}
+Answer: 6102
+Time: 82.7s

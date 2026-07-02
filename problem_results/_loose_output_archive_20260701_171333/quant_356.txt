@@ -1,0 +1,7 @@
+=== quant_356 ===
+Macro surprise extraction: A yield move vector across tenors [2,5,10] years is [7,-3,-9] bps. Level-...
+
+Attempts: 1
+Votes: {'-400': 1}
+Answer: -400
+Time: 85.0s

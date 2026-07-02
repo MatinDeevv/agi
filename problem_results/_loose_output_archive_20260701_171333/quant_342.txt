@@ -1,0 +1,7 @@
+=== quant_342 ===
+Agent-based flash crash: A market has 140 liquidity takers, each sells with probability 0.08 when vo...
+
+Attempts: 1
+Votes: {'7999': 1}
+Answer: 7999
+Time: 84.5s

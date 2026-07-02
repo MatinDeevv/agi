@@ -1,0 +1,7 @@
+=== quant_232 ===
+Order flow entropy rate with 5 states and transition matrix with entropy contributions: H_1 = 1.2, H...
+
+Attempts: 1
+Votes: {'12545': 1}
+Answer: 12545
+Time: 85.2s

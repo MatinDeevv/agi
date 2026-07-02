@@ -1,0 +1,7 @@
+=== quant_240 ===
+Market impact retardation: Trading desk to exchange A (40 km), exchange A to exchange B (350 km), bo...
+
+Attempts: 1
+Votes: {'12': 1}
+Answer: 12
+Time: 84.8s

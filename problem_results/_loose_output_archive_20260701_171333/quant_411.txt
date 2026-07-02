@@ -1,0 +1,7 @@
+=== quant_411 ===
+Stochastic control leverage: Fund utility is U=f*mu-0.5*gamma*f^2*sigma^2-k*f^4 with mu=0.13,sigma=0...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 85.1s

@@ -1,0 +1,7 @@
+=== quant_318 ===
+Optimal stopping drawdown: A fund stops a strategy when posterior mean alpha falls below zero. Prior...
+
+Attempts: 1
+Votes: {'-20': 1}
+Answer: -20
+Time: 84.8s

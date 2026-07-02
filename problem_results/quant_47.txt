@@ -1,0 +1,7 @@
+=== quant_47 ===
+The model's training loss converges to 0.85 (cross-entropy). The theoretical minimum loss for a perf...
+
+Attempts: 1
+Votes: {'23': 1}
+Answer: 23
+Time: 73.6s

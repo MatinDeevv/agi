@@ -1,0 +1,7 @@
+=== quant_405 ===
+Quantum phase alpha: Two cyclical macro signals have phases 1.2 and 4.6 radians. Interference edge i...
+
+Attempts: 1
+Votes: {'-807': 1}
+Answer: -807
+Time: 31.2s

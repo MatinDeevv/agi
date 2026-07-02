@@ -1,0 +1,7 @@
+=== quant_423 ===
+Convex transaction tax: A Tobin tax has rate 0.8 bps plus quadratic congestion term 0.03 bps per mil...
+
+Attempts: 1
+Votes: {'453': 1}
+Answer: 453
+Time: 48.9s

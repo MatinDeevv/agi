@@ -1,0 +1,7 @@
+=== quant_282 ===
+Proper time for round-trip: Signal travels to exchange 900 km away and back via fiber at c/1.5. Comp...
+
+Attempts: 1
+Votes: {'2': 1}
+Answer: 2
+Time: 84.6s

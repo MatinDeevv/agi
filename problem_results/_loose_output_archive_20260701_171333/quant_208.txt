@@ -1,0 +1,7 @@
+=== quant_208 ===
+Microwave towers: Chicago to NYC (1146 km) at 0.995c. Competing fiber: 1285 km at c/1.46. Third comp...
+
+Attempts: 1
+Votes: {'458': 1}
+Answer: 458
+Time: 85.6s

@@ -1,0 +1,7 @@
+=== quant_14 ===
+The Lee-Ready signed-trade classifier uses: if trade_price > mid, sign = +1; if trade_price < mid, s...
+
+Attempts: 1
+Votes: {'10': 1}
+Answer: 10
+Time: 96.4s

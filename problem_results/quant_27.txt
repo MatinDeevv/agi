@@ -1,0 +1,7 @@
+=== quant_27 ===
+The microprice is defined as: P_micro = (BidVol·Ask + AskVol·Bid) / (BidVol + AskVol). If Bid = 2045...
+
+Attempts: 1
+Votes: {'204524': 1}
+Answer: 204524
+Time: 72.5s

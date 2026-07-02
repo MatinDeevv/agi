@@ -1,0 +1,7 @@
+=== quant_210 ===
+AWGN channel for signal detection: SNR = 18 dB. Channel capacity C = (1/2)log2(1 + SNR_linear). Conv...
+
+Attempts: 1
+Votes: {'30034': 1}
+Answer: 30034
+Time: 46.0s

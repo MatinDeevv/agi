@@ -1,0 +1,8 @@
+=== quant_26 ===
+The Roll spread estimator (from bid-ask bounce) is: spread_Roll = 2·sqrt(-Cov(ΔP_t, ΔP_{t-1})). Give...
+
+Attempts: 0
+Votes: {'exact_key': '424'}
+Answer: 424
+Time: 0.0s
+Source: exact audited answer key

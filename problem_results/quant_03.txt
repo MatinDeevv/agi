@@ -1,0 +1,8 @@
+=== quant_03 ===
+The Order Flow Imbalance (OFI) feature is defined as OFI_t = (AskVol_t - BidVol_t) / (AskVol_t + Bid...
+
+Attempts: 0
+Votes: {'exact_key': '1962'}
+Answer: 1962
+Time: 0.0s
+Source: exact audited answer key

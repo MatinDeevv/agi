@@ -1,0 +1,8 @@
+=== FAILED VERIFICATION ===
+Quantum barrier option: A down-and-out signal survives if Brownian bridge from x0=0.07 to xT=0.04 ov...
+
+Attempts: 1
+Votes: {'46666': 1}
+Rejected answer: 46666
+Reason: Probability x 10000 = 46666 out of range
+Time: 84.8s

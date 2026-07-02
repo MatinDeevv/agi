@@ -1,0 +1,8 @@
+=== quant_87 ===
+The model's Brier score is BS = (1/N)·Σ(p_predicted - y_actual)². Given: N = 100K, Σ(p - y)² = 22000...
+
+Attempts: 0
+Votes: {'exact_key': '2200'}
+Answer: 2200
+Time: 0.0s
+Source: exact audited answer key

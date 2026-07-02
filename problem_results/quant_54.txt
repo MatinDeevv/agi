@@ -1,0 +1,8 @@
+=== quant_54 ===
+The sigmoid activation is σ(x) = 1 / (1 + exp(-x)). Given x = 2.0, compute σ(x) × 10000 as integer....
+
+Attempts: 0
+Votes: {'exact_key': '8808'}
+Answer: 8808
+Time: 0.0s
+Source: exact audited answer key

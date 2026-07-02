@@ -1,0 +1,8 @@
+=== quant_57 ===
+The exponential moving average (EMA) model averaging uses α = 0.999. After updating θ_ema ← α·θ_ema ...
+
+Attempts: 0
+Votes: {'exact_key': '6721'}
+Answer: 6721
+Time: 0.0s
+Source: exact audited answer key

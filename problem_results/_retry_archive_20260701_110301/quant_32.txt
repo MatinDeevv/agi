@@ -1,0 +1,7 @@
+=== quant_32 ===
+The dataset has 539M ticks spanning 2 years. Average ticks per second = 539M / (2·365·24·3600). Comp...
+
+Attempts: 1
+Votes: {'10': 1}
+Answer: 10
+Time: 91.0s

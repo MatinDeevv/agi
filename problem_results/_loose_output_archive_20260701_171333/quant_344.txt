@@ -1,0 +1,7 @@
+=== quant_344 ===
+Quantum measurement VaR: A two-asset state has density matrix [[0.7,0.18],[0.18,0.3]]. Loss operator...
+
+Attempts: 1
+Votes: {'32': 1}
+Answer: 32
+Time: 85.0s
